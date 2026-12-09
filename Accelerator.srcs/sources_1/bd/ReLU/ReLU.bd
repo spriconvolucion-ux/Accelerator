@@ -1,0 +1,606 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x76DB50209A4DE4B",
+      "device": "xc7z020clg400-1",
+      "gen_directory": "../../../../Accelerator.gen/sources_1/bd/ReLU",
+      "name": "ReLU",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "ReLU_8B_0": "",
+      "ReLU_8B_1": "",
+      "ReLU_8B_2": "",
+      "ReLU_8B_3": "",
+      "ReLU_8B_4": "",
+      "ReLU_8B_5": "",
+      "ReLU_8B_6": "",
+      "ReLU_8B_7": "",
+      "ReLU_8B_8": "",
+      "ReLU_8B_9": "",
+      "ReLU_8B_10": "",
+      "ReLU_8B_11": ""
+    },
+    "ports": {
+      "M_ready_0": {
+        "direction": "I"
+      },
+      "clk_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_RESET": {
+            "value": "reset_0",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "ReLU_clk_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "data_in_0": {
+        "direction": "I",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_0": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_0": {
+        "direction": "I"
+      },
+      "data_valid_out_0": {
+        "direction": "O"
+      },
+      "relu_ready_0": {
+        "direction": "O"
+      },
+      "reset_0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "data_out_1": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_1": {
+        "direction": "O"
+      },
+      "relu_ready_1": {
+        "direction": "O"
+      },
+      "data_out_2": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_2": {
+        "direction": "O"
+      },
+      "relu_ready_2": {
+        "direction": "O"
+      },
+      "data_out_3": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_3": {
+        "direction": "O"
+      },
+      "relu_ready_3": {
+        "direction": "O"
+      },
+      "data_out_4": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_4": {
+        "direction": "O"
+      },
+      "relu_ready_4": {
+        "direction": "O"
+      },
+      "data_out_5": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_5": {
+        "direction": "O"
+      },
+      "relu_ready_5": {
+        "direction": "O"
+      },
+      "data_out_6": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_6": {
+        "direction": "O"
+      },
+      "relu_ready_6": {
+        "direction": "O"
+      },
+      "data_out_7": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_7": {
+        "direction": "O"
+      },
+      "relu_ready_7": {
+        "direction": "O"
+      },
+      "data_out_8": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_8": {
+        "direction": "O"
+      },
+      "relu_ready_8": {
+        "direction": "O"
+      },
+      "data_out_9": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_9": {
+        "direction": "O"
+      },
+      "relu_ready_9": {
+        "direction": "O"
+      },
+      "data_out_10": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_10": {
+        "direction": "O"
+      },
+      "relu_ready_10": {
+        "direction": "O"
+      },
+      "data_out_11": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_11": {
+        "direction": "O"
+      },
+      "relu_ready_11": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "ReLU_8B_0": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_0_0",
+        "xci_path": "ip\\ReLU_ReLU_8B_0_0\\ReLU_ReLU_8B_0_0.xci",
+        "inst_hier_path": "ReLU_8B_0"
+      },
+      "ReLU_8B_1": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_0_1",
+        "xci_path": "ip\\ReLU_ReLU_8B_0_1\\ReLU_ReLU_8B_0_1.xci",
+        "inst_hier_path": "ReLU_8B_1"
+      },
+      "ReLU_8B_2": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_0_2",
+        "xci_path": "ip\\ReLU_ReLU_8B_0_2\\ReLU_ReLU_8B_0_2.xci",
+        "inst_hier_path": "ReLU_8B_2"
+      },
+      "ReLU_8B_3": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_1_0",
+        "xci_path": "ip\\ReLU_ReLU_8B_1_0\\ReLU_ReLU_8B_1_0.xci",
+        "inst_hier_path": "ReLU_8B_3"
+      },
+      "ReLU_8B_4": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_0_3",
+        "xci_path": "ip\\ReLU_ReLU_8B_0_3\\ReLU_ReLU_8B_0_3.xci",
+        "inst_hier_path": "ReLU_8B_4"
+      },
+      "ReLU_8B_5": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_1_1",
+        "xci_path": "ip\\ReLU_ReLU_8B_1_1\\ReLU_ReLU_8B_1_1.xci",
+        "inst_hier_path": "ReLU_8B_5"
+      },
+      "ReLU_8B_6": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_2_0",
+        "xci_path": "ip\\ReLU_ReLU_8B_2_0\\ReLU_ReLU_8B_2_0.xci",
+        "inst_hier_path": "ReLU_8B_6"
+      },
+      "ReLU_8B_7": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_3_0",
+        "xci_path": "ip\\ReLU_ReLU_8B_3_0\\ReLU_ReLU_8B_3_0.xci",
+        "inst_hier_path": "ReLU_8B_7"
+      },
+      "ReLU_8B_8": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_0_4",
+        "xci_path": "ip\\ReLU_ReLU_8B_0_4\\ReLU_ReLU_8B_0_4.xci",
+        "inst_hier_path": "ReLU_8B_8"
+      },
+      "ReLU_8B_9": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_1_2",
+        "xci_path": "ip\\ReLU_ReLU_8B_1_2\\ReLU_ReLU_8B_1_2.xci",
+        "inst_hier_path": "ReLU_8B_9"
+      },
+      "ReLU_8B_10": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_2_1",
+        "xci_path": "ip\\ReLU_ReLU_8B_2_1\\ReLU_ReLU_8B_2_1.xci",
+        "inst_hier_path": "ReLU_8B_10"
+      },
+      "ReLU_8B_11": {
+        "vlnv": "xilinx.com:user:ReLU_8B:1.0",
+        "ip_revision": "2",
+        "xci_name": "ReLU_ReLU_8B_3_1",
+        "xci_path": "ip\\ReLU_ReLU_8B_3_1\\ReLU_ReLU_8B_3_1.xci",
+        "inst_hier_path": "ReLU_8B_11"
+      }
+    },
+    "nets": {
+      "M_ready_0_1": {
+        "ports": [
+          "M_ready_0",
+          "ReLU_8B_0/M_ready",
+          "ReLU_8B_1/M_ready",
+          "ReLU_8B_2/M_ready",
+          "ReLU_8B_3/M_ready",
+          "ReLU_8B_4/M_ready",
+          "ReLU_8B_10/M_ready",
+          "ReLU_8B_11/M_ready",
+          "ReLU_8B_5/M_ready",
+          "ReLU_8B_6/M_ready",
+          "ReLU_8B_7/M_ready",
+          "ReLU_8B_8/M_ready",
+          "ReLU_8B_9/M_ready"
+        ]
+      },
+      "ReLU_8B_0_data_out": {
+        "ports": [
+          "ReLU_8B_0/data_out",
+          "data_out_0"
+        ]
+      },
+      "ReLU_8B_0_data_valid_out": {
+        "ports": [
+          "ReLU_8B_0/data_valid_out",
+          "data_valid_out_0"
+        ]
+      },
+      "ReLU_8B_0_relu_ready": {
+        "ports": [
+          "ReLU_8B_0/relu_ready",
+          "relu_ready_0"
+        ]
+      },
+      "ReLU_8B_10_data_out": {
+        "ports": [
+          "ReLU_8B_10/data_out",
+          "data_out_3"
+        ]
+      },
+      "ReLU_8B_10_data_valid_out": {
+        "ports": [
+          "ReLU_8B_10/data_valid_out",
+          "data_valid_out_3"
+        ]
+      },
+      "ReLU_8B_10_relu_ready": {
+        "ports": [
+          "ReLU_8B_10/relu_ready",
+          "relu_ready_3"
+        ]
+      },
+      "ReLU_8B_11_data_out": {
+        "ports": [
+          "ReLU_8B_11/data_out",
+          "data_out_4"
+        ]
+      },
+      "ReLU_8B_11_data_valid_out": {
+        "ports": [
+          "ReLU_8B_11/data_valid_out",
+          "data_valid_out_4"
+        ]
+      },
+      "ReLU_8B_11_relu_ready": {
+        "ports": [
+          "ReLU_8B_11/relu_ready",
+          "relu_ready_4"
+        ]
+      },
+      "ReLU_8B_1_data_out": {
+        "ports": [
+          "ReLU_8B_1/data_out",
+          "data_out_5"
+        ]
+      },
+      "ReLU_8B_1_data_valid_out": {
+        "ports": [
+          "ReLU_8B_1/data_valid_out",
+          "data_valid_out_5"
+        ]
+      },
+      "ReLU_8B_1_relu_ready": {
+        "ports": [
+          "ReLU_8B_1/relu_ready",
+          "relu_ready_5"
+        ]
+      },
+      "ReLU_8B_2_data_out": {
+        "ports": [
+          "ReLU_8B_2/data_out",
+          "data_out_6"
+        ]
+      },
+      "ReLU_8B_2_data_valid_out": {
+        "ports": [
+          "ReLU_8B_2/data_valid_out",
+          "data_valid_out_6"
+        ]
+      },
+      "ReLU_8B_2_relu_ready": {
+        "ports": [
+          "ReLU_8B_2/relu_ready",
+          "relu_ready_6"
+        ]
+      },
+      "ReLU_8B_3_data_out": {
+        "ports": [
+          "ReLU_8B_3/data_out",
+          "data_out_7"
+        ]
+      },
+      "ReLU_8B_3_data_valid_out": {
+        "ports": [
+          "ReLU_8B_3/data_valid_out",
+          "data_valid_out_7"
+        ]
+      },
+      "ReLU_8B_3_relu_ready": {
+        "ports": [
+          "ReLU_8B_3/relu_ready",
+          "relu_ready_7"
+        ]
+      },
+      "ReLU_8B_4_data_out": {
+        "ports": [
+          "ReLU_8B_4/data_out",
+          "data_out_8"
+        ]
+      },
+      "ReLU_8B_4_data_valid_out": {
+        "ports": [
+          "ReLU_8B_4/data_valid_out",
+          "data_valid_out_8"
+        ]
+      },
+      "ReLU_8B_4_relu_ready": {
+        "ports": [
+          "ReLU_8B_4/relu_ready",
+          "relu_ready_8"
+        ]
+      },
+      "ReLU_8B_5_data_out": {
+        "ports": [
+          "ReLU_8B_5/data_out",
+          "data_out_9"
+        ]
+      },
+      "ReLU_8B_5_data_valid_out": {
+        "ports": [
+          "ReLU_8B_5/data_valid_out",
+          "data_valid_out_9"
+        ]
+      },
+      "ReLU_8B_5_relu_ready": {
+        "ports": [
+          "ReLU_8B_5/relu_ready",
+          "relu_ready_9"
+        ]
+      },
+      "ReLU_8B_6_data_out": {
+        "ports": [
+          "ReLU_8B_6/data_out",
+          "data_out_10"
+        ]
+      },
+      "ReLU_8B_6_data_valid_out": {
+        "ports": [
+          "ReLU_8B_6/data_valid_out",
+          "data_valid_out_10"
+        ]
+      },
+      "ReLU_8B_6_relu_ready": {
+        "ports": [
+          "ReLU_8B_6/relu_ready",
+          "relu_ready_10"
+        ]
+      },
+      "ReLU_8B_7_data_out": {
+        "ports": [
+          "ReLU_8B_7/data_out",
+          "data_out_1"
+        ]
+      },
+      "ReLU_8B_7_data_valid_out": {
+        "ports": [
+          "ReLU_8B_7/data_valid_out",
+          "data_valid_out_1"
+        ]
+      },
+      "ReLU_8B_7_relu_ready": {
+        "ports": [
+          "ReLU_8B_7/relu_ready",
+          "relu_ready_1"
+        ]
+      },
+      "ReLU_8B_8_data_out": {
+        "ports": [
+          "ReLU_8B_8/data_out",
+          "data_out_2"
+        ]
+      },
+      "ReLU_8B_8_data_valid_out": {
+        "ports": [
+          "ReLU_8B_8/data_valid_out",
+          "data_valid_out_2"
+        ]
+      },
+      "ReLU_8B_8_relu_ready": {
+        "ports": [
+          "ReLU_8B_8/relu_ready",
+          "relu_ready_2"
+        ]
+      },
+      "ReLU_8B_9_data_out": {
+        "ports": [
+          "ReLU_8B_9/data_out",
+          "data_out_11"
+        ]
+      },
+      "ReLU_8B_9_data_valid_out": {
+        "ports": [
+          "ReLU_8B_9/data_valid_out",
+          "data_valid_out_11"
+        ]
+      },
+      "ReLU_8B_9_relu_ready": {
+        "ports": [
+          "ReLU_8B_9/relu_ready",
+          "relu_ready_11"
+        ]
+      },
+      "clk_0_1": {
+        "ports": [
+          "clk_0",
+          "ReLU_8B_0/clk",
+          "ReLU_8B_1/clk",
+          "ReLU_8B_2/clk",
+          "ReLU_8B_3/clk",
+          "ReLU_8B_4/clk",
+          "ReLU_8B_5/clk",
+          "ReLU_8B_6/clk",
+          "ReLU_8B_7/clk",
+          "ReLU_8B_8/clk",
+          "ReLU_8B_9/clk",
+          "ReLU_8B_10/clk",
+          "ReLU_8B_11/clk"
+        ]
+      },
+      "data_in_0_1": {
+        "ports": [
+          "data_in_0",
+          "ReLU_8B_0/data_in",
+          "ReLU_8B_1/data_in",
+          "ReLU_8B_2/data_in",
+          "ReLU_8B_3/data_in",
+          "ReLU_8B_4/data_in",
+          "ReLU_8B_10/data_in",
+          "ReLU_8B_11/data_in",
+          "ReLU_8B_5/data_in",
+          "ReLU_8B_6/data_in",
+          "ReLU_8B_7/data_in",
+          "ReLU_8B_8/data_in",
+          "ReLU_8B_9/data_in"
+        ]
+      },
+      "data_valid_0_1": {
+        "ports": [
+          "data_valid_0",
+          "ReLU_8B_0/data_valid",
+          "ReLU_8B_1/data_valid",
+          "ReLU_8B_2/data_valid",
+          "ReLU_8B_3/data_valid",
+          "ReLU_8B_4/data_valid",
+          "ReLU_8B_10/data_valid",
+          "ReLU_8B_11/data_valid",
+          "ReLU_8B_5/data_valid",
+          "ReLU_8B_6/data_valid",
+          "ReLU_8B_7/data_valid",
+          "ReLU_8B_8/data_valid",
+          "ReLU_8B_9/data_valid"
+        ]
+      },
+      "reset_0_1": {
+        "ports": [
+          "reset_0",
+          "ReLU_8B_0/reset",
+          "ReLU_8B_6/reset",
+          "ReLU_8B_1/reset",
+          "ReLU_8B_2/reset",
+          "ReLU_8B_3/reset",
+          "ReLU_8B_4/reset",
+          "ReLU_8B_5/reset",
+          "ReLU_8B_7/reset",
+          "ReLU_8B_8/reset",
+          "ReLU_8B_9/reset",
+          "ReLU_8B_10/reset",
+          "ReLU_8B_11/reset"
+        ]
+      }
+    }
+  }
+}

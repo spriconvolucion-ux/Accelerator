@@ -1,0 +1,544 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x6E08111E979A7177",
+      "device": "xc7z020clg400-1",
+      "gen_directory": "../../../../Accelerator.gen/sources_1/bd/Maxpool",
+      "name": "Maxpool",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "Maxpool_top_0": "",
+      "Maxpool_top_1": "",
+      "Maxpool_top_2": "",
+      "Maxpool_top_3": "",
+      "Maxpool_top_4": "",
+      "Maxpool_top_5": "",
+      "Maxpool_top_6": "",
+      "Maxpool_top_7": ""
+    },
+    "ports": {
+      "clk_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_RESET": {
+            "value": "reset_0",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "Maxpool_clk_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "config_in_0": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
+      },
+      "data_out_0": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_0": {
+        "direction": "O"
+      },
+      "ready_transmit_0": {
+        "direction": "I"
+      },
+      "reset_0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "row_ready_0": {
+        "direction": "O"
+      },
+      "row_valid_0": {
+        "direction": "I"
+      },
+      "target_pixels_0": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "row_in_0": {
+        "direction": "I",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_1": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_1": {
+        "direction": "O"
+      },
+      "row_ready_1": {
+        "direction": "O"
+      },
+      "target_pixels_1": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "data_out_2": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_2": {
+        "direction": "O"
+      },
+      "row_ready_2": {
+        "direction": "O"
+      },
+      "target_pixels_2": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "data_out_3": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_3": {
+        "direction": "O"
+      },
+      "row_ready_3": {
+        "direction": "O"
+      },
+      "target_pixels_3": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "data_out_4": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_4": {
+        "direction": "O"
+      },
+      "row_ready_4": {
+        "direction": "O"
+      },
+      "target_pixels_4": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "data_out_5": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_5": {
+        "direction": "O"
+      },
+      "row_ready_5": {
+        "direction": "O"
+      },
+      "target_pixels_5": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "data_out_6": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_6": {
+        "direction": "O"
+      },
+      "row_ready_6": {
+        "direction": "O"
+      },
+      "target_pixels_6": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "data_out_7": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_out_valid_7": {
+        "direction": "O"
+      },
+      "row_ready_7": {
+        "direction": "O"
+      },
+      "target_pixels_7": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      }
+    },
+    "components": {
+      "Maxpool_top_0": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_0_0",
+        "xci_path": "ip\\Maxpool_Maxpool_top_0_0\\Maxpool_Maxpool_top_0_0.xci",
+        "inst_hier_path": "Maxpool_top_0"
+      },
+      "Maxpool_top_1": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_0_1",
+        "xci_path": "ip\\Maxpool_Maxpool_top_0_1\\Maxpool_Maxpool_top_0_1.xci",
+        "inst_hier_path": "Maxpool_top_1"
+      },
+      "Maxpool_top_2": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_0_2",
+        "xci_path": "ip\\Maxpool_Maxpool_top_0_2\\Maxpool_Maxpool_top_0_2.xci",
+        "inst_hier_path": "Maxpool_top_2"
+      },
+      "Maxpool_top_3": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_1_0",
+        "xci_path": "ip\\Maxpool_Maxpool_top_1_0\\Maxpool_Maxpool_top_1_0.xci",
+        "inst_hier_path": "Maxpool_top_3"
+      },
+      "Maxpool_top_4": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_0_3",
+        "xci_path": "ip\\Maxpool_Maxpool_top_0_3\\Maxpool_Maxpool_top_0_3.xci",
+        "inst_hier_path": "Maxpool_top_4"
+      },
+      "Maxpool_top_5": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_1_1",
+        "xci_path": "ip\\Maxpool_Maxpool_top_1_1\\Maxpool_Maxpool_top_1_1.xci",
+        "inst_hier_path": "Maxpool_top_5"
+      },
+      "Maxpool_top_6": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_2_0",
+        "xci_path": "ip\\Maxpool_Maxpool_top_2_0\\Maxpool_Maxpool_top_2_0.xci",
+        "inst_hier_path": "Maxpool_top_6"
+      },
+      "Maxpool_top_7": {
+        "vlnv": "xilinx.com:user:Maxpool_top:1.0",
+        "ip_revision": "2",
+        "xci_name": "Maxpool_Maxpool_top_3_0",
+        "xci_path": "ip\\Maxpool_Maxpool_top_3_0\\Maxpool_Maxpool_top_3_0.xci",
+        "inst_hier_path": "Maxpool_top_7"
+      }
+    },
+    "nets": {
+      "Maxpool_top_0_data_out": {
+        "ports": [
+          "Maxpool_top_0/data_out",
+          "data_out_0"
+        ]
+      },
+      "Maxpool_top_0_data_out_valid": {
+        "ports": [
+          "Maxpool_top_0/data_out_valid",
+          "data_out_valid_0"
+        ]
+      },
+      "Maxpool_top_0_row_ready": {
+        "ports": [
+          "Maxpool_top_0/row_ready",
+          "row_ready_0"
+        ]
+      },
+      "Maxpool_top_0_target_pixels": {
+        "ports": [
+          "Maxpool_top_0/target_pixels",
+          "target_pixels_0"
+        ]
+      },
+      "Maxpool_top_1_data_out": {
+        "ports": [
+          "Maxpool_top_1/data_out",
+          "data_out_2"
+        ]
+      },
+      "Maxpool_top_1_data_out_valid": {
+        "ports": [
+          "Maxpool_top_1/data_out_valid",
+          "data_out_valid_2"
+        ]
+      },
+      "Maxpool_top_1_row_ready": {
+        "ports": [
+          "Maxpool_top_1/row_ready",
+          "row_ready_2"
+        ]
+      },
+      "Maxpool_top_1_target_pixels": {
+        "ports": [
+          "Maxpool_top_1/target_pixels",
+          "target_pixels_2"
+        ]
+      },
+      "Maxpool_top_2_data_out": {
+        "ports": [
+          "Maxpool_top_2/data_out",
+          "data_out_3"
+        ]
+      },
+      "Maxpool_top_2_data_out_valid": {
+        "ports": [
+          "Maxpool_top_2/data_out_valid",
+          "data_out_valid_3"
+        ]
+      },
+      "Maxpool_top_2_row_ready": {
+        "ports": [
+          "Maxpool_top_2/row_ready",
+          "row_ready_3"
+        ]
+      },
+      "Maxpool_top_2_target_pixels": {
+        "ports": [
+          "Maxpool_top_2/target_pixels",
+          "target_pixels_3"
+        ]
+      },
+      "Maxpool_top_3_data_out": {
+        "ports": [
+          "Maxpool_top_3/data_out",
+          "data_out_4"
+        ]
+      },
+      "Maxpool_top_3_data_out_valid": {
+        "ports": [
+          "Maxpool_top_3/data_out_valid",
+          "data_out_valid_4"
+        ]
+      },
+      "Maxpool_top_3_row_ready": {
+        "ports": [
+          "Maxpool_top_3/row_ready",
+          "row_ready_4"
+        ]
+      },
+      "Maxpool_top_3_target_pixels": {
+        "ports": [
+          "Maxpool_top_3/target_pixels",
+          "target_pixels_4"
+        ]
+      },
+      "Maxpool_top_4_data_out": {
+        "ports": [
+          "Maxpool_top_4/data_out",
+          "data_out_5"
+        ]
+      },
+      "Maxpool_top_4_data_out_valid": {
+        "ports": [
+          "Maxpool_top_4/data_out_valid",
+          "data_out_valid_5"
+        ]
+      },
+      "Maxpool_top_4_row_ready": {
+        "ports": [
+          "Maxpool_top_4/row_ready",
+          "row_ready_5"
+        ]
+      },
+      "Maxpool_top_4_target_pixels": {
+        "ports": [
+          "Maxpool_top_4/target_pixels",
+          "target_pixels_5"
+        ]
+      },
+      "Maxpool_top_5_data_out": {
+        "ports": [
+          "Maxpool_top_5/data_out",
+          "data_out_6"
+        ]
+      },
+      "Maxpool_top_5_data_out_valid": {
+        "ports": [
+          "Maxpool_top_5/data_out_valid",
+          "data_out_valid_6"
+        ]
+      },
+      "Maxpool_top_5_row_ready": {
+        "ports": [
+          "Maxpool_top_5/row_ready",
+          "row_ready_6"
+        ]
+      },
+      "Maxpool_top_5_target_pixels": {
+        "ports": [
+          "Maxpool_top_5/target_pixels",
+          "target_pixels_6"
+        ]
+      },
+      "Maxpool_top_6_data_out": {
+        "ports": [
+          "Maxpool_top_6/data_out",
+          "data_out_7"
+        ]
+      },
+      "Maxpool_top_6_data_out_valid": {
+        "ports": [
+          "Maxpool_top_6/data_out_valid",
+          "data_out_valid_7"
+        ]
+      },
+      "Maxpool_top_6_row_ready": {
+        "ports": [
+          "Maxpool_top_6/row_ready",
+          "row_ready_7"
+        ]
+      },
+      "Maxpool_top_6_target_pixels": {
+        "ports": [
+          "Maxpool_top_6/target_pixels",
+          "target_pixels_7"
+        ]
+      },
+      "Maxpool_top_7_data_out": {
+        "ports": [
+          "Maxpool_top_7/data_out",
+          "data_out_1"
+        ]
+      },
+      "Maxpool_top_7_data_out_valid": {
+        "ports": [
+          "Maxpool_top_7/data_out_valid",
+          "data_out_valid_1"
+        ]
+      },
+      "Maxpool_top_7_row_ready": {
+        "ports": [
+          "Maxpool_top_7/row_ready",
+          "row_ready_1"
+        ]
+      },
+      "Maxpool_top_7_target_pixels": {
+        "ports": [
+          "Maxpool_top_7/target_pixels",
+          "target_pixels_1"
+        ]
+      },
+      "clk_0_1": {
+        "ports": [
+          "clk_0",
+          "Maxpool_top_0/clk",
+          "Maxpool_top_6/clk",
+          "Maxpool_top_1/clk",
+          "Maxpool_top_2/clk",
+          "Maxpool_top_3/clk",
+          "Maxpool_top_4/clk",
+          "Maxpool_top_5/clk",
+          "Maxpool_top_7/clk"
+        ]
+      },
+      "config_in_0_1": {
+        "ports": [
+          "config_in_0",
+          "Maxpool_top_0/config_in",
+          "Maxpool_top_7/config_in",
+          "Maxpool_top_6/config_in",
+          "Maxpool_top_5/config_in",
+          "Maxpool_top_4/config_in",
+          "Maxpool_top_3/config_in",
+          "Maxpool_top_2/config_in",
+          "Maxpool_top_1/config_in"
+        ]
+      },
+      "ready_transmit_0_1": {
+        "ports": [
+          "ready_transmit_0",
+          "Maxpool_top_0/ready_transmit",
+          "Maxpool_top_7/ready_transmit",
+          "Maxpool_top_6/ready_transmit",
+          "Maxpool_top_5/ready_transmit",
+          "Maxpool_top_4/ready_transmit",
+          "Maxpool_top_3/ready_transmit",
+          "Maxpool_top_2/ready_transmit",
+          "Maxpool_top_1/ready_transmit"
+        ]
+      },
+      "reset_0_1": {
+        "ports": [
+          "reset_0",
+          "Maxpool_top_0/reset",
+          "Maxpool_top_7/reset",
+          "Maxpool_top_6/reset",
+          "Maxpool_top_5/reset",
+          "Maxpool_top_4/reset",
+          "Maxpool_top_3/reset",
+          "Maxpool_top_1/reset",
+          "Maxpool_top_2/reset"
+        ]
+      },
+      "row_in_0_1": {
+        "ports": [
+          "row_in_0",
+          "Maxpool_top_0/row_in",
+          "Maxpool_top_7/row_in",
+          "Maxpool_top_6/row_in",
+          "Maxpool_top_5/row_in",
+          "Maxpool_top_4/row_in",
+          "Maxpool_top_3/row_in",
+          "Maxpool_top_2/row_in",
+          "Maxpool_top_1/row_in"
+        ]
+      },
+      "row_valid_0_1": {
+        "ports": [
+          "row_valid_0",
+          "Maxpool_top_0/row_valid",
+          "Maxpool_top_7/row_valid",
+          "Maxpool_top_6/row_valid",
+          "Maxpool_top_5/row_valid",
+          "Maxpool_top_4/row_valid",
+          "Maxpool_top_3/row_valid",
+          "Maxpool_top_2/row_valid",
+          "Maxpool_top_1/row_valid"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xB82824E4123EF1BD",
+      "device": "xc7z020clg400-1",
+      "gen_directory": "../../../../Accelerator.gen/sources_1/bd/Accelerator",
+      "name": "Accelerator",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "MUX_Convolution_0": "",
+      "MUX_Maxpool_0": "",
+      "MUX_ReLU_0": ""
+    },
+    "ports": {
+      "clk_0_0": {
+        "direction": "I"
+      },
+      "rst_0_0": {
+        "direction": "I"
+      },
+      "Data_in_0_0": {
+        "direction": "I",
+        "left": "1023",
+        "right": "0"
+      },
+      "AW_A_0_0": {
+        "direction": "I"
+      },
+      "AR_B_0_0": {
+        "direction": "I"
+      },
+      "CW_A_0": {
+        "direction": "O"
+      },
+      "CR_B_0": {
+        "direction": "O"
+      },
+      "data_out_0": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
+      },
+      "row_ready_0": {
+        "direction": "O"
+      },
+      "data_out_valid_0": {
+        "direction": "O"
+      },
+      "data_out_1": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "relu_ready_0": {
+        "direction": "O"
+      },
+      "data_out_2": {
+        "direction": "O",
+        "left": "1023",
+        "right": "0"
+      },
+      "data_valid_out_0": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "MUX_Convolution_0": {
+        "vlnv": "xilinx.com:module_ref:MUX_Convolution:1.0",
+        "ip_revision": "1",
+        "xci_name": "Accelerator_MUX_Convolution_0_0",
+        "xci_path": "ip\\Accelerator_MUX_Convolution_0_0\\Accelerator_MUX_Convolution_0_0.xci",
+        "inst_hier_path": "MUX_Convolution_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "MUX_Convolution",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_0": {
+            "direction": "I"
+          },
+          "rst_0": {
+            "direction": "I"
+          },
+          "selector_0": {
+            "direction": "I"
+          },
+          "AR_B_0": {
+            "direction": "I"
+          },
+          "AW_A_0": {
+            "direction": "I"
+          },
+          "kernel_0": {
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "Stride_0": {
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "Padding_0": {
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "Bus_valid_Size_0": {
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "Bias_0": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "Data_in_0": {
+            "direction": "I",
+            "left": "1023",
+            "right": "0"
+          },
+          "mux_sel": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "CW_A": {
+            "direction": "O"
+          },
+          "CR_B": {
+            "direction": "O"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "4223",
+            "right": "0"
+          }
+        }
+      },
+      "MUX_Maxpool_0": {
+        "vlnv": "xilinx.com:module_ref:MUX_Maxpool:1.0",
+        "ip_revision": "1",
+        "xci_name": "Accelerator_MUX_Maxpool_0_0",
+        "xci_path": "ip\\Accelerator_MUX_Maxpool_0_0\\Accelerator_MUX_Maxpool_0_0.xci",
+        "inst_hier_path": "MUX_Maxpool_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "MUX_Maxpool",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_0": {
+            "direction": "I"
+          },
+          "reset_0": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "config_in_0": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "row_in_0": {
+            "direction": "I",
+            "left": "1023",
+            "right": "0"
+          },
+          "row_valid_0": {
+            "direction": "I"
+          },
+          "row_ready": {
+            "direction": "O"
+          },
+          "mux_sel": {
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "ready_transmit_0": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "1023",
+            "right": "0"
+          },
+          "data_out_valid": {
+            "direction": "O"
+          },
+          "target_pixels": {
+            "direction": "O",
+            "left": "9",
+            "right": "0"
+          }
+        }
+      },
+      "MUX_ReLU_0": {
+        "vlnv": "xilinx.com:module_ref:MUX_ReLU:1.0",
+        "ip_revision": "1",
+        "xci_name": "Accelerator_MUX_ReLU_0_0",
+        "xci_path": "ip\\Accelerator_MUX_ReLU_0_0\\Accelerator_MUX_ReLU_0_0.xci",
+        "inst_hier_path": "MUX_ReLU_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "MUX_ReLU",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_0": {
+            "direction": "I"
+          },
+          "reset_0": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "data_in_0": {
+            "direction": "I",
+            "left": "1023",
+            "right": "0"
+          },
+          "data_valid_0": {
+            "direction": "I"
+          },
+          "relu_ready": {
+            "direction": "O"
+          },
+          "mux_sel": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "M_ready_0": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "1023",
+            "right": "0"
+          },
+          "data_valid_out": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "AR_B_0_0_1": {
+        "ports": [
+          "AR_B_0_0",
+          "MUX_Convolution_0/AR_B_0",
+          "MUX_Maxpool_0/ready_transmit_0",
+          "MUX_ReLU_0/M_ready_0"
+        ]
+      },
+      "AW_A_0_0_1": {
+        "ports": [
+          "AW_A_0_0",
+          "MUX_Convolution_0/AW_A_0",
+          "MUX_Maxpool_0/row_valid_0",
+          "MUX_ReLU_0/data_valid_0"
+        ]
+      },
+      "Data_in_0_0_1": {
+        "ports": [
+          "Data_in_0_0",
+          "MUX_Convolution_0/Data_in_0",
+          "MUX_Maxpool_0/row_in_0",
+          "MUX_ReLU_0/data_in_0"
+        ]
+      },
+      "MUX_Convolution_0_CR_B": {
+        "ports": [
+          "MUX_Convolution_0/CR_B",
+          "CR_B_0"
+        ]
+      },
+      "MUX_Convolution_0_CW_A": {
+        "ports": [
+          "MUX_Convolution_0/CW_A",
+          "CW_A_0"
+        ]
+      },
+      "MUX_Convolution_0_data_out": {
+        "ports": [
+          "MUX_Convolution_0/data_out",
+          "data_out_0"
+        ]
+      },
+      "MUX_Maxpool_0_data_out": {
+        "ports": [
+          "MUX_Maxpool_0/data_out",
+          "data_out_1"
+        ]
+      },
+      "MUX_Maxpool_0_data_out_valid": {
+        "ports": [
+          "MUX_Maxpool_0/data_out_valid",
+          "data_out_valid_0"
+        ]
+      },
+      "MUX_Maxpool_0_row_ready": {
+        "ports": [
+          "MUX_Maxpool_0/row_ready",
+          "row_ready_0"
+        ]
+      },
+      "MUX_ReLU_0_data_out": {
+        "ports": [
+          "MUX_ReLU_0/data_out",
+          "data_out_2"
+        ]
+      },
+      "MUX_ReLU_0_data_valid_out": {
+        "ports": [
+          "MUX_ReLU_0/data_valid_out",
+          "data_valid_out_0"
+        ]
+      },
+      "MUX_ReLU_0_relu_ready": {
+        "ports": [
+          "MUX_ReLU_0/relu_ready",
+          "relu_ready_0"
+        ]
+      },
+      "clk_0_0_1": {
+        "ports": [
+          "clk_0_0",
+          "MUX_Convolution_0/clk_0",
+          "MUX_Maxpool_0/clk_0",
+          "MUX_ReLU_0/clk_0"
+        ]
+      },
+      "rst_0_0_1": {
+        "ports": [
+          "rst_0_0",
+          "MUX_Convolution_0/rst_0",
+          "MUX_Maxpool_0/reset_0",
+          "MUX_ReLU_0/reset_0"
+        ]
+      }
+    }
+  }
+}
