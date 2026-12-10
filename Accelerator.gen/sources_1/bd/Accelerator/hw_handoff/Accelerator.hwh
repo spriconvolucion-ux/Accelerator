@@ -1,0 +1,640 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Thu Dec 10 17:19:59 2026" VIVADOVERSION="2024.2">
+
+  <SYSTEMINFO ARCH="zynq" BOARD="digilentinc.com:zybo-z7-20:part0:1.1" DEVICE="7z020" NAME="Accelerator" PACKAGE="clg400" SPEEDGRADE="-1"/>
+
+  <EXTERNALPORTS>
+    <PORT DIR="I" NAME="AR_B_0" SIGIS="undef" SIGNAME="External_Ports_AR_B_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="AR_B"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="AR_B"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="AW_A_0" SIGIS="undef" SIGNAME="External_Ports_AW_A_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="AW_A"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="AW_A"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="Bias_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Bias_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="Bias"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="Bias"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="Bus_valid_Size_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Bus_valid_Size_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="Bus_valid_Size"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="Bus_valid_Size"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="CR_B_0" SIGIS="undef" SIGNAME="Convolution_0_CR_B">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="CR_B"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="CR_B_1" SIGIS="undef" SIGNAME="Convolution_1_CR_B">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_1" PORT="CR_B"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="CW_A_0" SIGIS="undef" SIGNAME="Convolution_0_CW_A">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="CW_A"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="CW_A_1" SIGIS="undef" SIGNAME="Convolution_1_CW_A">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_1" PORT="CW_A"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1023" NAME="Data_in_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Data_in_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="Data_in"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="Data_in"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="M_ready_0" SIGIS="undef" SIGNAME="External_Ports_M_ready_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="M_ready"/>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="M_ready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="Padding_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Padding_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="Padding"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="Padding"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="Stride_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Stride_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="Stride"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="Stride"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk_0" SIGIS="clk" SIGNAME="External_Ports_clk_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="clk"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="clk"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk_1" SIGIS="clk" SIGNAME="External_Ports_clk_1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="clk"/>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="clk"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk_2" SIGIS="clk" SIGNAME="External_Ports_clk_2">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="clk"/>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="clk"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="config_in_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_config_in_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="config_in"/>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="config_in"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1023" NAME="data_in_1" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_data_in_1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="data_in"/>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="data_in"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="4223" NAME="data_out_0" RIGHT="0" SIGIS="undef" SIGNAME="Convolution_0_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="4223" NAME="data_out_1" RIGHT="0" SIGIS="undef" SIGNAME="Convolution_1_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_1" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1023" NAME="data_out_2" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_0_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1023" NAME="data_out_3" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_1_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1023" NAME="data_out_4" RIGHT="0" SIGIS="undef" SIGNAME="ReLU_8B_0_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1023" NAME="data_out_5" RIGHT="0" SIGIS="undef" SIGNAME="ReLU_8B_1_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="data_out_valid_0" SIGIS="undef" SIGNAME="Maxpool_top_0_data_out_valid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="data_out_valid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="data_out_valid_1" SIGIS="undef" SIGNAME="Maxpool_top_1_data_out_valid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="data_out_valid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="data_valid_0" SIGIS="undef" SIGNAME="External_Ports_data_valid_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="data_valid"/>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="data_valid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="data_valid_out_0" SIGIS="undef" SIGNAME="ReLU_8B_0_data_valid_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="data_valid_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="data_valid_out_1" SIGIS="undef" SIGNAME="ReLU_8B_1_data_valid_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="data_valid_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="kernel_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_kernel_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="kernel"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="kernel"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="ready_transmit_0" SIGIS="undef" SIGNAME="External_Ports_ready_transmit_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="ready_transmit"/>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="ready_transmit"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="relu_ready_0" SIGIS="undef" SIGNAME="ReLU_8B_0_relu_ready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="relu_ready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="relu_ready_1" SIGIS="undef" SIGNAME="ReLU_8B_1_relu_ready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="relu_ready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="reset_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="reset"/>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="reset"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="reset_1" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="ReLU_8B_0" PORT="reset"/>
+        <CONNECTION INSTANCE="ReLU_8B_1" PORT="reset"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1023" NAME="row_in_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_row_in_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="row_in"/>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="row_in"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="row_ready_0" SIGIS="undef" SIGNAME="Maxpool_top_0_row_ready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="row_ready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="row_ready_1" SIGIS="undef" SIGNAME="Maxpool_top_1_row_ready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="row_ready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="row_valid_0" SIGIS="undef" SIGNAME="External_Ports_row_valid_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="row_valid"/>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="row_valid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="rst_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_rst_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_0" PORT="rst"/>
+        <CONNECTION INSTANCE="Convolution_1" PORT="rst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="selector_0" SIGIS="undef" SIGNAME="External_Ports_selector_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Convolution_1" PORT="selector"/>
+        <CONNECTION INSTANCE="Convolution_0" PORT="selector"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="9" NAME="target_pixels_0" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_0_target_pixels">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_0" PORT="target_pixels"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="9" NAME="target_pixels_1" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_1_target_pixels">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Maxpool_top_1" PORT="target_pixels"/>
+      </CONNECTIONS>
+    </PORT>
+  </EXTERNALPORTS>
+
+  <EXTERNALINTERFACES/>
+
+  <MODULES>
+    <MODULE COREREVISION="1" FULLNAME="/Convolution_0" HWVERSION="1.0" INSTANCE="Convolution_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="Convolution" VLNV="xilinx.com:module_ref:Convolution:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Bias_length" VALUE="8"/>
+        <PARAMETER NAME="Data_length" VALUE="128"/>
+        <PARAMETER NAME="Pad_value" VALUE="&quot;0&quot;"/>
+        <PARAMETER NAME="Component_Name" VALUE="Accelerator_Convolution_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="AR_B" SIGIS="undef" SIGNAME="External_Ports_AR_B_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="AR_B_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="AW_A" SIGIS="undef" SIGNAME="External_Ports_AW_A_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="AW_A_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="Bias" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Bias_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Bias_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="Bus_valid_Size" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Bus_valid_Size_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Bus_valid_Size_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="CR_B" SIGIS="undef" SIGNAME="Convolution_0_CR_B">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="CR_B_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="CW_A" SIGIS="undef" SIGNAME="Convolution_0_CW_A">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="CW_A_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1023" NAME="Data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Data_in_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Data_in_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="Padding" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Padding_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Padding_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="Stride" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Stride_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Stride_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="4223" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="Convolution_0_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="kernel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_kernel_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="kernel_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="rst" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_rst_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="rst_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="selector" SIGIS="undef" SIGNAME="External_Ports_selector_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="selector_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/Convolution_1" HWVERSION="1.0" INSTANCE="Convolution_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="Convolution" VLNV="xilinx.com:module_ref:Convolution:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Bias_length" VALUE="8"/>
+        <PARAMETER NAME="Data_length" VALUE="128"/>
+        <PARAMETER NAME="Pad_value" VALUE="&quot;0&quot;"/>
+        <PARAMETER NAME="Component_Name" VALUE="Accelerator_Convolution_0_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="AR_B" SIGIS="undef" SIGNAME="External_Ports_AR_B_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="AR_B_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="AW_A" SIGIS="undef" SIGNAME="External_Ports_AW_A_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="AW_A_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="Bias" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Bias_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Bias_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="Bus_valid_Size" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Bus_valid_Size_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Bus_valid_Size_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="CR_B" SIGIS="undef" SIGNAME="Convolution_1_CR_B">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="CR_B_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="CW_A" SIGIS="undef" SIGNAME="Convolution_1_CW_A">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="CW_A_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1023" NAME="Data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Data_in_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Data_in_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="Padding" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Padding_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Padding_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="Stride" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Stride_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Stride_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="4223" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="Convolution_1_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="kernel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_kernel_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="kernel_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="rst" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_rst_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="rst_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="selector" SIGIS="undef" SIGNAME="External_Ports_selector_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="selector_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/Maxpool_top_0" HWVERSION="1.0" INSTANCE="Maxpool_top_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="Maxpool_top" VLNV="xilinx.com:module_ref:Maxpool_top:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Max_M" VALUE="5"/>
+        <PARAMETER NAME="Max_N" VALUE="128"/>
+        <PARAMETER NAME="Max_S" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="Accelerator_Maxpool_top_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="config_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_config_in_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="config_in_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1023" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_0_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="data_out_valid" SIGIS="undef" SIGNAME="Maxpool_top_0_data_out_valid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_valid_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="ready_transmit" SIGIS="undef" SIGNAME="External_Ports_ready_transmit_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="ready_transmit_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="reset" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1023" NAME="row_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_row_in_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="row_in_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="row_ready" SIGIS="undef" SIGNAME="Maxpool_top_0_row_ready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="row_ready_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="row_valid" SIGIS="undef" SIGNAME="External_Ports_row_valid_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="row_valid_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="9" NAME="target_pixels" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_0_target_pixels">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="target_pixels_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/Maxpool_top_1" HWVERSION="1.0" INSTANCE="Maxpool_top_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="Maxpool_top" VLNV="xilinx.com:module_ref:Maxpool_top:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Max_M" VALUE="5"/>
+        <PARAMETER NAME="Max_N" VALUE="128"/>
+        <PARAMETER NAME="Max_S" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="Accelerator_Maxpool_top_0_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="config_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_config_in_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="config_in_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1023" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_1_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="data_out_valid" SIGIS="undef" SIGNAME="Maxpool_top_1_data_out_valid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_valid_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="ready_transmit" SIGIS="undef" SIGNAME="External_Ports_ready_transmit_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="ready_transmit_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="reset" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1023" NAME="row_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_row_in_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="row_in_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="row_ready" SIGIS="undef" SIGNAME="Maxpool_top_1_row_ready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="row_ready_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="row_valid" SIGIS="undef" SIGNAME="External_Ports_row_valid_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="row_valid_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="9" NAME="target_pixels" RIGHT="0" SIGIS="undef" SIGNAME="Maxpool_top_1_target_pixels">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="target_pixels_1"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/ReLU_8B_0" HWVERSION="1.0" INSTANCE="ReLU_8B_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="ReLU_8B" VLNV="xilinx.com:module_ref:ReLU_8B:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Num_bytes" VALUE="128"/>
+        <PARAMETER NAME="Component_Name" VALUE="Accelerator_ReLU_8B_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="M_ready" SIGIS="undef" SIGNAME="External_Ports_M_ready_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="M_ready_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1023" NAME="data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_data_in_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_in_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1023" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="ReLU_8B_0_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_4"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="data_valid" SIGIS="undef" SIGNAME="External_Ports_data_valid_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_valid_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="data_valid_out" SIGIS="undef" SIGNAME="ReLU_8B_0_data_valid_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_valid_out_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="relu_ready" SIGIS="undef" SIGNAME="ReLU_8B_0_relu_ready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="relu_ready_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="reset" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_1"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/ReLU_8B_1" HWVERSION="1.0" INSTANCE="ReLU_8B_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="ReLU_8B" VLNV="xilinx.com:module_ref:ReLU_8B:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Num_bytes" VALUE="128"/>
+        <PARAMETER NAME="Component_Name" VALUE="Accelerator_ReLU_8B_0_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="M_ready" SIGIS="undef" SIGNAME="External_Ports_M_ready_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="M_ready_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1023" NAME="data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_data_in_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_in_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1023" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="ReLU_8B_1_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_5"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="data_valid" SIGIS="undef" SIGNAME="External_Ports_data_valid_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_valid_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="data_valid_out" SIGIS="undef" SIGNAME="ReLU_8B_1_data_valid_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_valid_out_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="relu_ready" SIGIS="undef" SIGNAME="ReLU_8B_1_relu_ready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="relu_ready_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="reset" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_1"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+  </MODULES>
+
+</EDKSYSTEM>
