@@ -46,8 +46,8 @@
 -- 
 -- DO NOT MODIFY THIS FILE.
 
--- IP VLNV: xilinx.com:user:Convolution:1.0
--- IP Revision: 2
+-- IP VLNV: xilinx.com:hola:Convolution:1.0
+-- IP Revision: 5
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
@@ -104,7 +104,7 @@ ARCHITECTURE Convolution_Convolution_3_1_arch OF Convolution_Convolution_3_1 IS
   ATTRIBUTE CHECK_LICENSE_TYPE : STRING;
   ATTRIBUTE CHECK_LICENSE_TYPE OF Convolution_Convolution_3_1_arch : ARCHITECTURE IS "Convolution_Convolution_3_1,Convolution,{}";
   ATTRIBUTE CORE_GENERATION_INFO : STRING;
-  ATTRIBUTE CORE_GENERATION_INFO OF Convolution_Convolution_3_1_arch: ARCHITECTURE IS "Convolution_Convolution_3_1,Convolution,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=Convolution,x_ipVersion=1.0,x_ipCoreRevision=2,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Data_length=128,Bias_length=8,reset_polarity=1,Pad_value=0}";
+  ATTRIBUTE CORE_GENERATION_INFO OF Convolution_Convolution_3_1_arch: ARCHITECTURE IS "Convolution_Convolution_3_1,Convolution,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=hola,x_ipName=Convolution,x_ipVersion=1.0,x_ipCoreRevision=5,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Data_length=128,Bias_length=8,reset_polarity=1,Pad_value=0}";
   ATTRIBUTE IP_DEFINITION_SOURCE : STRING;
   ATTRIBUTE IP_DEFINITION_SOURCE OF Convolution_Convolution_3_1_arch: ARCHITECTURE IS "package_project";
   ATTRIBUTE X_INTERFACE_INFO : STRING;

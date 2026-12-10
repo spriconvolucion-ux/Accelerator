@@ -8,18 +8,13 @@
 module Convolution (
   AR_B_0,
   AW_A_0,
-  Bias_0,
-  Bus_valid_Size_0,
-  Data_in_0,
-  Padding_0,
-  Stride_0,
-  clk_0,
-  kernel_0,
-  rst_0,
-  selector_0,
   CR_B_0,
   CW_A_0,
+  Data_in_0,
+  clk_0,
   data_out_0,
+  reset,
+  selector_0,
   CR_B_1,
   CW_A_1,
   data_out_1,
@@ -72,33 +67,23 @@ module Convolution (
   (* X_INTERFACE_IGNORE = "true" *)
   input AW_A_0;
   (* X_INTERFACE_IGNORE = "true" *)
-  input [7:0]Bias_0;
-  (* X_INTERFACE_IGNORE = "true" *)
-  input [2:0]Bus_valid_Size_0;
-  (* X_INTERFACE_IGNORE = "true" *)
-  input [1023:0]Data_in_0;
-  (* X_INTERFACE_IGNORE = "true" *)
-  input [1:0]Padding_0;
-  (* X_INTERFACE_IGNORE = "true" *)
-  input [1:0]Stride_0;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK" *)
-  (* X_INTERFACE_MODE = "slave CLK.CLK_0" *)
-  (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, ASSOCIATED_RESET rst_0, INSERT_VIP 0" *)
-  input clk_0;
-  (* X_INTERFACE_IGNORE = "true" *)
-  input [1:0]kernel_0;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RST_0 RST" *)
-  (* X_INTERFACE_MODE = "slave RST.RST_0" *)
-  (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RST_0, POLARITY ACTIVE_LOW, INSERT_VIP 0" *)
-  input rst_0;
-  (* X_INTERFACE_IGNORE = "true" *)
-  input selector_0;
-  (* X_INTERFACE_IGNORE = "true" *)
   output CR_B_0;
   (* X_INTERFACE_IGNORE = "true" *)
   output CW_A_0;
   (* X_INTERFACE_IGNORE = "true" *)
+  input [1023:0]Data_in_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK" *)
+  (* X_INTERFACE_MODE = "slave CLK.CLK_0" *)
+  (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, ASSOCIATED_RESET reset, INSERT_VIP 0" *)
+  input clk_0;
+  (* X_INTERFACE_IGNORE = "true" *)
   output [4223:0]data_out_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RESET RST" *)
+  (* X_INTERFACE_MODE = "slave RST.RESET" *)
+  (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RESET, POLARITY ACTIVE_LOW, INSERT_VIP 0" *)
+  input reset;
+  (* X_INTERFACE_IGNORE = "true" *)
+  input selector_0;
   (* X_INTERFACE_IGNORE = "true" *)
   output CR_B_1;
   (* X_INTERFACE_IGNORE = "true" *)

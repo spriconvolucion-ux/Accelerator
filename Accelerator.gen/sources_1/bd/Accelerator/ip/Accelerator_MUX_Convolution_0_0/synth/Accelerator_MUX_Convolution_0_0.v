@@ -57,15 +57,10 @@
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module Accelerator_MUX_Convolution_0_0 (
   clk_0,
-  rst_0,
+  reset,
   selector_0,
   AR_B_0,
   AW_A_0,
-  kernel_0,
-  Stride_0,
-  Padding_0,
-  Bus_valid_Size_0,
-  Bias_0,
   Data_in_0,
   mux_sel,
   CW_A,
@@ -74,15 +69,13 @@ module Accelerator_MUX_Convolution_0_0 (
 );
 
 input wire clk_0;
-input wire rst_0;
+(* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 reset RST" *)
+(* X_INTERFACE_MODE = "slave" *)
+(* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME reset, POLARITY ACTIVE_LOW, INSERT_VIP 0" *)
+input wire reset;
 input wire selector_0;
 input wire AR_B_0;
 input wire AW_A_0;
-input wire [1 : 0] kernel_0;
-input wire [1 : 0] Stride_0;
-input wire [1 : 0] Padding_0;
-input wire [2 : 0] Bus_valid_Size_0;
-input wire [7 : 0] Bias_0;
 input wire [1023 : 0] Data_in_0;
 input wire [3 : 0] mux_sel;
 output wire CW_A;
@@ -91,15 +84,10 @@ output wire [4223 : 0] data_out;
 
   MUX_Convolution inst (
     .clk_0(clk_0),
-    .rst_0(rst_0),
+    .reset(reset),
     .selector_0(selector_0),
     .AR_B_0(AR_B_0),
     .AW_A_0(AW_A_0),
-    .kernel_0(kernel_0),
-    .Stride_0(Stride_0),
-    .Padding_0(Padding_0),
-    .Bus_valid_Size_0(Bus_valid_Size_0),
-    .Bias_0(Bias_0),
     .Data_in_0(Data_in_0),
     .mux_sel(mux_sel),
     .CW_A(CW_A),

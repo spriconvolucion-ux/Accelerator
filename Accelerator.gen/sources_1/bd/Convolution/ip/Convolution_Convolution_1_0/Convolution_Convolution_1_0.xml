@@ -140,11 +140,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Wed Dec 09 22:55:19 UTC 2026</spirit:value>
+            <spirit:value>Thu Dec 10 20:34:10 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:5f02f846</spirit:value>
+            <spirit:value>9:8a3435df</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -159,11 +159,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Wed Dec 09 22:55:19 UTC 2026</spirit:value>
+            <spirit:value>Thu Dec 10 20:34:10 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:e65d2306</spirit:value>
+            <spirit:value>9:962ceb34</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -174,7 +174,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:e65d2306</spirit:value>
+            <spirit:value>9:962ceb34</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -188,11 +188,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Wed Dec 09 22:56:40 UTC 2026</spirit:value>
+            <spirit:value>Thu Dec 10 20:37:27 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:e65d2306</spirit:value>
+            <spirit:value>9:962ceb34</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -203,7 +203,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:e65d2306</spirit:value>
+            <spirit:value>9:962ceb34</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -219,11 +219,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Wed Dec 09 22:55:20 UTC 2026</spirit:value>
+            <spirit:value>Thu Dec 10 20:34:11 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:5f02f846</spirit:value>
+            <spirit:value>9:8a3435df</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -239,11 +239,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Wed Dec 09 22:55:20 UTC 2026</spirit:value>
+            <spirit:value>Thu Dec 10 20:34:11 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:e65d2306</spirit:value>
+            <spirit:value>9:962ceb34</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -487,190 +487,190 @@
     <spirit:fileSet>
       <spirit:name>xilinx_anylanguagebehavioralsimulation_view_fileset</spirit:name>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/constantes_pkg.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/constantes_pkg.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_Registros.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_Registros.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Bias_and_sum.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Bias_and_sum.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Control_Bus_in.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Control_Bus_in.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Control_Bus_out.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Control_Bus_out.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Demux.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Demux.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Mask_Matriz.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Mask_Matriz.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Mask_kernel.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Mask_kernel.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registro_paralelo_serie.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registro_paralelo_serie.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registro_serie_paralelo.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registro_serie_paralelo.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Kernel.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Kernel.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Matriz_FFD.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Matriz_FFD.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Matriz_LUTs.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Matriz_LUTs.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Matriz.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Matriz.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Valid_Data.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Valid_Data.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E1.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E1.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E2.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E2.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E3.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E3.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E4.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E4.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E5.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E5.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Adder_tree.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Adder_tree.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Mask_Adder_tree.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Mask_Adder_tree.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Convolution.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Convolution.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
       <spirit:name>xilinx_anylanguagesynthesis_view_fileset</spirit:name>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/constantes_pkg.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/constantes_pkg.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_Registros.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_Registros.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Bias_and_sum.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Bias_and_sum.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Control_Bus_in.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Control_Bus_in.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Control_Bus_out.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Control_Bus_out.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Demux.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Demux.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Mask_Matriz.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Mask_Matriz.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Mask_kernel.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Mask_kernel.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registro_paralelo_serie.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registro_paralelo_serie.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registro_serie_paralelo.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registro_serie_paralelo.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Kernel.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Kernel.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Matriz_FFD.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Matriz_FFD.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Matriz_LUTs.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Matriz_LUTs.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Registros_Matriz.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Registros_Matriz.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Valid_Data.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Valid_Data.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E1.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E1.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E2.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E2.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E3.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E3.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E4.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E4.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/AT_E5.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/AT_E5.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Adder_tree.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Adder_tree.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Mask_Adder_tree.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Mask_Adder_tree.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>../../ipshared/7e9e/Convolution_v3.srcs/sources_1/new/Convolution.vhd</spirit:name>
+        <spirit:name>../../ipshared/c779/Convolution_v3.srcs/sources_1/new/Convolution.vhd</spirit:name>
         <spirit:userFileType>vhdlSource-2008</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
@@ -740,11 +740,6 @@
       <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.Bias_length">8</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
-      <spirit:name>reset_polarity</spirit:name>
-      <spirit:displayName>Reset Polarity</spirit:displayName>
-      <spirit:value spirit:format="bitString" spirit:resolve="user" spirit:id="PARAM_VALUE.reset_polarity" spirit:bitStringLength="1">&quot;1&quot;</spirit:value>
-    </spirit:parameter>
-    <spirit:parameter>
       <spirit:name>Pad_value</spirit:name>
       <spirit:displayName>Pad Value</spirit:displayName>
       <spirit:value spirit:format="bitString" spirit:resolve="user" spirit:id="PARAM_VALUE.Pad_value" spirit:bitStringLength="1">&quot;0&quot;</spirit:value>
@@ -758,7 +753,7 @@
     <xilinx:coreExtensions>
       <xilinx:displayName>Convolution_v1_0</xilinx:displayName>
       <xilinx:definitionSource>package_project</xilinx:definitionSource>
-      <xilinx:coreRevision>2</xilinx:coreRevision>
+      <xilinx:coreRevision>5</xilinx:coreRevision>
       <xilinx:configElementInfos>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.CLK.ASSOCIATED_BUSIF" xilinx:valuePermission="bd_and_user"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.CLK.ASSOCIATED_PORT" xilinx:valuePermission="bd_and_user"/>
@@ -773,10 +768,10 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2024.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="25031715"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="95d4ccfc"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="a245dc81"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="4f46f198"/>
       <xilinx:checksum xilinx:scope="hdlParameters" xilinx:value="2b60d1c3"/>
-      <xilinx:checksum xilinx:scope="parameters" xilinx:value="66cb27ad"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="af1e7a7b"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>
 </spirit:component>

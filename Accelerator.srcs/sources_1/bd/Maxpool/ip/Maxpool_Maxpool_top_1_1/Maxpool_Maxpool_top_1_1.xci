@@ -5,7 +5,7 @@
     "cell_name": "Maxpool_top_5",
     "component_reference": "xilinx.com:user:Maxpool_top:1.0",
     "ip_revision": "2",
-    "gen_directory": "../../../../../../Accelerator.gen/sources_1/bd/Maxpool/ip/Maxpool_Maxpool_top_1_1",
+    "gen_directory": "../../../../../../../../../../../../users/liese_3/documents/convolucion/proyectosvivado/accelerator/tmp_edit_project.gen/sources_1/ip/Maxpool_Maxpool_top_1_1",
     "parameters": {
       "component_parameters": {
         "Max_M": [ { "value": "5", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -35,11 +35,11 @@
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
         "IPREVISION": [ { "value": "2" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "../../../../../../Accelerator.gen/sources_1/bd/Maxpool/ip/Maxpool_Maxpool_top_1_1" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../../../../../../../users/liese_3/documents/convolucion/proyectosvivado/accelerator/tmp_edit_project.gen/sources_1/ip/Maxpool_Maxpool_top_1_1" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
-        "SHAREDDIR": [ { "value": "../../ipshared" } ],
+        "SHAREDDIR": [ { "value": "." } ],
         "SWVERSION": [ { "value": "2024.2" } ],
-        "SYNTHESISFLOW": [ { "value": "OUT_OF_CONTEXT" } ]
+        "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
       }
     },
     "boundary": {

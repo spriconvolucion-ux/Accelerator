@@ -2,11 +2,11 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
--- Date        : Wed Dec  9 16:56:10 2026
+-- Date        : Thu Dec 10 14:37:26 2026
 -- Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode funcsim -rename_top Convolution_Convolution_1_0 -prefix
---               Convolution_Convolution_1_0_ Convolution_Convolution_0_0_sim_netlist.vhdl
--- Design      : Convolution_Convolution_0_0
+-- Command     : write_vhdl -force -mode funcsim
+--               c:/Users/liese_3/Documents/Convolucion/ProyectosVivado/Accelerator/Accelerator.gen/sources_1/bd/Convolution/ip/Convolution_Convolution_1_0/Convolution_Convolution_1_0_sim_netlist.vhdl
+-- Design      : Convolution_Convolution_1_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
 -- Device      : xc7z020clg400-1
@@ -35,6 +35,8 @@ entity Convolution_Convolution_1_0_AT_E1 is
     \P_reg[2]_2\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     kernel : in STD_LOGIC_VECTOR ( 1 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_AT_E1 : entity is "AT_E1";
 end Convolution_Convolution_1_0_AT_E1;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_AT_E1 is
@@ -561,6 +563,8 @@ entity Convolution_Convolution_1_0_AT_E2 is
     \s1_reg[3]_2\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     \s1_reg[3]_3\ : in STD_LOGIC_VECTOR ( 47 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_AT_E2 : entity is "AT_E2";
 end Convolution_Convolution_1_0_AT_E2;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_AT_E2 is
@@ -1069,6 +1073,8 @@ entity Convolution_Convolution_1_0_AT_E3 is
     \s2_reg[1]_1\ : in STD_LOGIC_VECTOR ( 16 downto 0 );
     \s2_reg[1]_2\ : in STD_LOGIC_VECTOR ( 47 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_AT_E3 : entity is "AT_E3";
 end Convolution_Convolution_1_0_AT_E3;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_AT_E3 is
@@ -1346,6 +1352,8 @@ entity Convolution_Convolution_1_0_AT_E4 is
     \s3_reg[0][18]_1\ : in STD_LOGIC_VECTOR ( 16 downto 0 );
     clk : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_AT_E4 : entity is "AT_E4";
 end Convolution_Convolution_1_0_AT_E4;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_AT_E4 is
@@ -1843,6 +1851,8 @@ entity Convolution_Convolution_1_0_AT_E5 is
     \s4_reg[0][19]_1\ : in STD_LOGIC_VECTOR ( 2 downto 0 );
     clk : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_AT_E5 : entity is "AT_E5";
 end Convolution_Convolution_1_0_AT_E5;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_AT_E5 is
@@ -2769,6 +2779,8 @@ entity Convolution_Convolution_1_0_Bias_and_sum is
     \captured_data_reg[15]\ : in STD_LOGIC_VECTOR ( 3 downto 0 );
     \captured_data_reg[19]\ : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Bias_and_sum : entity is "Bias_and_sum";
 end Convolution_Convolution_1_0_Bias_and_sum;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Bias_and_sum is
@@ -2904,6 +2916,8 @@ entity Convolution_Convolution_1_0_Control_Bus_in is
     kernel : in STD_LOGIC_VECTOR ( 1 downto 0 );
     Data_in : in STD_LOGIC_VECTOR ( 1023 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Control_Bus_in : entity is "Control_Bus_in";
 end Convolution_Convolution_1_0_Control_Bus_in;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Control_Bus_in is
@@ -16656,6 +16670,8 @@ entity Convolution_Convolution_1_0_Control_Bus_out is
     AR_B : in STD_LOGIC;
     VALID_OUT : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Control_Bus_out : entity is "Control_Bus_out";
 end Convolution_Convolution_1_0_Control_Bus_out;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Control_Bus_out is
@@ -18190,6 +18206,8 @@ entity Convolution_Convolution_1_0_Demux is
     Q : in STD_LOGIC_VECTOR ( 7 downto 0 );
     SEL : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Demux : entity is "Demux";
 end Convolution_Convolution_1_0_Demux;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Demux is
@@ -18305,6 +18323,8 @@ entity Convolution_Convolution_1_0_Mask_Matriz is
     \Registros_reg[7][7]_1\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     \Registros_reg[8][7]_0\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Mask_Matriz : entity is "Mask_Matriz";
 end Convolution_Convolution_1_0_Mask_Matriz;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Mask_Matriz is
@@ -19628,6 +19648,8 @@ entity Convolution_Convolution_1_0_Mask_kernel is
     \Registros_reg[7][7]_1\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     \Registros_reg[8][7]_0\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Mask_kernel : entity is "Mask_kernel";
 end Convolution_Convolution_1_0_Mask_kernel;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Mask_kernel is
@@ -20887,6 +20909,8 @@ entity Convolution_Convolution_1_0_Registro_paralelo_serie is
     clk : in STD_LOGIC;
     AR : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Registro_paralelo_serie : entity is "Registro_paralelo_serie";
 end Convolution_Convolution_1_0_Registro_paralelo_serie;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Registro_paralelo_serie is
@@ -29388,6 +29412,8 @@ entity Convolution_Convolution_1_0_Registro_serie_paralelo is
     \Registro_corrimiento_reg[4223]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     AR : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Registro_serie_paralelo : entity is "Registro_serie_paralelo";
 end Convolution_Convolution_1_0_Registro_serie_paralelo;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Registro_serie_paralelo is
@@ -51760,6 +51786,8 @@ entity Convolution_Convolution_1_0_Registros_Kernel is
     clk : in STD_LOGIC;
     rst : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Registros_Kernel : entity is "Registros_Kernel";
 end Convolution_Convolution_1_0_Registros_Kernel;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Registros_Kernel is
@@ -52379,6 +52407,8 @@ entity Convolution_Convolution_1_0_Registros_Matriz_FFD is
     \Registros_reg[3][7]_1\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     \Registros_reg[6][7]_1\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Registros_Matriz_FFD : entity is "Registros_Matriz_FFD";
 end Convolution_Convolution_1_0_Registros_Matriz_FFD;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Registros_Matriz_FFD is
@@ -52986,6 +53016,8 @@ entity Convolution_Convolution_1_0_Registros_Matriz_LUTs is
     \Registros_LUTs_reg[0][63][7]_srl32_0\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     rst : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Registros_Matriz_LUTs : entity is "Registros_Matriz_LUTs";
 end Convolution_Convolution_1_0_Registros_Matriz_LUTs;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Registros_Matriz_LUTs is
@@ -54458,6 +54490,8 @@ entity Convolution_Convolution_1_0_Valid_Data is
     \FSM_onehot_Est_reg[18]_0\ : in STD_LOGIC;
     EN_1M : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Valid_Data : entity is "Valid_Data";
 end Convolution_Convolution_1_0_Valid_Data;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Valid_Data is
@@ -64318,6 +64352,8 @@ entity Convolution_Convolution_1_0_Adder_tree is
     \s1_reg[3]\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     \s1_reg[3]_0\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Adder_tree : entity is "Adder_tree";
 end Convolution_Convolution_1_0_Adder_tree;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Adder_tree is
@@ -66505,6 +66541,8 @@ entity Convolution_Convolution_1_0_Registros_Matriz is
     D : in STD_LOGIC_VECTOR ( 7 downto 0 );
     rst : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Registros_Matriz : entity is "Registros_Matriz";
 end Convolution_Convolution_1_0_Registros_Matriz;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Registros_Matriz is
@@ -66607,6 +66645,8 @@ entity Convolution_Convolution_1_0_Convolution is
     selector : in STD_LOGIC;
     Data_in : in STD_LOGIC_VECTOR ( 1023 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of Convolution_Convolution_1_0_Convolution : entity is "Convolution";
 end Convolution_Convolution_1_0_Convolution;
 
 architecture STRUCTURE of Convolution_Convolution_1_0_Convolution is
@@ -66996,7 +67036,7 @@ entity Convolution_Convolution_1_0 is
   attribute NotValidForBitStream : boolean;
   attribute NotValidForBitStream of Convolution_Convolution_1_0 : entity is true;
   attribute CHECK_LICENSE_TYPE : string;
-  attribute CHECK_LICENSE_TYPE of Convolution_Convolution_1_0 : entity is "Convolution_Convolution_0_0,Convolution,{}";
+  attribute CHECK_LICENSE_TYPE of Convolution_Convolution_1_0 : entity is "Convolution_Convolution_1_0,Convolution,{}";
   attribute downgradeipidentifiedwarnings : string;
   attribute downgradeipidentifiedwarnings of Convolution_Convolution_1_0 : entity is "yes";
   attribute ip_definition_source : string;

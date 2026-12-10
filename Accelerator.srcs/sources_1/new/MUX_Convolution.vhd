@@ -1,5 +1,5 @@
 ----------------------------------------------------------------------------------
--- Modulo : MUX_Convolution
+-- Modulo : Convolution_top
 -- Instancia Convolution_wrapper (Verilog) y multiplexa sus 16 canales de salida
 -- (CW_A, CR_B y data_out) usando mux_sel.
 ----------------------------------------------------------------------------------
@@ -11,17 +11,12 @@ entity MUX_Convolution is
     port (
         -- Reloj y reset
         clk_0            : in  std_logic;
-        rst_0            : in  std_logic;
+        reset            : in  std_logic;
 
-        -- Control y configuracion
+        -- Control
         selector_0       : in  std_logic;
         AR_B_0           : in  std_logic;
         AW_A_0           : in  std_logic;
-        kernel_0         : in  std_logic_vector(1 downto 0);
-        Stride_0         : in  std_logic_vector(1 downto 0);
-        Padding_0        : in  std_logic_vector(1 downto 0);
-        Bus_valid_Size_0 : in  std_logic_vector(2 downto 0);
-        Bias_0           : in  std_logic_vector(7 downto 0);
 
         -- Datos de entrada
         Data_in_0        : in  std_logic_vector(1023 downto 0);
@@ -42,8 +37,6 @@ architecture Structural of MUX_Convolution is
         port (
             AR_B_0           : in  std_logic;
             AW_A_0           : in  std_logic;
-            Bias_0           : in  std_logic_vector(7 downto 0);
-            Bus_valid_Size_0 : in  std_logic_vector(2 downto 0);
             CR_B_0           : out std_logic;
             CR_B_1           : out std_logic;
             CR_B_2           : out std_logic;
@@ -77,12 +70,9 @@ architecture Structural of MUX_Convolution is
             CW_A_14          : out std_logic;
             CW_A_15          : out std_logic;
             Data_in_0        : in  std_logic_vector(1023 downto 0);
-            Padding_0        : in  std_logic_vector(1 downto 0);
-            Stride_0         : in  std_logic_vector(1 downto 0);
             clk_0            : in  std_logic;
             data_out_0       : out std_logic_vector(4223 downto 0);
-            kernel_0         : in  std_logic_vector(1 downto 0);
-            rst_0            : in  std_logic;
+            reset            : in  std_logic;
             selector_0       : in  std_logic;
             data_out_1       : out std_logic_vector(4223 downto 0);
             data_out_2       : out std_logic_vector(4223 downto 0);
@@ -115,15 +105,10 @@ begin
         port map (
             -- Entradas
             clk_0            => clk_0,
-            rst_0            => rst_0,
+            reset            => reset,
             selector_0       => selector_0,
             AR_B_0           => AR_B_0,
             AW_A_0           => AW_A_0,
-            kernel_0         => kernel_0,
-            Stride_0         => Stride_0,
-            Padding_0        => Padding_0,
-            Bus_valid_Size_0 => Bus_valid_Size_0,
-            Bias_0           => Bias_0,
             Data_in_0        => Data_in_0,
 
             -- CR_B

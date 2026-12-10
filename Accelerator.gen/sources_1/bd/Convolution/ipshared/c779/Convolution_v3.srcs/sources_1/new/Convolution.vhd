@@ -6,7 +6,6 @@ entity Convolution is
     generic(
         Data_length    : integer   := 128;
         Bias_length    : integer   := 8;
-        reset_polarity : std_logic := '1';
         Pad_value      : std_logic := '0'
     );
     Port( 
@@ -44,7 +43,7 @@ begin
     generic map(
         Register_kernel_size => Max_kernel_size*Max_kernel_size,
         kernel_plus          => kernel_plus,
-        reset_polarity       => reset_polarity,
+        reset_polarity       => '1',
         matriz_size          => Data_length
     )
     port map(
@@ -68,7 +67,7 @@ begin
     Parallel_Serial_Register : entity work.Registro_paralelo_serie
     generic map(
         Data_length    => Data_length,
-        reset_polarity => reset_polarity,
+        reset_polarity => '1',
         Pad_words      => Max_pad_words,
         kernel_plus    => kernel_plus,
         Pad_value      => Pad_value
@@ -96,7 +95,7 @@ begin
     Kernel_Registers : entity work.Registros_kernel -- FDRE
     generic map(
         Data_length    => Data_size,
-        reset_polarity => reset_polarity,
+        reset_polarity => '1',
         NUM_REGS       => Max_kernel_size*Max_kernel_size
     )    
     port map(
@@ -110,7 +109,7 @@ begin
     Matrix_Registers : entity work.Registros_Matriz -- FDRE y SRLC32E
     generic map(
         Data_length    => Data_size,
-        reset_polarity => reset_polarity,
+        reset_polarity => '1',
         Matriz_size    => Data_length + 2*Max_pad_words, --132
         kernel_plus    => kernel_plus,
         KERNEL_SIZE    => Max_kernel_size
@@ -127,7 +126,7 @@ begin
     generic map(
         DELAY_AdderTree_Enable => 1,
         DELAY_VALID_OUT        => 6,
-        reset_polarity         => reset_polarity
+        reset_polarity         => '1'
     )
     port map(
         clk                    => clk,
@@ -203,7 +202,7 @@ begin
         
     CBO : entity work.Control_Bus_out
     generic map(
-        reset_polarity => reset_polarity
+        reset_polarity => '1'
     )    
     port map(
         clk            => clk,
@@ -225,7 +224,7 @@ begin
     generic map(
         DATA_WIDTH     => 32,
         TOTAL_WIDTH    => 32*132,
-        reset_polarity => reset_polarity
+        reset_polarity => '1'
     )
     port map(
         clk            => clk,

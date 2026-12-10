@@ -1,148 +1,146 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.229469",
-   "Default View_TopLeft":"-3103,-100",
+   "Default View_ScaleFactor":"0.362763",
+   "Default View_TopLeft":"-2605,2340",
    "ExpandedHierarchyInLayout":"",
-   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
 #  -string -flagsOSRD
-preplace port port-id_AR_B_0 -pg 1 -lvl 0 -x -50 -y 180 -defaultsOSRD
-preplace port port-id_AW_A_0 -pg 1 -lvl 0 -x -50 -y 150 -defaultsOSRD
-preplace port port-id_clk_0 -pg 1 -lvl 0 -x -50 -y 60 -defaultsOSRD
-preplace port port-id_rst_0 -pg 1 -lvl 0 -x -50 -y 120 -defaultsOSRD
-preplace port port-id_selector_0 -pg 1 -lvl 0 -x -50 -y 90 -defaultsOSRD
-preplace port port-id_CR_B_0 -pg 1 -lvl 2 -x 410 -y 150 -defaultsOSRD
-preplace port port-id_CW_A_0 -pg 1 -lvl 2 -x 410 -y 120 -defaultsOSRD
-preplace port port-id_CR_B_1 -pg 1 -lvl 2 -x 410 -y 450 -defaultsOSRD
-preplace port port-id_CW_A_1 -pg 1 -lvl 2 -x 410 -y 420 -defaultsOSRD
-preplace port port-id_CR_B_2 -pg 1 -lvl 2 -x 410 -y 2250 -defaultsOSRD
-preplace port port-id_CW_A_2 -pg 1 -lvl 2 -x 410 -y 2220 -defaultsOSRD
-preplace port port-id_CR_B_3 -pg 1 -lvl 2 -x 410 -y 3150 -defaultsOSRD
-preplace port port-id_CW_A_3 -pg 1 -lvl 2 -x 410 -y 3120 -defaultsOSRD
-preplace port port-id_CR_B_4 -pg 1 -lvl 2 -x 410 -y 3450 -defaultsOSRD
-preplace port port-id_CW_A_4 -pg 1 -lvl 2 -x 410 -y 3420 -defaultsOSRD
-preplace port port-id_CR_B_5 -pg 1 -lvl 2 -x 410 -y 3750 -defaultsOSRD
-preplace port port-id_CW_A_5 -pg 1 -lvl 2 -x 410 -y 3720 -defaultsOSRD
-preplace port port-id_CR_B_6 -pg 1 -lvl 2 -x 410 -y 4050 -defaultsOSRD
-preplace port port-id_CW_A_6 -pg 1 -lvl 2 -x 410 -y 4020 -defaultsOSRD
-preplace port port-id_CR_B_7 -pg 1 -lvl 2 -x 410 -y 4350 -defaultsOSRD
-preplace port port-id_CW_A_7 -pg 1 -lvl 2 -x 410 -y 4320 -defaultsOSRD
-preplace port port-id_CR_B_8 -pg 1 -lvl 2 -x 410 -y 2550 -defaultsOSRD
-preplace port port-id_CW_A_8 -pg 1 -lvl 2 -x 410 -y 2520 -defaultsOSRD
-preplace port port-id_CR_B_9 -pg 1 -lvl 2 -x 410 -y 2850 -defaultsOSRD
-preplace port port-id_CW_A_9 -pg 1 -lvl 2 -x 410 -y 2820 -defaultsOSRD
-preplace port port-id_CR_B_10 -pg 1 -lvl 2 -x 410 -y 750 -defaultsOSRD
-preplace port port-id_CW_A_10 -pg 1 -lvl 2 -x 410 -y 720 -defaultsOSRD
-preplace port port-id_CR_B_11 -pg 1 -lvl 2 -x 410 -y 1050 -defaultsOSRD
-preplace port port-id_CW_A_11 -pg 1 -lvl 2 -x 410 -y 1020 -defaultsOSRD
-preplace port port-id_CR_B_12 -pg 1 -lvl 2 -x 410 -y 1650 -defaultsOSRD
-preplace port port-id_CW_A_12 -pg 1 -lvl 2 -x 410 -y 1620 -defaultsOSRD
-preplace port port-id_CR_B_13 -pg 1 -lvl 2 -x 410 -y 1950 -defaultsOSRD
-preplace port port-id_CW_A_13 -pg 1 -lvl 2 -x 410 -y 1920 -defaultsOSRD
-preplace port port-id_CR_B_14 -pg 1 -lvl 2 -x 410 -y 1350 -defaultsOSRD
-preplace port port-id_CW_A_14 -pg 1 -lvl 2 -x 410 -y 1320 -defaultsOSRD
-preplace port port-id_CR_B_15 -pg 1 -lvl 2 -x 410 -y 4650 -defaultsOSRD
-preplace port port-id_CW_A_15 -pg 1 -lvl 2 -x 410 -y 4620 -defaultsOSRD
-preplace portBus Bias_0 -pg 1 -lvl 0 -x -50 -y 580 -defaultsOSRD
-preplace portBus Bus_valid_Size_0 -pg 1 -lvl 0 -x -50 -y 430 -defaultsOSRD
-preplace portBus Data_in_0 -pg 1 -lvl 0 -x -50 -y 550 -defaultsOSRD
-preplace portBus Padding_0 -pg 1 -lvl 0 -x -50 -y 460 -defaultsOSRD
-preplace portBus Stride_0 -pg 1 -lvl 0 -x -50 -y 520 -defaultsOSRD
-preplace portBus kernel_0 -pg 1 -lvl 0 -x -50 -y 490 -defaultsOSRD
-preplace portBus data_out_0 -pg 1 -lvl 2 -x 410 -y 180 -defaultsOSRD
-preplace portBus data_out_1 -pg 1 -lvl 2 -x 410 -y 480 -defaultsOSRD
-preplace portBus data_out_2 -pg 1 -lvl 2 -x 410 -y 2280 -defaultsOSRD
-preplace portBus data_out_3 -pg 1 -lvl 2 -x 410 -y 3180 -defaultsOSRD
-preplace portBus data_out_4 -pg 1 -lvl 2 -x 410 -y 3480 -defaultsOSRD
-preplace portBus data_out_5 -pg 1 -lvl 2 -x 410 -y 3780 -defaultsOSRD
-preplace portBus data_out_6 -pg 1 -lvl 2 -x 410 -y 4080 -defaultsOSRD
-preplace portBus data_out_7 -pg 1 -lvl 2 -x 410 -y 4380 -defaultsOSRD
-preplace portBus data_out_8 -pg 1 -lvl 2 -x 410 -y 2580 -defaultsOSRD
-preplace portBus data_out_9 -pg 1 -lvl 2 -x 410 -y 2880 -defaultsOSRD
-preplace portBus data_out_10 -pg 1 -lvl 2 -x 410 -y 780 -defaultsOSRD
-preplace portBus data_out_11 -pg 1 -lvl 2 -x 410 -y 1080 -defaultsOSRD
-preplace portBus data_out_12 -pg 1 -lvl 2 -x 410 -y 1680 -defaultsOSRD
-preplace portBus data_out_13 -pg 1 -lvl 2 -x 410 -y 1980 -defaultsOSRD
-preplace portBus data_out_14 -pg 1 -lvl 2 -x 410 -y 1380 -defaultsOSRD
-preplace portBus data_out_15 -pg 1 -lvl 2 -x 410 -y 4680 -defaultsOSRD
-preplace inst Convolution_0 -pg 1 -lvl 1 -x 230 -y 160 -defaultsOSRD
-preplace inst Convolution_1 -pg 1 -lvl 1 -x 230 -y 1660 -defaultsOSRD
-preplace inst Convolution_2 -pg 1 -lvl 1 -x 230 -y 1960 -defaultsOSRD
-preplace inst Convolution_3 -pg 1 -lvl 1 -x 230 -y 2260 -defaultsOSRD
-preplace inst Convolution_4 -pg 1 -lvl 1 -x 230 -y 3160 -defaultsOSRD
-preplace inst Convolution_5 -pg 1 -lvl 1 -x 230 -y 3460 -defaultsOSRD
-preplace inst Convolution_6 -pg 1 -lvl 1 -x 230 -y 3760 -defaultsOSRD
-preplace inst Convolution_7 -pg 1 -lvl 1 -x 230 -y 4060 -defaultsOSRD
-preplace inst Convolution_8 -pg 1 -lvl 1 -x 230 -y 4360 -defaultsOSRD
-preplace inst Convolution_9 -pg 1 -lvl 1 -x 230 -y 4660 -defaultsOSRD
-preplace inst Convolution_10 -pg 1 -lvl 1 -x 230 -y 2560 -defaultsOSRD
-preplace inst Convolution_11 -pg 1 -lvl 1 -x 230 -y 2860 -defaultsOSRD
-preplace inst Convolution_12 -pg 1 -lvl 1 -x 230 -y 460 -defaultsOSRD
-preplace inst Convolution_13 -pg 1 -lvl 1 -x 230 -y 760 -defaultsOSRD
-preplace inst Convolution_14 -pg 1 -lvl 1 -x 230 -y 1060 -defaultsOSRD
-preplace inst Convolution_15 -pg 1 -lvl 1 -x 230 -y 1360 -defaultsOSRD
-preplace netloc AR_B_0_1 1 0 1 10 140n
-preplace netloc AW_A_0_1 1 0 1 0 120n
-preplace netloc Bias_0_1 1 0 1 70J 260n
-preplace netloc Bus_valid_Size_0_1 1 0 1 30 160n
-preplace netloc Convolution_0_CR_B 1 1 1 390J 150n
-preplace netloc Convolution_0_CW_A 1 1 1 390J 120n
-preplace netloc Convolution_0_data_out 1 1 1 NJ 180
-preplace netloc Convolution_10_CR_B 1 1 1 390J 2550n
-preplace netloc Convolution_10_CW_A 1 1 1 390J 2520n
-preplace netloc Convolution_10_data_out 1 1 1 NJ 2580
-preplace netloc Convolution_11_CR_B 1 1 1 390J 2850n
-preplace netloc Convolution_11_CW_A 1 1 1 390J 2820n
-preplace netloc Convolution_11_data_out 1 1 1 NJ 2880
-preplace netloc Convolution_12_CR_B 1 1 1 390J 450n
-preplace netloc Convolution_12_CW_A 1 1 1 390J 420n
-preplace netloc Convolution_12_data_out 1 1 1 NJ 480
-preplace netloc Convolution_13_CR_B 1 1 1 390J 750n
-preplace netloc Convolution_13_CW_A 1 1 1 390J 720n
-preplace netloc Convolution_13_data_out 1 1 1 NJ 780
-preplace netloc Convolution_14_CR_B 1 1 1 390J 1050n
-preplace netloc Convolution_14_CW_A 1 1 1 390J 1020n
-preplace netloc Convolution_14_data_out 1 1 1 NJ 1080
-preplace netloc Convolution_15_CR_B 1 1 1 390J 1350n
-preplace netloc Convolution_15_CW_A 1 1 1 390J 1320n
-preplace netloc Convolution_15_data_out 1 1 1 NJ 1380
-preplace netloc Convolution_1_CR_B 1 1 1 390J 1650n
-preplace netloc Convolution_1_CW_A 1 1 1 390J 1620n
-preplace netloc Convolution_1_data_out 1 1 1 NJ 1680
-preplace netloc Convolution_2_CR_B 1 1 1 390J 1950n
-preplace netloc Convolution_2_CW_A 1 1 1 390J 1920n
-preplace netloc Convolution_2_data_out 1 1 1 NJ 1980
-preplace netloc Convolution_3_CR_B 1 1 1 390J 2250n
-preplace netloc Convolution_3_CW_A 1 1 1 390J 2220n
-preplace netloc Convolution_3_data_out 1 1 1 NJ 2280
-preplace netloc Convolution_4_CR_B 1 1 1 390J 3150n
-preplace netloc Convolution_4_CW_A 1 1 1 390J 3120n
-preplace netloc Convolution_4_data_out 1 1 1 NJ 3180
-preplace netloc Convolution_5_CR_B 1 1 1 390J 3450n
-preplace netloc Convolution_5_CW_A 1 1 1 390J 3420n
-preplace netloc Convolution_5_data_out 1 1 1 NJ 3480
-preplace netloc Convolution_6_CR_B 1 1 1 390J 3750n
-preplace netloc Convolution_6_CW_A 1 1 1 390J 3720n
-preplace netloc Convolution_6_data_out 1 1 1 NJ 3780
-preplace netloc Convolution_7_CR_B 1 1 1 390J 4050n
-preplace netloc Convolution_7_CW_A 1 1 1 390J 4020n
-preplace netloc Convolution_7_data_out 1 1 1 NJ 4080
-preplace netloc Convolution_8_CR_B 1 1 1 390J 4350n
-preplace netloc Convolution_8_CW_A 1 1 1 390J 4320n
-preplace netloc Convolution_8_data_out 1 1 1 NJ 4380
-preplace netloc Convolution_9_CR_B 1 1 1 390J 4650n
-preplace netloc Convolution_9_CW_A 1 1 1 390J 4620n
-preplace netloc Convolution_9_data_out 1 1 1 NJ 4680
-preplace netloc Data_in_0_1 1 0 1 60J 240n
-preplace netloc Padding_0_1 1 0 1 20J 180n
-preplace netloc Stride_0_1 1 0 1 50J 220n
-preplace netloc clk_0_1 1 0 1 -30 60n
-preplace netloc kernel_0_1 1 0 1 40J 200n
-preplace netloc rst_0_1 1 0 1 -10 100n
-preplace netloc selector_0_1 1 0 1 -20 80n
-levelinfo -pg 1 -50 230 410
-pagesize -pg 1 -db -bbox -sgen -250 0 600 4820
+preplace port port-id_AR_B_0 -pg 1 -lvl 0 -x 0 -y 180 -defaultsOSRD
+preplace port port-id_AW_A_0 -pg 1 -lvl 0 -x 0 -y 150 -defaultsOSRD
+preplace port port-id_CR_B_0 -pg 1 -lvl 3 -x 580 -y 2560 -defaultsOSRD
+preplace port port-id_CW_A_0 -pg 1 -lvl 3 -x 580 -y 2530 -defaultsOSRD
+preplace port port-id_clk_0 -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace port port-id_selector_0 -pg 1 -lvl 0 -x 0 -y 90 -defaultsOSRD
+preplace port port-id_CR_B_1 -pg 1 -lvl 3 -x 580 -y 750 -defaultsOSRD
+preplace port port-id_CW_A_1 -pg 1 -lvl 3 -x 580 -y 720 -defaultsOSRD
+preplace port port-id_CR_B_2 -pg 1 -lvl 3 -x 580 -y 2850 -defaultsOSRD
+preplace port port-id_CW_A_2 -pg 1 -lvl 3 -x 580 -y 2820 -defaultsOSRD
+preplace port port-id_CR_B_3 -pg 1 -lvl 3 -x 580 -y 1050 -defaultsOSRD
+preplace port port-id_CW_A_3 -pg 1 -lvl 3 -x 580 -y 1020 -defaultsOSRD
+preplace port port-id_CR_B_4 -pg 1 -lvl 3 -x 580 -y 3150 -defaultsOSRD
+preplace port port-id_CW_A_4 -pg 1 -lvl 3 -x 580 -y 3120 -defaultsOSRD
+preplace port port-id_CR_B_5 -pg 1 -lvl 3 -x 580 -y 1950 -defaultsOSRD
+preplace port port-id_CW_A_5 -pg 1 -lvl 3 -x 580 -y 1920 -defaultsOSRD
+preplace port port-id_CR_B_6 -pg 1 -lvl 3 -x 580 -y 3450 -defaultsOSRD
+preplace port port-id_CW_A_6 -pg 1 -lvl 3 -x 580 -y 3420 -defaultsOSRD
+preplace port port-id_CR_B_7 -pg 1 -lvl 3 -x 580 -y 2250 -defaultsOSRD
+preplace port port-id_CW_A_7 -pg 1 -lvl 3 -x 580 -y 2220 -defaultsOSRD
+preplace port port-id_CR_B_8 -pg 1 -lvl 3 -x 580 -y 3750 -defaultsOSRD
+preplace port port-id_CW_A_8 -pg 1 -lvl 3 -x 580 -y 3720 -defaultsOSRD
+preplace port port-id_CR_B_9 -pg 1 -lvl 3 -x 580 -y 1350 -defaultsOSRD
+preplace port port-id_CW_A_9 -pg 1 -lvl 3 -x 580 -y 1320 -defaultsOSRD
+preplace port port-id_CR_B_10 -pg 1 -lvl 3 -x 580 -y 4050 -defaultsOSRD
+preplace port port-id_CW_A_10 -pg 1 -lvl 3 -x 580 -y 4020 -defaultsOSRD
+preplace port port-id_CR_B_11 -pg 1 -lvl 3 -x 580 -y 1650 -defaultsOSRD
+preplace port port-id_CW_A_11 -pg 1 -lvl 3 -x 580 -y 1620 -defaultsOSRD
+preplace port port-id_CR_B_12 -pg 1 -lvl 3 -x 580 -y 4350 -defaultsOSRD
+preplace port port-id_CW_A_12 -pg 1 -lvl 3 -x 580 -y 4320 -defaultsOSRD
+preplace port port-id_CR_B_13 -pg 1 -lvl 3 -x 580 -y 150 -defaultsOSRD
+preplace port port-id_CW_A_13 -pg 1 -lvl 3 -x 580 -y 120 -defaultsOSRD
+preplace port port-id_CR_B_14 -pg 1 -lvl 3 -x 580 -y 450 -defaultsOSRD
+preplace port port-id_CW_A_14 -pg 1 -lvl 3 -x 580 -y 420 -defaultsOSRD
+preplace port port-id_CR_B_15 -pg 1 -lvl 3 -x 580 -y 4650 -defaultsOSRD
+preplace port port-id_CW_A_15 -pg 1 -lvl 3 -x 580 -y 4620 -defaultsOSRD
+preplace portBus Data_in_0 -pg 1 -lvl 0 -x 0 -y 600 -defaultsOSRD
+preplace portBus data_out_0 -pg 1 -lvl 3 -x 580 -y 2590 -defaultsOSRD
+preplace portBus data_out_1 -pg 1 -lvl 3 -x 580 -y 780 -defaultsOSRD
+preplace portBus data_out_2 -pg 1 -lvl 3 -x 580 -y 2880 -defaultsOSRD
+preplace portBus data_out_3 -pg 1 -lvl 3 -x 580 -y 1080 -defaultsOSRD
+preplace portBus data_out_4 -pg 1 -lvl 3 -x 580 -y 3180 -defaultsOSRD
+preplace portBus data_out_5 -pg 1 -lvl 3 -x 580 -y 1980 -defaultsOSRD
+preplace portBus data_out_6 -pg 1 -lvl 3 -x 580 -y 3480 -defaultsOSRD
+preplace portBus data_out_7 -pg 1 -lvl 3 -x 580 -y 2280 -defaultsOSRD
+preplace portBus data_out_8 -pg 1 -lvl 3 -x 580 -y 3780 -defaultsOSRD
+preplace portBus data_out_9 -pg 1 -lvl 3 -x 580 -y 1380 -defaultsOSRD
+preplace portBus data_out_10 -pg 1 -lvl 3 -x 580 -y 4080 -defaultsOSRD
+preplace portBus data_out_11 -pg 1 -lvl 3 -x 580 -y 1680 -defaultsOSRD
+preplace portBus data_out_12 -pg 1 -lvl 3 -x 580 -y 4380 -defaultsOSRD
+preplace portBus data_out_13 -pg 1 -lvl 3 -x 580 -y 180 -defaultsOSRD
+preplace portBus data_out_14 -pg 1 -lvl 3 -x 580 -y 480 -defaultsOSRD
+preplace portBus data_out_15 -pg 1 -lvl 3 -x 580 -y 4680 -defaultsOSRD
+preplace inst Convolution_0 -pg 1 -lvl 2 -x 420 -y 2560 -defaultsOSRD
+preplace inst Convolution_1 -pg 1 -lvl 2 -x 420 -y 160 -defaultsOSRD
+preplace inst Convolution_2 -pg 1 -lvl 2 -x 420 -y 460 -defaultsOSRD
+preplace inst Convolution_3 -pg 1 -lvl 2 -x 420 -y 760 -defaultsOSRD
+preplace inst Convolution_4 -pg 1 -lvl 2 -x 420 -y 2860 -defaultsOSRD
+preplace inst Convolution_5 -pg 1 -lvl 2 -x 420 -y 1060 -defaultsOSRD
+preplace inst Convolution_6 -pg 1 -lvl 2 -x 420 -y 3160 -defaultsOSRD
+preplace inst Convolution_7 -pg 1 -lvl 2 -x 420 -y 1960 -defaultsOSRD
+preplace inst Convolution_8 -pg 1 -lvl 2 -x 420 -y 3460 -defaultsOSRD
+preplace inst Convolution_9 -pg 1 -lvl 2 -x 420 -y 2260 -defaultsOSRD
+preplace inst Convolution_10 -pg 1 -lvl 2 -x 420 -y 3760 -defaultsOSRD
+preplace inst Convolution_11 -pg 1 -lvl 2 -x 420 -y 1360 -defaultsOSRD
+preplace inst Convolution_12 -pg 1 -lvl 2 -x 420 -y 4060 -defaultsOSRD
+preplace inst Convolution_13 -pg 1 -lvl 2 -x 420 -y 1660 -defaultsOSRD
+preplace inst Convolution_14 -pg 1 -lvl 2 -x 420 -y 4360 -defaultsOSRD
+preplace inst Convolution_15 -pg 1 -lvl 2 -x 420 -y 4660 -defaultsOSRD
+preplace inst Padding0 -pg 1 -lvl 1 -x 100 -y 340 -defaultsOSRD
+preplace inst kernel3 -pg 1 -lvl 1 -x 100 -y 440 -defaultsOSRD
+preplace inst Stride1 -pg 1 -lvl 1 -x 100 -y 540 -defaultsOSRD
+preplace inst bias -pg 1 -lvl 1 -x 100 -y 660 -defaultsOSRD
+preplace inst imagen_size -pg 1 -lvl 1 -x 100 -y 240 -defaultsOSRD
+preplace netloc AR_B_0_1 1 0 2 NJ 180 250
+preplace netloc AW_A_0_1 1 0 2 NJ 150 230
+preplace netloc Convolution_0_CR_B 1 2 1 NJ 2560
+preplace netloc Convolution_0_CW_A 1 2 1 560J 2530n
+preplace netloc Data_in_0_1 1 0 2 NJ 600 280
+preplace netloc clk_0_1 1 0 2 NJ 60 200
+preplace netloc Convolution_0_data_out 1 2 1 560J 2580n
+preplace netloc rst_0_1 1 0 2 NJ 120 220
+preplace netloc selector_0_1 1 0 2 NJ 90 210
+preplace netloc Padding_dout 1 1 1 260 180n
+preplace netloc kernel3_dout 1 1 1 180 200n
+preplace netloc Stride1_dout 1 1 1 270 220n
+preplace netloc bias_dout 1 1 1 190 260n
+preplace netloc imagen_size_dout 1 1 1 240 160n
+preplace netloc Convolution_3_CR_B 1 2 1 560J 750n
+preplace netloc Convolution_3_CW_A 1 2 1 560J 720n
+preplace netloc Convolution_3_data_out 1 2 1 NJ 780
+preplace netloc Convolution_4_CR_B 1 2 1 560J 2850n
+preplace netloc Convolution_4_CW_A 1 2 1 560J 2820n
+preplace netloc Convolution_4_data_out 1 2 1 NJ 2880
+preplace netloc Convolution_5_CR_B 1 2 1 560J 1050n
+preplace netloc Convolution_5_CW_A 1 2 1 560J 1020n
+preplace netloc Convolution_5_data_out 1 2 1 NJ 1080
+preplace netloc Convolution_6_CR_B 1 2 1 560J 3150n
+preplace netloc Convolution_6_CW_A 1 2 1 560J 3120n
+preplace netloc Convolution_6_data_out 1 2 1 NJ 3180
+preplace netloc Convolution_7_CR_B 1 2 1 560J 1950n
+preplace netloc Convolution_7_CW_A 1 2 1 560J 1920n
+preplace netloc Convolution_7_data_out 1 2 1 NJ 1980
+preplace netloc Convolution_8_CR_B 1 2 1 560J 3450n
+preplace netloc Convolution_8_CW_A 1 2 1 560J 3420n
+preplace netloc Convolution_8_data_out 1 2 1 NJ 3480
+preplace netloc Convolution_9_CR_B 1 2 1 560J 2250n
+preplace netloc Convolution_9_CW_A 1 2 1 560J 2220n
+preplace netloc Convolution_9_data_out 1 2 1 NJ 2280
+preplace netloc Convolution_10_CR_B 1 2 1 560J 3750n
+preplace netloc Convolution_10_CW_A 1 2 1 560J 3720n
+preplace netloc Convolution_10_data_out 1 2 1 NJ 3780
+preplace netloc Convolution_11_CR_B 1 2 1 560J 1350n
+preplace netloc Convolution_11_CW_A 1 2 1 560J 1320n
+preplace netloc Convolution_11_data_out 1 2 1 NJ 1380
+preplace netloc Convolution_12_CR_B 1 2 1 560J 4050n
+preplace netloc Convolution_12_CW_A 1 2 1 560J 4020n
+preplace netloc Convolution_12_data_out 1 2 1 NJ 4080
+preplace netloc Convolution_13_CR_B 1 2 1 560J 1650n
+preplace netloc Convolution_13_CW_A 1 2 1 560J 1620n
+preplace netloc Convolution_13_data_out 1 2 1 NJ 1680
+preplace netloc Convolution_14_CR_B 1 2 1 560J 4350n
+preplace netloc Convolution_14_CW_A 1 2 1 560J 4320n
+preplace netloc Convolution_14_data_out 1 2 1 NJ 4380
+preplace netloc Convolution_1_CR_B 1 2 1 560J 150n
+preplace netloc Convolution_1_CW_A 1 2 1 560J 120n
+preplace netloc Convolution_1_data_out 1 2 1 NJ 180
+preplace netloc Convolution_2_CR_B 1 2 1 560J 450n
+preplace netloc Convolution_2_CW_A 1 2 1 560J 420n
+preplace netloc Convolution_2_data_out 1 2 1 NJ 480
+preplace netloc Convolution_15_CR_B 1 2 1 560J 4650n
+preplace netloc Convolution_15_CW_A 1 2 1 560J 4620n
+preplace netloc Convolution_15_data_out 1 2 1 NJ 4680
+levelinfo -pg 1 0 100 420 580
+pagesize -pg 1 -db -bbox -sgen -160 0 760 4820
 "
 }
-{
-   "da_clkrst_cnt":"18"
-}
+

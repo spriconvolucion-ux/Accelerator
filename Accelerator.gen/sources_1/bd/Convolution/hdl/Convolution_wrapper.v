@@ -2,7 +2,7 @@
 //Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-//Date        : Wed Dec  9 16:55:19 2026
+//Date        : Thu Dec 10 14:34:10 2026
 //Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
 //Command     : generate_target Convolution_wrapper.bd
 //Design      : Convolution_wrapper
@@ -13,8 +13,6 @@
 module Convolution_wrapper
    (AR_B_0,
     AW_A_0,
-    Bias_0,
-    Bus_valid_Size_0,
     CR_B_0,
     CR_B_1,
     CR_B_10,
@@ -48,12 +46,9 @@ module Convolution_wrapper
     CW_A_8,
     CW_A_9,
     Data_in_0,
-    Padding_0,
-    Stride_0,
     clk_0,
     data_out_0,
-    kernel_0,
-    rst_0,
+    reset,
     selector_0,
     data_out_1,
     data_out_10,
@@ -72,8 +67,6 @@ module Convolution_wrapper
     data_out_9);
   input AR_B_0;
   input AW_A_0;
-  input [7:0]Bias_0;
-  input [2:0]Bus_valid_Size_0;
   output CR_B_0;
   output CR_B_1;
   output CR_B_10;
@@ -107,12 +100,9 @@ module Convolution_wrapper
   output CW_A_8;
   output CW_A_9;
   input [1023:0]Data_in_0;
-  input [1:0]Padding_0;
-  input [1:0]Stride_0;
   input clk_0;
   output [4223:0]data_out_0;
-  input [1:0]kernel_0;
-  input rst_0;
+  input reset;
   input selector_0;
   output [4223:0]data_out_1;
   output [4223:0]data_out_10;
@@ -132,8 +122,6 @@ module Convolution_wrapper
 
   wire AR_B_0;
   wire AW_A_0;
-  wire [7:0]Bias_0;
-  wire [2:0]Bus_valid_Size_0;
   wire CR_B_0;
   wire CR_B_1;
   wire CR_B_10;
@@ -167,8 +155,6 @@ module Convolution_wrapper
   wire CW_A_8;
   wire CW_A_9;
   wire [1023:0]Data_in_0;
-  wire [1:0]Padding_0;
-  wire [1:0]Stride_0;
   wire clk_0;
   wire [4223:0]data_out_0;
   wire [4223:0]data_out_1;
@@ -186,15 +172,12 @@ module Convolution_wrapper
   wire [4223:0]data_out_7;
   wire [4223:0]data_out_8;
   wire [4223:0]data_out_9;
-  wire [1:0]kernel_0;
-  wire rst_0;
+  wire reset;
   wire selector_0;
 
   Convolution Convolution_i
        (.AR_B_0(AR_B_0),
         .AW_A_0(AW_A_0),
-        .Bias_0(Bias_0),
-        .Bus_valid_Size_0(Bus_valid_Size_0),
         .CR_B_0(CR_B_0),
         .CR_B_1(CR_B_1),
         .CR_B_10(CR_B_10),
@@ -228,8 +211,6 @@ module Convolution_wrapper
         .CW_A_8(CW_A_8),
         .CW_A_9(CW_A_9),
         .Data_in_0(Data_in_0),
-        .Padding_0(Padding_0),
-        .Stride_0(Stride_0),
         .clk_0(clk_0),
         .data_out_0(data_out_0),
         .data_out_1(data_out_1),
@@ -247,7 +228,6 @@ module Convolution_wrapper
         .data_out_7(data_out_7),
         .data_out_8(data_out_8),
         .data_out_9(data_out_9),
-        .kernel_0(kernel_0),
-        .rst_0(rst_0),
+        .reset(reset),
         .selector_0(selector_0));
 endmodule

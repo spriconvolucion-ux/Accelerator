@@ -2,7 +2,7 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
--- Date        : Wed Dec  9 17:34:28 2026
+-- Date        : Thu Dec 10 14:43:01 2026
 -- Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim
 --               c:/Users/liese_3/Documents/Convolucion/ProyectosVivado/Accelerator/Accelerator.gen/sources_1/bd/Accelerator/ip/Accelerator_MUX_Convolution_0_0/Accelerator_MUX_Convolution_0_0_sim_netlist.vhdl
@@ -19,8 +19,6 @@ entity Accelerator_MUX_Convolution_0_0_Convolution is
   port (
     AR_B_0 : in STD_LOGIC;
     AW_A_0 : in STD_LOGIC;
-    Bias_0 : in STD_LOGIC_VECTOR ( 7 downto 0 );
-    Bus_valid_Size_0 : in STD_LOGIC_VECTOR ( 2 downto 0 );
     CR_B_0 : out STD_LOGIC;
     CR_B_1 : out STD_LOGIC;
     CR_B_10 : out STD_LOGIC;
@@ -54,12 +52,9 @@ entity Accelerator_MUX_Convolution_0_0_Convolution is
     CW_A_8 : out STD_LOGIC;
     CW_A_9 : out STD_LOGIC;
     Data_in_0 : in STD_LOGIC_VECTOR ( 1023 downto 0 );
-    Padding_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    Stride_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
     clk_0 : in STD_LOGIC;
     data_out_0 : out STD_LOGIC_VECTOR ( 4223 downto 0 );
-    kernel_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    rst_0 : in STD_LOGIC;
+    reset : in STD_LOGIC;
     selector_0 : in STD_LOGIC;
     data_out_1 : out STD_LOGIC_VECTOR ( 4223 downto 0 );
     data_out_10 : out STD_LOGIC_VECTOR ( 4223 downto 0 );
@@ -443,280 +438,280 @@ architecture STRUCTURE of Accelerator_MUX_Convolution_0_0_Convolution is
   attribute X_INTERFACE_INFO : string;
   attribute X_INTERFACE_INFO of clk_0 : signal is "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK";
   attribute X_INTERFACE_PARAMETER : string;
-  attribute X_INTERFACE_PARAMETER of clk_0 : signal is "XIL_INTERFACENAME CLK.CLK_0, ASSOCIATED_RESET rst_0, CLK_DOMAIN Convolution_clk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0";
-  attribute X_INTERFACE_INFO of rst_0 : signal is "xilinx.com:signal:reset:1.0 RST.RST_0 RST";
-  attribute X_INTERFACE_PARAMETER of rst_0 : signal is "XIL_INTERFACENAME RST.RST_0, INSERT_VIP 0, POLARITY ACTIVE_LOW";
+  attribute X_INTERFACE_PARAMETER of clk_0 : signal is "XIL_INTERFACENAME CLK.CLK_0, ASSOCIATED_RESET reset, CLK_DOMAIN Convolution_clk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0";
+  attribute X_INTERFACE_INFO of reset : signal is "xilinx.com:signal:reset:1.0 RST.RESET RST";
+  attribute X_INTERFACE_PARAMETER of reset : signal is "XIL_INTERFACENAME RST.RESET, INSERT_VIP 0, POLARITY ACTIVE_LOW";
 begin
 Convolution_0: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_0
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
       CR_B => CR_B_0,
       CW_A => CW_A_0,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
       data_out(4223 downto 0) => data_out_0(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_1: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_1
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_12,
-      CW_A => CW_A_12,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_13,
+      CW_A => CW_A_13,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_12(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_13(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_10: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_2_1
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
       CR_B => CR_B_8,
       CW_A => CW_A_8,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
       data_out(4223 downto 0) => data_out_8(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_11: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_3_1
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
       CR_B => CR_B_9,
       CW_A => CW_A_9,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
       data_out(4223 downto 0) => data_out_9(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_12: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_4_0
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_1,
-      CW_A => CW_A_1,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_10,
+      CW_A => CW_A_10,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_1(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_10(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_13: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_5_0
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_10,
-      CW_A => CW_A_10,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_11,
+      CW_A => CW_A_11,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_10(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_11(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_14: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_6_0
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_11,
-      CW_A => CW_A_11,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_12,
+      CW_A => CW_A_12,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_11(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_12(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_15: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_7_0
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_14,
-      CW_A => CW_A_14,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_15,
+      CW_A => CW_A_15,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_14(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_15(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_2: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_2
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_13,
-      CW_A => CW_A_13,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_14,
+      CW_A => CW_A_14,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_13(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_14(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_3: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_0
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_2,
-      CW_A => CW_A_2,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_1,
+      CW_A => CW_A_1,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_2(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_1(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_4: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_3
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_3,
-      CW_A => CW_A_3,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_2,
+      CW_A => CW_A_2,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_3(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_2(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_5: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_1
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_4,
-      CW_A => CW_A_4,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_3,
+      CW_A => CW_A_3,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_4(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_3(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_6: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_2_0
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_5,
-      CW_A => CW_A_5,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_4,
+      CW_A => CW_A_4,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_5(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_4(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_7: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_3_0
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_6,
-      CW_A => CW_A_6,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_5,
+      CW_A => CW_A_5,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_6(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_5(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_8: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_4
      port map (
-      AR_B => AR_B_0,
+      AR_B => clk_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_7,
-      CW_A => CW_A_7,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_6,
+      CW_A => CW_A_6,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_7(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_6(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 Convolution_9: component Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_2
      port map (
       AR_B => AR_B_0,
       AW_A => AW_A_0,
-      Bias(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size(2 downto 0) => Bus_valid_Size_0(2 downto 0),
-      CR_B => CR_B_15,
-      CW_A => CW_A_15,
+      Bias(7 downto 0) => B"00000000",
+      Bus_valid_Size(2 downto 0) => B"100",
+      CR_B => CR_B_7,
+      CW_A => CW_A_7,
       Data_in(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding(1 downto 0) => Padding_0(1 downto 0),
-      Stride(1 downto 0) => Stride_0(1 downto 0),
+      Padding(1 downto 0) => B"00",
+      Stride(1 downto 0) => B"01",
       clk => clk_0,
-      data_out(4223 downto 0) => data_out_15(4223 downto 0),
-      kernel(1 downto 0) => kernel_0(1 downto 0),
-      rst => rst_0,
+      data_out(4223 downto 0) => data_out_7(4223 downto 0),
+      kernel(1 downto 0) => B"11",
+      rst => reset,
       selector => selector_0
     );
 end STRUCTURE;
@@ -731,14 +726,9 @@ entity Accelerator_MUX_Convolution_0_0_Convolution_wrapper is
     CW_A : out STD_LOGIC;
     AR_B_0 : in STD_LOGIC;
     AW_A_0 : in STD_LOGIC;
-    Bias_0 : in STD_LOGIC_VECTOR ( 7 downto 0 );
-    Bus_valid_Size_0 : in STD_LOGIC_VECTOR ( 2 downto 0 );
     Data_in_0 : in STD_LOGIC_VECTOR ( 1023 downto 0 );
-    Padding_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    Stride_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
     clk_0 : in STD_LOGIC;
-    kernel_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    rst_0 : in STD_LOGIC;
+    reset : in STD_LOGIC;
     selector_0 : in STD_LOGIC;
     mux_sel : in STD_LOGIC_VECTOR ( 3 downto 0 );
     data_out_1 : out STD_LOGIC_VECTOR ( 4223 downto 0 );
@@ -959,8 +949,6 @@ Convolution_i: entity work.Accelerator_MUX_Convolution_0_0_Convolution
      port map (
       AR_B_0 => AR_B_0,
       AW_A_0 => AW_A_0,
-      Bias_0(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size_0(2 downto 0) => Bus_valid_Size_0(2 downto 0),
       CR_B_0 => CR_B_0,
       CR_B_1 => CR_B_1,
       CR_B_10 => CR_B_10,
@@ -994,8 +982,6 @@ Convolution_i: entity work.Accelerator_MUX_Convolution_0_0_Convolution
       CW_A_8 => CW_A_8,
       CW_A_9 => CW_A_9,
       Data_in_0(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding_0(1 downto 0) => Padding_0(1 downto 0),
-      Stride_0(1 downto 0) => Stride_0(1 downto 0),
       clk_0 => clk_0,
       data_out_0(4223 downto 0) => data_out_0(4223 downto 0),
       data_out_1(4223 downto 0) => data_out_1(4223 downto 0),
@@ -1013,8 +999,7 @@ Convolution_i: entity work.Accelerator_MUX_Convolution_0_0_Convolution
       data_out_7(4223 downto 0) => data_out_7(4223 downto 0),
       data_out_8(4223 downto 0) => data_out_8(4223 downto 0),
       data_out_9(4223 downto 0) => data_out_9(4223 downto 0),
-      kernel_0(1 downto 0) => kernel_0(1 downto 0),
-      rst_0 => rst_0,
+      reset => reset,
       selector_0 => selector_0
     );
 end STRUCTURE;
@@ -1029,14 +1014,9 @@ entity Accelerator_MUX_Convolution_0_0_MUX_Convolution is
     CW_A : out STD_LOGIC;
     AR_B_0 : in STD_LOGIC;
     AW_A_0 : in STD_LOGIC;
-    Bias_0 : in STD_LOGIC_VECTOR ( 7 downto 0 );
-    Bus_valid_Size_0 : in STD_LOGIC_VECTOR ( 2 downto 0 );
     Data_in_0 : in STD_LOGIC_VECTOR ( 1023 downto 0 );
-    Padding_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    Stride_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
     clk_0 : in STD_LOGIC;
-    kernel_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    rst_0 : in STD_LOGIC;
+    reset : in STD_LOGIC;
     selector_0 : in STD_LOGIC;
     mux_sel : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
@@ -334762,13 +334742,9 @@ u_convolution: entity work.Accelerator_MUX_Convolution_0_0_Convolution_wrapper
      port map (
       AR_B_0 => AR_B_0,
       AW_A_0 => AW_A_0,
-      Bias_0(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size_0(2 downto 0) => Bus_valid_Size_0(2 downto 0),
       CR_B => CR_B,
       CW_A => CW_A,
       Data_in_0(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding_0(1 downto 0) => Padding_0(1 downto 0),
-      Stride_0(1 downto 0) => Stride_0(1 downto 0),
       clk_0 => clk_0,
       data_out_0(4223 downto 0) => data_out_0(4223 downto 0),
       data_out_1(4223 downto 0) => data_out_1(4223 downto 0),
@@ -334786,9 +334762,8 @@ u_convolution: entity work.Accelerator_MUX_Convolution_0_0_Convolution_wrapper
       data_out_7(4223 downto 0) => data_out_7(4223 downto 0),
       data_out_8(4223 downto 0) => data_out_8(4223 downto 0),
       data_out_9(4223 downto 0) => data_out_9(4223 downto 0),
-      kernel_0(1 downto 0) => kernel_0(1 downto 0),
       mux_sel(3 downto 0) => mux_sel(3 downto 0),
-      rst_0 => rst_0,
+      reset => reset,
       selector_0 => selector_0
     );
 end STRUCTURE;
@@ -334799,15 +334774,10 @@ use UNISIM.VCOMPONENTS.ALL;
 entity Accelerator_MUX_Convolution_0_0 is
   port (
     clk_0 : in STD_LOGIC;
-    rst_0 : in STD_LOGIC;
+    reset : in STD_LOGIC;
     selector_0 : in STD_LOGIC;
     AR_B_0 : in STD_LOGIC;
     AW_A_0 : in STD_LOGIC;
-    kernel_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    Stride_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    Padding_0 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    Bus_valid_Size_0 : in STD_LOGIC_VECTOR ( 2 downto 0 );
-    Bias_0 : in STD_LOGIC_VECTOR ( 7 downto 0 );
     Data_in_0 : in STD_LOGIC_VECTOR ( 1023 downto 0 );
     mux_sel : in STD_LOGIC_VECTOR ( 3 downto 0 );
     CW_A : out STD_LOGIC;
@@ -334827,23 +334797,24 @@ entity Accelerator_MUX_Convolution_0_0 is
 end Accelerator_MUX_Convolution_0_0;
 
 architecture STRUCTURE of Accelerator_MUX_Convolution_0_0 is
+  attribute X_INTERFACE_INFO : string;
+  attribute X_INTERFACE_INFO of reset : signal is "xilinx.com:signal:reset:1.0 reset RST";
+  attribute X_INTERFACE_MODE : string;
+  attribute X_INTERFACE_MODE of reset : signal is "slave";
+  attribute X_INTERFACE_PARAMETER : string;
+  attribute X_INTERFACE_PARAMETER of reset : signal is "XIL_INTERFACENAME reset, POLARITY ACTIVE_LOW, INSERT_VIP 0";
 begin
 inst: entity work.Accelerator_MUX_Convolution_0_0_MUX_Convolution
      port map (
       AR_B_0 => AR_B_0,
       AW_A_0 => AW_A_0,
-      Bias_0(7 downto 0) => Bias_0(7 downto 0),
-      Bus_valid_Size_0(2 downto 0) => Bus_valid_Size_0(2 downto 0),
       CR_B => CR_B,
       CW_A => CW_A,
       Data_in_0(1023 downto 0) => Data_in_0(1023 downto 0),
-      Padding_0(1 downto 0) => Padding_0(1 downto 0),
-      Stride_0(1 downto 0) => Stride_0(1 downto 0),
       clk_0 => clk_0,
       data_out(4223 downto 0) => data_out(4223 downto 0),
-      kernel_0(1 downto 0) => kernel_0(1 downto 0),
       mux_sel(3 downto 0) => mux_sel(3 downto 0),
-      rst_0 => rst_0,
+      reset => reset,
       selector_0 => selector_0
     );
 end STRUCTURE;

@@ -2,7 +2,7 @@
 //Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-//Date        : Wed Dec  9 16:55:19 2026
+//Date        : Thu Dec 10 14:34:10 2026
 //Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
 //Command     : generate_target Convolution.bd
 //Design      : Convolution
@@ -10,12 +10,10 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "Convolution,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=Convolution,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=16,numReposBlks=16,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_clkrst_cnt=18,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "Convolution.hwdef" *) 
+(* CORE_GENERATION_INFO = "Convolution,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=Convolution,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=21,numReposBlks=21,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "Convolution.hwdef" *) 
 module Convolution
    (AR_B_0,
     AW_A_0,
-    Bias_0,
-    Bus_valid_Size_0,
     CR_B_0,
     CR_B_1,
     CR_B_10,
@@ -49,12 +47,9 @@ module Convolution
     CW_A_8,
     CW_A_9,
     Data_in_0,
-    Padding_0,
-    Stride_0,
     clk_0,
     data_out_0,
-    kernel_0,
-    rst_0,
+    reset,
     selector_0,
     data_out_1,
     data_out_10,
@@ -73,8 +68,6 @@ module Convolution
     data_out_9);
   input AR_B_0;
   input AW_A_0;
-  input [7:0]Bias_0;
-  input [2:0]Bus_valid_Size_0;
   output CR_B_0;
   output CR_B_1;
   output CR_B_10;
@@ -108,12 +101,9 @@ module Convolution
   output CW_A_8;
   output CW_A_9;
   input [1023:0]Data_in_0;
-  input [1:0]Padding_0;
-  input [1:0]Stride_0;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK_0, ASSOCIATED_RESET rst_0, CLK_DOMAIN Convolution_clk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input clk_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK_0, ASSOCIATED_RESET reset, CLK_DOMAIN Convolution_clk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input clk_0;
   output [4223:0]data_out_0;
-  input [1:0]kernel_0;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RST_0 RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RST_0, INSERT_VIP 0, POLARITY ACTIVE_LOW" *) input rst_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RESET RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RESET, INSERT_VIP 0, POLARITY ACTIVE_LOW" *) input reset;
   input selector_0;
   output [4223:0]data_out_1;
   output [4223:0]data_out_10;
@@ -133,8 +123,6 @@ module Convolution
 
   wire AR_B_0;
   wire AW_A_0;
-  wire [7:0]Bias_0;
-  wire [2:0]Bus_valid_Size_0;
   wire CR_B_0;
   wire CR_B_1;
   wire CR_B_10;
@@ -168,8 +156,9 @@ module Convolution
   wire CW_A_8;
   wire CW_A_9;
   wire [1023:0]Data_in_0;
-  wire [1:0]Padding_0;
-  wire [1:0]Stride_0;
+  wire [1:0]Padding_dout;
+  wire [1:0]Stride1_dout;
+  wire [7:0]bias_dout;
   wire clk_0;
   wire [4223:0]data_out_0;
   wire [4223:0]data_out_1;
@@ -187,248 +176,259 @@ module Convolution
   wire [4223:0]data_out_7;
   wire [4223:0]data_out_8;
   wire [4223:0]data_out_9;
-  wire [1:0]kernel_0;
-  wire rst_0;
+  wire [2:0]imagen_size_dout;
+  wire [1:0]kernel3_dout;
+  wire reset;
   wire selector_0;
 
   Convolution_Convolution_0_0 Convolution_0
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_0),
         .CW_A(CW_A_0),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_0),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_0_1 Convolution_1
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_12),
-        .CW_A(CW_A_12),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_13),
+        .CW_A(CW_A_13),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
-        .data_out(data_out_12),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_13),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_2_1 Convolution_10
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_8),
         .CW_A(CW_A_8),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_8),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_3_1 Convolution_11
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_9),
         .CW_A(CW_A_9),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_9),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_4_0 Convolution_12
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_1),
-        .CW_A(CW_A_1),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_10),
+        .CW_A(CW_A_10),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
-        .data_out(data_out_1),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_10),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_5_0 Convolution_13
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_10),
-        .CW_A(CW_A_10),
-        .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
-        .clk(clk_0),
-        .data_out(data_out_10),
-        .kernel(kernel_0),
-        .rst(rst_0),
-        .selector(selector_0));
-  Convolution_Convolution_6_0 Convolution_14
-       (.AR_B(AR_B_0),
-        .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_11),
         .CW_A(CW_A_11),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_11),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
+        .selector(selector_0));
+  Convolution_Convolution_6_0 Convolution_14
+       (.AR_B(clk_0),
+        .AW_A(AW_A_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_12),
+        .CW_A(CW_A_12),
+        .Data_in(Data_in_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
+        .clk(clk_0),
+        .data_out(data_out_12),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_7_0 Convolution_15
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_14),
-        .CW_A(CW_A_14),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_15),
+        .CW_A(CW_A_15),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
-        .data_out(data_out_14),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_15),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_0_2 Convolution_2
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_13),
-        .CW_A(CW_A_13),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_14),
+        .CW_A(CW_A_14),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
-        .data_out(data_out_13),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_14),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_1_0 Convolution_3
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_1),
+        .CW_A(CW_A_1),
+        .Data_in(Data_in_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
+        .clk(clk_0),
+        .data_out(data_out_1),
+        .kernel(kernel3_dout),
+        .rst(reset),
+        .selector(selector_0));
+  Convolution_Convolution_0_3 Convolution_4
+       (.AR_B(clk_0),
+        .AW_A(AW_A_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_2),
         .CW_A(CW_A_2),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_2),
-        .kernel(kernel_0),
-        .rst(rst_0),
-        .selector(selector_0));
-  Convolution_Convolution_0_3 Convolution_4
-       (.AR_B(AR_B_0),
-        .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_3),
-        .CW_A(CW_A_3),
-        .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
-        .clk(clk_0),
-        .data_out(data_out_3),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_1_1 Convolution_5
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_3),
+        .CW_A(CW_A_3),
+        .Data_in(Data_in_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
+        .clk(clk_0),
+        .data_out(data_out_3),
+        .kernel(kernel3_dout),
+        .rst(reset),
+        .selector(selector_0));
+  Convolution_Convolution_2_0 Convolution_6
+       (.AR_B(clk_0),
+        .AW_A(AW_A_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_4),
         .CW_A(CW_A_4),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_4),
-        .kernel(kernel_0),
-        .rst(rst_0),
-        .selector(selector_0));
-  Convolution_Convolution_2_0 Convolution_6
-       (.AR_B(AR_B_0),
-        .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_5),
-        .CW_A(CW_A_5),
-        .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
-        .clk(clk_0),
-        .data_out(data_out_5),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_3_0 Convolution_7
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_5),
+        .CW_A(CW_A_5),
+        .Data_in(Data_in_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
+        .clk(clk_0),
+        .data_out(data_out_5),
+        .kernel(kernel3_dout),
+        .rst(reset),
+        .selector(selector_0));
+  Convolution_Convolution_0_4 Convolution_8
+       (.AR_B(clk_0),
+        .AW_A(AW_A_0),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
         .CR_B(CR_B_6),
         .CW_A(CW_A_6),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
         .data_out(data_out_6),
-        .kernel(kernel_0),
-        .rst(rst_0),
-        .selector(selector_0));
-  Convolution_Convolution_0_4 Convolution_8
-       (.AR_B(AR_B_0),
-        .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_7),
-        .CW_A(CW_A_7),
-        .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
-        .clk(clk_0),
-        .data_out(data_out_7),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
   Convolution_Convolution_1_2 Convolution_9
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_15),
-        .CW_A(CW_A_15),
+        .Bias(bias_dout),
+        .Bus_valid_Size(imagen_size_dout),
+        .CR_B(CR_B_7),
+        .CW_A(CW_A_7),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding(Padding_dout),
+        .Stride(Stride1_dout),
         .clk(clk_0),
-        .data_out(data_out_15),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_7),
+        .kernel(kernel3_dout),
+        .rst(reset),
         .selector(selector_0));
+  Convolution_xlconstant_0_0 Padding0
+       (.dout(Padding_dout));
+  Convolution_xlconstant_0_2 Stride1
+       (.dout(Stride1_dout));
+  Convolution_xlconstant_0_3 bias
+       (.dout(bias_dout));
+  Convolution_xlconstant_0_4 imagen_size
+       (.dout(imagen_size_dout));
+  Convolution_xlconstant_0_1 kernel3
+       (.dout(kernel3_dout));
 endmodule

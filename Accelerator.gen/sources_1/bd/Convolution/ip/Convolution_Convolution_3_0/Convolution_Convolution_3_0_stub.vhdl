@@ -2,11 +2,11 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
--- Date        : Wed Dec  9 16:56:10 2026
+-- Date        : Thu Dec 10 14:37:26 2026
 -- Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub -rename_top Convolution_Convolution_3_0 -prefix
---               Convolution_Convolution_3_0_ Convolution_Convolution_0_0_stub.vhdl
--- Design      : Convolution_Convolution_0_0
+-- Command     : write_vhdl -force -mode synth_stub
+--               c:/Users/liese_3/Documents/Convolucion/ProyectosVivado/Accelerator/Accelerator.gen/sources_1/bd/Convolution/ip/Convolution_Convolution_3_0/Convolution_Convolution_3_0_stub.vhdl
+-- Design      : Convolution_Convolution_3_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z020clg400-1
 -- --------------------------------------------------------------------------------
@@ -32,9 +32,9 @@ entity Convolution_Convolution_3_0 is
   );
 
   attribute CHECK_LICENSE_TYPE : string;
-  attribute CHECK_LICENSE_TYPE of Convolution_Convolution_3_0 : entity is "Convolution_Convolution_0_0,Convolution,{}";
+  attribute CHECK_LICENSE_TYPE of Convolution_Convolution_3_0 : entity is "Convolution_Convolution_3_0,Convolution,{}";
   attribute core_generation_info : string;
-  attribute core_generation_info of Convolution_Convolution_3_0 : entity is "Convolution_Convolution_0_0,Convolution,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=Convolution,x_ipVersion=1.0,x_ipCoreRevision=2,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Data_length=128,Bias_length=8,reset_polarity=1,Pad_value=0}";
+  attribute core_generation_info of Convolution_Convolution_3_0 : entity is "Convolution_Convolution_3_0,Convolution,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=hola,x_ipName=Convolution,x_ipVersion=1.0,x_ipCoreRevision=5,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Data_length=128,Bias_length=8,reset_polarity=1,Pad_value=0}";
   attribute downgradeipidentifiedwarnings : string;
   attribute downgradeipidentifiedwarnings of Convolution_Convolution_3_0 : entity is "yes";
   attribute ip_definition_source : string;

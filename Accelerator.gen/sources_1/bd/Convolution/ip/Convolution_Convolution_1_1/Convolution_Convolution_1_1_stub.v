@@ -2,11 +2,11 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-// Date        : Wed Dec  9 16:56:10 2026
+// Date        : Thu Dec 10 14:37:16 2026
 // Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode synth_stub -rename_top Convolution_Convolution_1_1 -prefix
-//               Convolution_Convolution_1_1_ Convolution_Convolution_0_0_stub.v
-// Design      : Convolution_Convolution_0_0
+// Command     : write_verilog -force -mode synth_stub
+//               c:/Users/liese_3/Documents/Convolucion/ProyectosVivado/Accelerator/Accelerator.gen/sources_1/bd/Convolution/ip/Convolution_Convolution_1_1/Convolution_Convolution_1_1_stub.v
+// Design      : Convolution_Convolution_1_1
 // Purpose     : Stub declaration of top-level module interface
 // Device      : xc7z020clg400-1
 // --------------------------------------------------------------------------------
@@ -14,7 +14,7 @@
 // This empty module with port declaration file causes synthesis tools to infer a black box for IP.
 // The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
 // Please paste the declaration into a Verilog source file or add the file as an additional source.
-(* CHECK_LICENSE_TYPE = "Convolution_Convolution_0_0,Convolution,{}" *) (* core_generation_info = "Convolution_Convolution_0_0,Convolution,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=Convolution,x_ipVersion=1.0,x_ipCoreRevision=2,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Data_length=128,Bias_length=8,reset_polarity=1,Pad_value=0}" *) (* downgradeipidentifiedwarnings = "yes" *) 
+(* CHECK_LICENSE_TYPE = "Convolution_Convolution_1_1,Convolution,{}" *) (* core_generation_info = "Convolution_Convolution_1_1,Convolution,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=hola,x_ipName=Convolution,x_ipVersion=1.0,x_ipCoreRevision=5,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Data_length=128,Bias_length=8,reset_polarity=1,Pad_value=0}" *) (* downgradeipidentifiedwarnings = "yes" *) 
 (* ip_definition_source = "package_project" *) (* x_core_info = "Convolution,Vivado 2024.2" *) 
 module Convolution_Convolution_1_1(clk, selector, rst, AW_A, AR_B, Bus_valid_Size, 
   Padding, kernel, Stride, CW_A, CR_B, Data_in, Bias, data_out)

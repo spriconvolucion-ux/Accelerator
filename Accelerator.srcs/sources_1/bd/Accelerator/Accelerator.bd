@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xB82824E4123EF1BD",
+      "boundary_crc": "0x7B6C9ED71E1F2BF4",
       "device": "xc7z020clg400-1",
       "gen_directory": "../../../../Accelerator.gen/sources_1/bd/Accelerator",
       "name": "Accelerator",
@@ -16,55 +16,94 @@
       "MUX_ReLU_0": ""
     },
     "ports": {
-      "clk_0_0": {
+      "AR_B_0_0": {
         "direction": "I"
       },
-      "rst_0_0": {
+      "AW_A_0_0": {
         "direction": "I"
+      },
+      "CR_B_0": {
+        "direction": "O"
+      },
+      "CW_A_0": {
+        "direction": "O"
       },
       "Data_in_0_0": {
         "direction": "I",
         "left": "1023",
         "right": "0"
       },
-      "AW_A_0_0": {
+      "clk_0_0": {
         "direction": "I"
-      },
-      "AR_B_0_0": {
-        "direction": "I"
-      },
-      "CW_A_0": {
-        "direction": "O"
-      },
-      "CR_B_0": {
-        "direction": "O"
       },
       "data_out_0": {
         "direction": "O",
         "left": "4223",
         "right": "0"
       },
-      "row_ready_0": {
-        "direction": "O"
+      "mux_sel_0": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
       },
-      "data_out_valid_0": {
-        "direction": "O"
+      "reset_0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "selector_0_0": {
+        "direction": "I"
       },
       "data_out_1": {
         "direction": "O",
         "left": "1023",
         "right": "0"
       },
+      "data_valid_out_0": {
+        "direction": "O"
+      },
       "relu_ready_0": {
         "direction": "O"
+      },
+      "config_in_0_0": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
       },
       "data_out_2": {
         "direction": "O",
         "left": "1023",
         "right": "0"
       },
-      "data_valid_out_0": {
+      "data_out_valid_0": {
         "direction": "O"
+      },
+      "row_ready_0": {
+        "direction": "O"
+      },
+      "target_pixels_0": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
+      },
+      "mux_sel_1": {
+        "direction": "I",
+        "left": "2",
+        "right": "0"
+      },
+      "mux_sel_2": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
       }
     },
     "components": {
@@ -83,7 +122,8 @@
           "clk_0": {
             "direction": "I"
           },
-          "rst_0": {
+          "reset": {
+            "type": "rst",
             "direction": "I"
           },
           "selector_0": {
@@ -94,31 +134,6 @@
           },
           "AW_A_0": {
             "direction": "I"
-          },
-          "kernel_0": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "Stride_0": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "Padding_0": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "Bus_valid_Size_0": {
-            "direction": "I",
-            "left": "2",
-            "right": "0"
-          },
-          "Bias_0": {
-            "direction": "I",
-            "left": "7",
-            "right": "0"
           },
           "Data_in_0": {
             "direction": "I",
@@ -255,16 +270,16 @@
         "ports": [
           "AR_B_0_0",
           "MUX_Convolution_0/AR_B_0",
-          "MUX_Maxpool_0/ready_transmit_0",
-          "MUX_ReLU_0/M_ready_0"
+          "MUX_ReLU_0/M_ready_0",
+          "MUX_Maxpool_0/ready_transmit_0"
         ]
       },
       "AW_A_0_0_1": {
         "ports": [
           "AW_A_0_0",
           "MUX_Convolution_0/AW_A_0",
-          "MUX_Maxpool_0/row_valid_0",
-          "MUX_ReLU_0/data_valid_0"
+          "MUX_ReLU_0/data_valid_0",
+          "MUX_Maxpool_0/row_valid_0"
         ]
       },
       "Data_in_0_0_1": {
@@ -296,7 +311,7 @@
       "MUX_Maxpool_0_data_out": {
         "ports": [
           "MUX_Maxpool_0/data_out",
-          "data_out_1"
+          "data_out_2"
         ]
       },
       "MUX_Maxpool_0_data_out_valid": {
@@ -311,10 +326,16 @@
           "row_ready_0"
         ]
       },
+      "MUX_Maxpool_0_target_pixels": {
+        "ports": [
+          "MUX_Maxpool_0/target_pixels",
+          "target_pixels_0"
+        ]
+      },
       "MUX_ReLU_0_data_out": {
         "ports": [
           "MUX_ReLU_0/data_out",
-          "data_out_2"
+          "data_out_1"
         ]
       },
       "MUX_ReLU_0_data_valid_out": {
@@ -333,16 +354,46 @@
         "ports": [
           "clk_0_0",
           "MUX_Convolution_0/clk_0",
-          "MUX_Maxpool_0/clk_0",
-          "MUX_ReLU_0/clk_0"
+          "MUX_ReLU_0/clk_0",
+          "MUX_Maxpool_0/clk_0"
         ]
       },
-      "rst_0_0_1": {
+      "config_in_0_0_1": {
         "ports": [
-          "rst_0_0",
-          "MUX_Convolution_0/rst_0",
-          "MUX_Maxpool_0/reset_0",
-          "MUX_ReLU_0/reset_0"
+          "config_in_0_0",
+          "MUX_Maxpool_0/config_in_0"
+        ]
+      },
+      "mux_sel_0_1": {
+        "ports": [
+          "mux_sel_0",
+          "MUX_Convolution_0/mux_sel"
+        ]
+      },
+      "mux_sel_1_1": {
+        "ports": [
+          "mux_sel_1",
+          "MUX_Maxpool_0/mux_sel"
+        ]
+      },
+      "mux_sel_2_1": {
+        "ports": [
+          "mux_sel_2",
+          "MUX_ReLU_0/mux_sel"
+        ]
+      },
+      "reset_0_1": {
+        "ports": [
+          "reset_0",
+          "MUX_Convolution_0/reset",
+          "MUX_ReLU_0/reset_0",
+          "MUX_Maxpool_0/reset_0"
+        ]
+      },
+      "selector_0_0_1": {
+        "ports": [
+          "selector_0_0",
+          "MUX_Convolution_0/selector_0"
         ]
       }
     }

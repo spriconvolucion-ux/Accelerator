@@ -3,14 +3,13 @@
   "ip_inst": {
     "xci_name": "Convolution_Convolution_1_0",
     "cell_name": "Convolution_3",
-    "component_reference": "xilinx.com:user:Convolution:1.0",
-    "ip_revision": "2",
-    "gen_directory": "../../../../../../Accelerator.gen/sources_1/bd/Convolution/ip/Convolution_Convolution_1_0",
+    "component_reference": "xilinx.com:hola:Convolution:1.0",
+    "ip_revision": "5",
+    "gen_directory": "./",
     "parameters": {
       "component_parameters": {
         "Data_length": [ { "value": "128", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "Bias_length": [ { "value": "8", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "reset_polarity": [ { "value": "\"1\"", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
         "Pad_value": [ { "value": "\"0\"", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
         "Component_Name": [ { "value": "Convolution_Convolution_1_0", "resolve_type": "user", "usage": "all" } ]
       },
@@ -35,11 +34,11 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
-        "IPREVISION": [ { "value": "2" } ],
+        "IPREVISION": [ { "value": "5" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "../../../../../../Accelerator.gen/sources_1/bd/Convolution/ip/Convolution_Convolution_1_0" } ],
+        "OUTPUTDIR": [ { "value": "./" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
-        "SHAREDDIR": [ { "value": "../../ipshared" } ],
+        "SHAREDDIR": [ { "value": "." } ],
         "SWVERSION": [ { "value": "2024.2" } ],
         "SYNTHESISFLOW": [ { "value": "OUT_OF_CONTEXT" } ]
       }

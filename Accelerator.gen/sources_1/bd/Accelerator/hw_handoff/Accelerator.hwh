@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Wed Dec  9 17:32:54 2026" VIVADOVERSION="2024.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Thu Dec 10 15:15:58 2026" VIVADOVERSION="2024.2">
 
   <SYSTEMINFO ARCH="zynq" BOARD="digilentinc.com:zybo-z7-20:part0:1.1" DEVICE="7z020" NAME="Accelerator" PACKAGE="clg400" SPEEDGRADE="-1"/>
 
@@ -7,15 +7,15 @@
     <PORT DIR="I" NAME="AR_B_0_0" SIGIS="undef" SIGNAME="External_Ports_AR_B_0_0">
       <CONNECTIONS>
         <CONNECTION INSTANCE="MUX_Convolution_0" PORT="AR_B_0"/>
-        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="ready_transmit_0"/>
         <CONNECTION INSTANCE="MUX_ReLU_0" PORT="M_ready_0"/>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="ready_transmit_0"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="I" NAME="AW_A_0_0" SIGIS="undef" SIGNAME="External_Ports_AW_A_0_0">
       <CONNECTIONS>
         <CONNECTION INSTANCE="MUX_Convolution_0" PORT="AW_A_0"/>
-        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="row_valid_0"/>
         <CONNECTION INSTANCE="MUX_ReLU_0" PORT="data_valid_0"/>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="row_valid_0"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="O" NAME="CR_B_0" SIGIS="undef" SIGNAME="MUX_Convolution_0_CR_B">
@@ -38,8 +38,13 @@
     <PORT DIR="I" NAME="clk_0_0" SIGIS="undef" SIGNAME="External_Ports_clk_0_0">
       <CONNECTIONS>
         <CONNECTION INSTANCE="MUX_Convolution_0" PORT="clk_0"/>
-        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="clk_0"/>
         <CONNECTION INSTANCE="MUX_ReLU_0" PORT="clk_0"/>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="clk_0"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="config_in_0_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_config_in_0_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="config_in_0"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="O" LEFT="4223" NAME="data_out_0" RIGHT="0" SIGIS="undef" SIGNAME="MUX_Convolution_0_data_out">
@@ -47,14 +52,14 @@
         <CONNECTION INSTANCE="MUX_Convolution_0" PORT="data_out"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="O" LEFT="1023" NAME="data_out_1" RIGHT="0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_data_out">
-      <CONNECTIONS>
-        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="data_out"/>
-      </CONNECTIONS>
-    </PORT>
-    <PORT DIR="O" LEFT="1023" NAME="data_out_2" RIGHT="0" SIGIS="undef" SIGNAME="MUX_ReLU_0_data_out">
+    <PORT DIR="O" LEFT="1023" NAME="data_out_1" RIGHT="0" SIGIS="undef" SIGNAME="MUX_ReLU_0_data_out">
       <CONNECTIONS>
         <CONNECTION INSTANCE="MUX_ReLU_0" PORT="data_out"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1023" NAME="data_out_2" RIGHT="0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_data_out">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="data_out"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="O" NAME="data_out_valid_0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_data_out_valid">
@@ -67,9 +72,31 @@
         <CONNECTION INSTANCE="MUX_ReLU_0" PORT="data_valid_out"/>
       </CONNECTIONS>
     </PORT>
+    <PORT DIR="I" LEFT="3" NAME="mux_sel_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_mux_sel_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_Convolution_0" PORT="mux_sel"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="mux_sel_1" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_mux_sel_1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="mux_sel"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="mux_sel_2" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_mux_sel_2">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_ReLU_0" PORT="mux_sel"/>
+      </CONNECTIONS>
+    </PORT>
     <PORT DIR="O" NAME="relu_ready_0" SIGIS="undef" SIGNAME="MUX_ReLU_0_relu_ready">
       <CONNECTIONS>
         <CONNECTION INSTANCE="MUX_ReLU_0" PORT="relu_ready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="reset_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_Convolution_0" PORT="reset"/>
+        <CONNECTION INSTANCE="MUX_ReLU_0" PORT="reset_0"/>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="reset_0"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="O" NAME="row_ready_0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_row_ready">
@@ -77,11 +104,14 @@
         <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="row_ready"/>
       </CONNECTIONS>
     </PORT>
-    <PORT DIR="I" NAME="rst_0_0" SIGIS="undef" SIGNAME="External_Ports_rst_0_0">
+    <PORT DIR="I" NAME="selector_0_0" SIGIS="undef" SIGNAME="External_Ports_selector_0_0">
       <CONNECTIONS>
-        <CONNECTION INSTANCE="MUX_Convolution_0" PORT="rst_0"/>
-        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="reset_0"/>
-        <CONNECTION INSTANCE="MUX_ReLU_0" PORT="reset_0"/>
+        <CONNECTION INSTANCE="MUX_Convolution_0" PORT="selector_0"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="9" NAME="target_pixels_0" RIGHT="0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_target_pixels">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_Maxpool_0" PORT="target_pixels"/>
       </CONNECTIONS>
     </PORT>
   </EXTERNALPORTS>
@@ -106,8 +136,6 @@
             <CONNECTION INSTANCE="External_Ports" PORT="AW_A_0_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="7" NAME="Bias_0" RIGHT="0" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="2" NAME="Bus_valid_Size_0" RIGHT="0" SIGIS="undef"/>
         <PORT DIR="O" NAME="CR_B" SIGIS="undef" SIGNAME="MUX_Convolution_0_CR_B">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="CR_B_0"/>
@@ -123,8 +151,6 @@
             <CONNECTION INSTANCE="External_Ports" PORT="Data_in_0_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="1" NAME="Padding_0" RIGHT="0" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="1" NAME="Stride_0" RIGHT="0" SIGIS="undef"/>
         <PORT DIR="I" NAME="clk_0" SIGIS="undef" SIGNAME="External_Ports_clk_0_0">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="clk_0_0"/>
@@ -135,14 +161,21 @@
             <CONNECTION INSTANCE="External_Ports" PORT="data_out_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="1" NAME="kernel_0" RIGHT="0" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="3" NAME="mux_sel" RIGHT="0" SIGIS="undef"/>
-        <PORT DIR="I" NAME="rst_0" SIGIS="undef" SIGNAME="External_Ports_rst_0_0">
+        <PORT DIR="I" LEFT="3" NAME="mux_sel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_mux_sel_0">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="rst_0_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="mux_sel_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="selector_0" SIGIS="undef"/>
+        <PORT DIR="I" NAME="reset" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="selector_0" SIGIS="undef" SIGNAME="External_Ports_selector_0_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="selector_0_0"/>
+          </CONNECTIONS>
+        </PORT>
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
@@ -158,10 +191,14 @@
             <CONNECTION INSTANCE="External_Ports" PORT="clk_0_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="15" NAME="config_in_0" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="I" LEFT="15" NAME="config_in_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_config_in_0_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="config_in_0_0"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="O" LEFT="1023" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_data_out">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="data_out_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_2"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="data_out_valid" SIGIS="undef" SIGNAME="MUX_Maxpool_0_data_out_valid">
@@ -169,15 +206,19 @@
             <CONNECTION INSTANCE="External_Ports" PORT="data_out_valid_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="2" NAME="mux_sel" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="I" LEFT="2" NAME="mux_sel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_mux_sel_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="mux_sel_1"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" NAME="ready_transmit_0" SIGIS="undef" SIGNAME="External_Ports_AR_B_0_0">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="AR_B_0_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="reset_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_rst_0_0">
+        <PORT DIR="I" NAME="reset_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="rst_0_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_0"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="1023" NAME="row_in_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Data_in_0_0">
@@ -195,7 +236,11 @@
             <CONNECTION INSTANCE="External_Ports" PORT="AW_A_0_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="9" NAME="target_pixels" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" LEFT="9" NAME="target_pixels" RIGHT="0" SIGIS="undef" SIGNAME="MUX_Maxpool_0_target_pixels">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="target_pixels_0"/>
+          </CONNECTIONS>
+        </PORT>
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
@@ -223,7 +268,7 @@
         </PORT>
         <PORT DIR="O" LEFT="1023" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="MUX_ReLU_0_data_out">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="data_out_2"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_out_1"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="data_valid_0" SIGIS="undef" SIGNAME="External_Ports_AW_A_0_0">
@@ -236,15 +281,19 @@
             <CONNECTION INSTANCE="External_Ports" PORT="data_valid_out_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="3" NAME="mux_sel" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="I" LEFT="3" NAME="mux_sel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_mux_sel_2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="mux_sel_2"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="O" NAME="relu_ready" SIGIS="undef" SIGNAME="MUX_ReLU_0_relu_ready">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="relu_ready_0"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="reset_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_rst_0_0">
+        <PORT DIR="I" NAME="reset_0" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="External_Ports_reset_0">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="rst_0_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset_0"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>

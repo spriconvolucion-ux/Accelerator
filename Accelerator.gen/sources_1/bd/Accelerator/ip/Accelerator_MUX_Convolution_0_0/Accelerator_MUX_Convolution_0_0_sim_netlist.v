@@ -2,7 +2,7 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-// Date        : Wed Dec  9 17:34:26 2026
+// Date        : Thu Dec 10 14:42:59 2026
 // Host        : DESKTOP-9PFEJV3 running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim
 //               c:/Users/liese_3/Documents/Convolucion/ProyectosVivado/Accelerator/Accelerator.gen/sources_1/bd/Accelerator/ip/Accelerator_MUX_Convolution_0_0/Accelerator_MUX_Convolution_0_0_sim_netlist.v
@@ -18,30 +18,20 @@
 (* NotValidForBitStream *)
 module Accelerator_MUX_Convolution_0_0
    (clk_0,
-    rst_0,
+    reset,
     selector_0,
     AR_B_0,
     AW_A_0,
-    kernel_0,
-    Stride_0,
-    Padding_0,
-    Bus_valid_Size_0,
-    Bias_0,
     Data_in_0,
     mux_sel,
     CW_A,
     CR_B,
     data_out);
   input clk_0;
-  input rst_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 reset RST" *) (* X_INTERFACE_MODE = "slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME reset, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input reset;
   input selector_0;
   input AR_B_0;
   input AW_A_0;
-  input [1:0]kernel_0;
-  input [1:0]Stride_0;
-  input [1:0]Padding_0;
-  input [2:0]Bus_valid_Size_0;
-  input [7:0]Bias_0;
   input [1023:0]Data_in_0;
   input [3:0]mux_sel;
   output CW_A;
@@ -50,35 +40,25 @@ module Accelerator_MUX_Convolution_0_0
 
   wire AR_B_0;
   wire AW_A_0;
-  wire [7:0]Bias_0;
-  wire [2:0]Bus_valid_Size_0;
   wire CR_B;
   wire CW_A;
   wire [1023:0]Data_in_0;
-  wire [1:0]Padding_0;
-  wire [1:0]Stride_0;
   wire clk_0;
   wire [4223:0]data_out;
-  wire [1:0]kernel_0;
   wire [3:0]mux_sel;
-  wire rst_0;
+  wire reset;
   wire selector_0;
 
   Accelerator_MUX_Convolution_0_0_MUX_Convolution inst
        (.AR_B_0(AR_B_0),
         .AW_A_0(AW_A_0),
-        .Bias_0(Bias_0),
-        .Bus_valid_Size_0(Bus_valid_Size_0),
         .CR_B(CR_B),
         .CW_A(CW_A),
         .Data_in_0(Data_in_0),
-        .Padding_0(Padding_0),
-        .Stride_0(Stride_0),
         .clk_0(clk_0),
         .data_out(data_out),
-        .kernel_0(kernel_0),
         .mux_sel(mux_sel),
-        .rst_0(rst_0),
+        .reset(reset),
         .selector_0(selector_0));
 endmodule
 
@@ -86,8 +66,6 @@ endmodule
 module Accelerator_MUX_Convolution_0_0_Convolution
    (AR_B_0,
     AW_A_0,
-    Bias_0,
-    Bus_valid_Size_0,
     CR_B_0,
     CR_B_1,
     CR_B_10,
@@ -121,12 +99,9 @@ module Accelerator_MUX_Convolution_0_0_Convolution
     CW_A_8,
     CW_A_9,
     Data_in_0,
-    Padding_0,
-    Stride_0,
     clk_0,
     data_out_0,
-    kernel_0,
-    rst_0,
+    reset,
     selector_0,
     data_out_1,
     data_out_10,
@@ -145,8 +120,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution
     data_out_9);
   input AR_B_0;
   input AW_A_0;
-  input [7:0]Bias_0;
-  input [2:0]Bus_valid_Size_0;
   output CR_B_0;
   output CR_B_1;
   output CR_B_10;
@@ -180,12 +153,9 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   output CW_A_8;
   output CW_A_9;
   input [1023:0]Data_in_0;
-  input [1:0]Padding_0;
-  input [1:0]Stride_0;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK_0, ASSOCIATED_RESET rst_0, CLK_DOMAIN Convolution_clk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input clk_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK_0, ASSOCIATED_RESET reset, CLK_DOMAIN Convolution_clk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input clk_0;
   output [4223:0]data_out_0;
-  input [1:0]kernel_0;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RST_0 RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RST_0, INSERT_VIP 0, POLARITY ACTIVE_LOW" *) input rst_0;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RESET RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RESET, INSERT_VIP 0, POLARITY ACTIVE_LOW" *) input reset;
   input selector_0;
   output [4223:0]data_out_1;
   output [4223:0]data_out_10;
@@ -205,8 +175,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution
 
   wire AR_B_0;
   wire AW_A_0;
-  wire [7:0]Bias_0;
-  wire [2:0]Bus_valid_Size_0;
   wire CR_B_0;
   wire CR_B_1;
   wire CR_B_10;
@@ -240,8 +208,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   wire CW_A_8;
   wire CW_A_9;
   wire [1023:0]Data_in_0;
-  wire [1:0]Padding_0;
-  wire [1:0]Stride_0;
   wire clk_0;
   wire [4223:0]data_out_0;
   wire [4223:0]data_out_1;
@@ -259,8 +225,7 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   wire [4223:0]data_out_7;
   wire [4223:0]data_out_8;
   wire [4223:0]data_out_9;
-  wire [1:0]kernel_0;
-  wire rst_0;
+  wire reset;
   wire selector_0;
 
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_0_0,Convolution,{}" *) 
@@ -270,17 +235,17 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_0 Convolution_0
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
         .CR_B(CR_B_0),
         .CW_A(CW_A_0),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
         .data_out(data_out_0),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_0_1,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -289,36 +254,36 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_1 Convolution_1
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_12),
-        .CW_A(CW_A_12),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_13),
+        .CW_A(CW_A_13),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_12),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_13),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_2_1,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_2_1 Convolution_10
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
         .CR_B(CR_B_8),
         .CW_A(CW_A_8),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
         .data_out(data_out_8),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_3_1,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -327,36 +292,36 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_3_1 Convolution_11
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
         .CR_B(CR_B_9),
         .CW_A(CW_A_9),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
         .data_out(data_out_9),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_4_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_4_0 Convolution_12
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_1),
-        .CW_A(CW_A_1),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_10),
+        .CW_A(CW_A_10),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_1),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_10),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_5_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -365,55 +330,55 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_5_0 Convolution_13
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_10),
-        .CW_A(CW_A_10),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_11),
+        .CW_A(CW_A_11),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_10),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_11),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_6_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_6_0 Convolution_14
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_11),
-        .CW_A(CW_A_11),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_12),
+        .CW_A(CW_A_12),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_11),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_12),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_7_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_7_0 Convolution_15
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_14),
-        .CW_A(CW_A_14),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_15),
+        .CW_A(CW_A_15),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_14),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_15),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_0_2,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -422,17 +387,17 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_2 Convolution_2
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_13),
-        .CW_A(CW_A_13),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_14),
+        .CW_A(CW_A_14),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_13),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_14),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_1_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -441,36 +406,36 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_0 Convolution_3
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_2),
-        .CW_A(CW_A_2),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_1),
+        .CW_A(CW_A_1),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_2),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_1),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_0_3,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_3 Convolution_4
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_3),
-        .CW_A(CW_A_3),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_2),
+        .CW_A(CW_A_2),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_3),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_2),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_1_1,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -479,36 +444,36 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_1 Convolution_5
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_4),
-        .CW_A(CW_A_4),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_3),
+        .CW_A(CW_A_3),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_4),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_3),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_2_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_2_0 Convolution_6
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_5),
-        .CW_A(CW_A_5),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_4),
+        .CW_A(CW_A_4),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_5),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_4),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_3_0,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -517,36 +482,36 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_3_0 Convolution_7
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_6),
-        .CW_A(CW_A_6),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_5),
+        .CW_A(CW_A_5),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_6),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_5),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_0_4,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
   (* ip_definition_source = "package_project" *) 
   (* x_core_info = "Convolution,Vivado 2024.2" *) 
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_4 Convolution_8
-       (.AR_B(AR_B_0),
+       (.AR_B(clk_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_7),
-        .CW_A(CW_A_7),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_6),
+        .CW_A(CW_A_6),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_7),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_6),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
   (* CHECK_LICENSE_TYPE = "Convolution_Convolution_1_2,Convolution,{}" *) 
   (* downgradeipidentifiedwarnings = "yes" *) 
@@ -555,17 +520,17 @@ module Accelerator_MUX_Convolution_0_0_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_2 Convolution_9
        (.AR_B(AR_B_0),
         .AW_A(AW_A_0),
-        .Bias(Bias_0),
-        .Bus_valid_Size(Bus_valid_Size_0),
-        .CR_B(CR_B_15),
-        .CW_A(CW_A_15),
+        .Bias({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Bus_valid_Size({1'b1,1'b0,1'b0}),
+        .CR_B(CR_B_7),
+        .CW_A(CW_A_7),
         .Data_in(Data_in_0),
-        .Padding(Padding_0),
-        .Stride(Stride_0),
+        .Padding({1'b0,1'b0}),
+        .Stride({1'b0,1'b1}),
         .clk(clk_0),
-        .data_out(data_out_15),
-        .kernel(kernel_0),
-        .rst(rst_0),
+        .data_out(data_out_7),
+        .kernel({1'b1,1'b1}),
+        .rst(reset),
         .selector(selector_0));
 endmodule
 
@@ -586,10 +551,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -622,10 +587,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_1
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -658,10 +623,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_2
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -694,10 +659,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_3
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -730,10 +695,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_0_4
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -766,10 +731,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -802,10 +767,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_1
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -838,10 +803,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_1_2
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -874,10 +839,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_2_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -910,10 +875,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_2_1
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -946,10 +911,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_3_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -982,10 +947,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_3_1
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -1018,10 +983,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_4_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -1054,10 +1019,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_5_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -1090,10 +1055,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_6_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -1126,10 +1091,10 @@ module Accelerator_MUX_Convolution_0_0_Convolution_Convolution_7_0
     Data_in,
     Bias,
     data_out);
-  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) (* syn_isclock = "1" *) 
-  (* x_interface_mode = "slave clk" *) input clk;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_MODE = "slave clk" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, ASSOCIATED_RESET rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN Convolution_clk_0, INSERT_VIP 0" *) 
+  (* syn_isclock = "1" *) input clk;
   input selector;
-  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) (* x_interface_mode = "slave rst" *) input rst;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst RST" *) (* X_INTERFACE_MODE = "slave rst" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst;
   input AW_A;
   input AR_B;
   input [2:0]Bus_valid_Size;
@@ -1152,14 +1117,9 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
     CW_A,
     AR_B_0,
     AW_A_0,
-    Bias_0,
-    Bus_valid_Size_0,
     Data_in_0,
-    Padding_0,
-    Stride_0,
     clk_0,
-    kernel_0,
-    rst_0,
+    reset,
     selector_0,
     mux_sel,
     data_out_1,
@@ -1182,14 +1142,9 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
   output CW_A;
   input AR_B_0;
   input AW_A_0;
-  input [7:0]Bias_0;
-  input [2:0]Bus_valid_Size_0;
   input [1023:0]Data_in_0;
-  input [1:0]Padding_0;
-  input [1:0]Stride_0;
   input clk_0;
-  input [1:0]kernel_0;
-  input rst_0;
+  input reset;
   input selector_0;
   input [3:0]mux_sel;
   output [4223:0]data_out_1;
@@ -1210,8 +1165,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
 
   wire AR_B_0;
   wire AW_A_0;
-  wire [7:0]Bias_0;
-  wire [2:0]Bus_valid_Size_0;
   wire CR_B;
   wire CR_B_0;
   wire CR_B_1;
@@ -1259,8 +1212,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
   wire CW_A_INST_0_i_5_n_0;
   wire CW_A_INST_0_i_6_n_0;
   wire [1023:0]Data_in_0;
-  wire [1:0]Padding_0;
-  wire [1:0]Stride_0;
   wire clk_0;
   wire [4223:0]data_out_0;
   wire [4223:0]data_out_1;
@@ -1278,9 +1229,8 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
   wire [4223:0]data_out_7;
   wire [4223:0]data_out_8;
   wire [4223:0]data_out_9;
-  wire [1:0]kernel_0;
   wire [3:0]mux_sel;
-  wire rst_0;
+  wire reset;
   wire selector_0;
 
   MUXF8 CR_B_INST_0
@@ -1397,8 +1347,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
   Accelerator_MUX_Convolution_0_0_Convolution Convolution_i
        (.AR_B_0(AR_B_0),
         .AW_A_0(AW_A_0),
-        .Bias_0(Bias_0),
-        .Bus_valid_Size_0(Bus_valid_Size_0),
         .CR_B_0(CR_B_0),
         .CR_B_1(CR_B_1),
         .CR_B_10(CR_B_10),
@@ -1432,8 +1380,6 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
         .CW_A_8(CW_A_8),
         .CW_A_9(CW_A_9),
         .Data_in_0(Data_in_0),
-        .Padding_0(Padding_0),
-        .Stride_0(Stride_0),
         .clk_0(clk_0),
         .data_out_0(data_out_0),
         .data_out_1(data_out_1),
@@ -1451,8 +1397,7 @@ module Accelerator_MUX_Convolution_0_0_Convolution_wrapper
         .data_out_7(data_out_7),
         .data_out_8(data_out_8),
         .data_out_9(data_out_9),
-        .kernel_0(kernel_0),
-        .rst_0(rst_0),
+        .reset(reset),
         .selector_0(selector_0));
 endmodule
 
@@ -1463,14 +1408,9 @@ module Accelerator_MUX_Convolution_0_0_MUX_Convolution
     CW_A,
     AR_B_0,
     AW_A_0,
-    Bias_0,
-    Bus_valid_Size_0,
     Data_in_0,
-    Padding_0,
-    Stride_0,
     clk_0,
-    kernel_0,
-    rst_0,
+    reset,
     selector_0,
     mux_sel);
   output [4223:0]data_out;
@@ -1478,26 +1418,17 @@ module Accelerator_MUX_Convolution_0_0_MUX_Convolution
   output CW_A;
   input AR_B_0;
   input AW_A_0;
-  input [7:0]Bias_0;
-  input [2:0]Bus_valid_Size_0;
   input [1023:0]Data_in_0;
-  input [1:0]Padding_0;
-  input [1:0]Stride_0;
   input clk_0;
-  input [1:0]kernel_0;
-  input rst_0;
+  input reset;
   input selector_0;
   input [3:0]mux_sel;
 
   wire AR_B_0;
   wire AW_A_0;
-  wire [7:0]Bias_0;
-  wire [2:0]Bus_valid_Size_0;
   wire CR_B;
   wire CW_A;
   wire [1023:0]Data_in_0;
-  wire [1:0]Padding_0;
-  wire [1:0]Stride_0;
   wire clk_0;
   wire [4223:0]data_out;
   wire \data_out[0]_INST_0_i_1_n_0 ;
@@ -26860,9 +26791,8 @@ module Accelerator_MUX_Convolution_0_0_MUX_Convolution
   wire [4223:0]data_out_7;
   wire [4223:0]data_out_8;
   wire [4223:0]data_out_9;
-  wire [1:0]kernel_0;
   wire [3:0]mux_sel;
-  wire rst_0;
+  wire reset;
   wire selector_0;
 
   MUXF8 \data_out[0]_INST_0 
@@ -259188,13 +259118,9 @@ module Accelerator_MUX_Convolution_0_0_MUX_Convolution
   Accelerator_MUX_Convolution_0_0_Convolution_wrapper u_convolution
        (.AR_B_0(AR_B_0),
         .AW_A_0(AW_A_0),
-        .Bias_0(Bias_0),
-        .Bus_valid_Size_0(Bus_valid_Size_0),
         .CR_B(CR_B),
         .CW_A(CW_A),
         .Data_in_0(Data_in_0),
-        .Padding_0(Padding_0),
-        .Stride_0(Stride_0),
         .clk_0(clk_0),
         .data_out_0(data_out_0),
         .data_out_1(data_out_1),
@@ -259212,9 +259138,8 @@ module Accelerator_MUX_Convolution_0_0_MUX_Convolution
         .data_out_7(data_out_7),
         .data_out_8(data_out_8),
         .data_out_9(data_out_9),
-        .kernel_0(kernel_0),
         .mux_sel(mux_sel),
-        .rst_0(rst_0),
+        .reset(reset),
         .selector_0(selector_0));
 endmodule
 `ifndef GLBL

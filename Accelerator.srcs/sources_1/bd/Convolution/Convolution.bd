@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x5F8D7A410F7E34E1",
+      "boundary_crc": "0xEE99E09A91B70CB5",
       "device": "xc7z020clg400-1",
       "gen_directory": "../../../../Accelerator.gen/sources_1/bd/Convolution",
       "name": "Convolution",
@@ -26,7 +26,12 @@
       "Convolution_12": "",
       "Convolution_13": "",
       "Convolution_14": "",
-      "Convolution_15": ""
+      "Convolution_15": "",
+      "Padding0": "",
+      "kernel3": "",
+      "Stride1": "",
+      "bias": "",
+      "imagen_size": ""
     },
     "ports": {
       "AR_B_0": {
@@ -35,29 +40,15 @@
       "AW_A_0": {
         "direction": "I"
       },
-      "Bias_0": {
-        "direction": "I",
-        "left": "7",
-        "right": "0"
+      "CR_B_0": {
+        "direction": "O"
       },
-      "Bus_valid_Size_0": {
-        "direction": "I",
-        "left": "2",
-        "right": "0"
+      "CW_A_0": {
+        "direction": "O"
       },
       "Data_in_0": {
         "direction": "I",
         "left": "1023",
-        "right": "0"
-      },
-      "Padding_0": {
-        "direction": "I",
-        "left": "1",
-        "right": "0"
-      },
-      "Stride_0": {
-        "direction": "I",
-        "left": "1",
         "right": "0"
       },
       "clk_0": {
@@ -65,7 +56,7 @@
         "direction": "I",
         "parameters": {
           "ASSOCIATED_RESET": {
-            "value": "rst_0",
+            "value": "reset",
             "value_src": "default"
           },
           "CLK_DOMAIN": {
@@ -90,12 +81,12 @@
           }
         }
       },
-      "kernel_0": {
-        "direction": "I",
-        "left": "1",
+      "data_out_0": {
+        "direction": "O",
+        "left": "4223",
         "right": "0"
       },
-      "rst_0": {
+      "reset": {
         "type": "rst",
         "direction": "I",
         "parameters": {
@@ -111,17 +102,6 @@
       },
       "selector_0": {
         "direction": "I"
-      },
-      "CR_B_0": {
-        "direction": "O"
-      },
-      "CW_A_0": {
-        "direction": "O"
-      },
-      "data_out_0": {
-        "direction": "O",
-        "left": "4223",
-        "right": "0"
       },
       "CR_B_1": {
         "direction": "O"
@@ -291,201 +271,224 @@
     },
     "components": {
       "Convolution_0": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_0_0",
         "xci_path": "ip\\Convolution_Convolution_0_0\\Convolution_Convolution_0_0.xci",
         "inst_hier_path": "Convolution_0"
       },
       "Convolution_1": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_0_1",
         "xci_path": "ip\\Convolution_Convolution_0_1\\Convolution_Convolution_0_1.xci",
         "inst_hier_path": "Convolution_1"
       },
       "Convolution_2": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_0_2",
         "xci_path": "ip\\Convolution_Convolution_0_2\\Convolution_Convolution_0_2.xci",
         "inst_hier_path": "Convolution_2"
       },
       "Convolution_3": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_1_0",
         "xci_path": "ip\\Convolution_Convolution_1_0\\Convolution_Convolution_1_0.xci",
         "inst_hier_path": "Convolution_3"
       },
       "Convolution_4": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_0_3",
         "xci_path": "ip\\Convolution_Convolution_0_3\\Convolution_Convolution_0_3.xci",
         "inst_hier_path": "Convolution_4"
       },
       "Convolution_5": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_1_1",
         "xci_path": "ip\\Convolution_Convolution_1_1\\Convolution_Convolution_1_1.xci",
         "inst_hier_path": "Convolution_5"
       },
       "Convolution_6": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_2_0",
         "xci_path": "ip\\Convolution_Convolution_2_0\\Convolution_Convolution_2_0.xci",
         "inst_hier_path": "Convolution_6"
       },
       "Convolution_7": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_3_0",
         "xci_path": "ip\\Convolution_Convolution_3_0\\Convolution_Convolution_3_0.xci",
         "inst_hier_path": "Convolution_7"
       },
       "Convolution_8": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_0_4",
         "xci_path": "ip\\Convolution_Convolution_0_4\\Convolution_Convolution_0_4.xci",
         "inst_hier_path": "Convolution_8"
       },
       "Convolution_9": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_1_2",
         "xci_path": "ip\\Convolution_Convolution_1_2\\Convolution_Convolution_1_2.xci",
         "inst_hier_path": "Convolution_9"
       },
       "Convolution_10": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_2_1",
         "xci_path": "ip\\Convolution_Convolution_2_1\\Convolution_Convolution_2_1.xci",
         "inst_hier_path": "Convolution_10"
       },
       "Convolution_11": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_3_1",
         "xci_path": "ip\\Convolution_Convolution_3_1\\Convolution_Convolution_3_1.xci",
         "inst_hier_path": "Convolution_11"
       },
       "Convolution_12": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_4_0",
         "xci_path": "ip\\Convolution_Convolution_4_0\\Convolution_Convolution_4_0.xci",
         "inst_hier_path": "Convolution_12"
       },
       "Convolution_13": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_5_0",
         "xci_path": "ip\\Convolution_Convolution_5_0\\Convolution_Convolution_5_0.xci",
         "inst_hier_path": "Convolution_13"
       },
       "Convolution_14": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_6_0",
         "xci_path": "ip\\Convolution_Convolution_6_0\\Convolution_Convolution_6_0.xci",
         "inst_hier_path": "Convolution_14"
       },
       "Convolution_15": {
-        "vlnv": "xilinx.com:user:Convolution:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:hola:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Convolution_Convolution_7_0",
         "xci_path": "ip\\Convolution_Convolution_7_0\\Convolution_Convolution_7_0.xci",
         "inst_hier_path": "Convolution_15"
+      },
+      "Padding0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "9",
+        "xci_name": "Convolution_xlconstant_0_0",
+        "xci_path": "ip\\Convolution_xlconstant_0_0\\Convolution_xlconstant_0_0.xci",
+        "inst_hier_path": "Padding0",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          },
+          "CONST_WIDTH": {
+            "value": "2"
+          }
+        }
+      },
+      "kernel3": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "9",
+        "xci_name": "Convolution_xlconstant_0_1",
+        "xci_path": "ip\\Convolution_xlconstant_0_1\\Convolution_xlconstant_0_1.xci",
+        "inst_hier_path": "kernel3",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "3"
+          },
+          "CONST_WIDTH": {
+            "value": "2"
+          }
+        }
+      },
+      "Stride1": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "9",
+        "xci_name": "Convolution_xlconstant_0_2",
+        "xci_path": "ip\\Convolution_xlconstant_0_2\\Convolution_xlconstant_0_2.xci",
+        "inst_hier_path": "Stride1",
+        "parameters": {
+          "CONST_WIDTH": {
+            "value": "2"
+          }
+        }
+      },
+      "bias": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "9",
+        "xci_name": "Convolution_xlconstant_0_3",
+        "xci_path": "ip\\Convolution_xlconstant_0_3\\Convolution_xlconstant_0_3.xci",
+        "inst_hier_path": "bias",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          },
+          "CONST_WIDTH": {
+            "value": "8"
+          }
+        }
+      },
+      "imagen_size": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "9",
+        "xci_name": "Convolution_xlconstant_0_4",
+        "xci_path": "ip\\Convolution_xlconstant_0_4\\Convolution_xlconstant_0_4.xci",
+        "inst_hier_path": "imagen_size",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "4"
+          },
+          "CONST_WIDTH": {
+            "value": "3"
+          }
+        }
       }
     },
     "nets": {
       "AR_B_0_1": {
         "ports": [
           "AR_B_0",
-          "Convolution_12/AR_B",
-          "Convolution_13/AR_B",
-          "Convolution_14/AR_B",
-          "Convolution_15/AR_B",
-          "Convolution_8/AR_B",
-          "Convolution_9/AR_B",
-          "Convolution_10/AR_B",
-          "Convolution_11/AR_B",
-          "Convolution_7/AR_B",
-          "Convolution_6/AR_B",
-          "Convolution_5/AR_B",
-          "Convolution_4/AR_B",
           "Convolution_0/AR_B",
           "Convolution_1/AR_B",
           "Convolution_2/AR_B",
-          "Convolution_3/AR_B"
+          "Convolution_3/AR_B",
+          "Convolution_5/AR_B",
+          "Convolution_7/AR_B",
+          "Convolution_9/AR_B",
+          "Convolution_11/AR_B",
+          "Convolution_13/AR_B"
         ]
       },
       "AW_A_0_1": {
         "ports": [
           "AW_A_0",
-          "Convolution_12/AW_A",
-          "Convolution_13/AW_A",
-          "Convolution_14/AW_A",
-          "Convolution_15/AW_A",
-          "Convolution_11/AW_A",
-          "Convolution_10/AW_A",
-          "Convolution_9/AW_A",
-          "Convolution_8/AW_A",
-          "Convolution_4/AW_A",
-          "Convolution_5/AW_A",
-          "Convolution_6/AW_A",
-          "Convolution_7/AW_A",
-          "Convolution_3/AW_A",
-          "Convolution_2/AW_A",
+          "Convolution_0/AW_A",
           "Convolution_1/AW_A",
-          "Convolution_0/AW_A"
-        ]
-      },
-      "Bias_0_1": {
-        "ports": [
-          "Bias_0",
-          "Convolution_12/Bias",
-          "Convolution_13/Bias",
-          "Convolution_14/Bias",
-          "Convolution_15/Bias",
-          "Convolution_1/Bias",
-          "Convolution_2/Bias",
-          "Convolution_3/Bias",
-          "Convolution_10/Bias",
-          "Convolution_11/Bias",
-          "Convolution_4/Bias",
-          "Convolution_5/Bias",
-          "Convolution_6/Bias",
-          "Convolution_7/Bias",
-          "Convolution_8/Bias",
-          "Convolution_9/Bias",
-          "Convolution_0/Bias"
-        ]
-      },
-      "Bus_valid_Size_0_1": {
-        "ports": [
-          "Bus_valid_Size_0",
-          "Convolution_12/Bus_valid_Size",
-          "Convolution_13/Bus_valid_Size",
-          "Convolution_14/Bus_valid_Size",
-          "Convolution_15/Bus_valid_Size",
-          "Convolution_1/Bus_valid_Size",
-          "Convolution_2/Bus_valid_Size",
-          "Convolution_3/Bus_valid_Size",
-          "Convolution_10/Bus_valid_Size",
-          "Convolution_11/Bus_valid_Size",
-          "Convolution_4/Bus_valid_Size",
-          "Convolution_5/Bus_valid_Size",
-          "Convolution_6/Bus_valid_Size",
-          "Convolution_7/Bus_valid_Size",
-          "Convolution_8/Bus_valid_Size",
-          "Convolution_9/Bus_valid_Size",
-          "Convolution_0/Bus_valid_Size"
+          "Convolution_2/AW_A",
+          "Convolution_3/AW_A",
+          "Convolution_5/AW_A",
+          "Convolution_7/AW_A",
+          "Convolution_9/AW_A",
+          "Convolution_11/AW_A",
+          "Convolution_13/AW_A",
+          "Convolution_4/AW_A",
+          "Convolution_6/AW_A",
+          "Convolution_8/AW_A",
+          "Convolution_10/AW_A",
+          "Convolution_12/AW_A",
+          "Convolution_14/AW_A",
+          "Convolution_15/AW_A"
         ]
       },
       "Convolution_0_CR_B": {
@@ -545,382 +548,431 @@
       "Convolution_12_CR_B": {
         "ports": [
           "Convolution_12/CR_B",
-          "CR_B_1"
+          "CR_B_10"
         ]
       },
       "Convolution_12_CW_A": {
         "ports": [
           "Convolution_12/CW_A",
-          "CW_A_1"
+          "CW_A_10"
         ]
       },
       "Convolution_12_data_out": {
         "ports": [
           "Convolution_12/data_out",
-          "data_out_1"
+          "data_out_10"
         ]
       },
       "Convolution_13_CR_B": {
         "ports": [
           "Convolution_13/CR_B",
-          "CR_B_10"
+          "CR_B_11"
         ]
       },
       "Convolution_13_CW_A": {
         "ports": [
           "Convolution_13/CW_A",
-          "CW_A_10"
+          "CW_A_11"
         ]
       },
       "Convolution_13_data_out": {
         "ports": [
           "Convolution_13/data_out",
-          "data_out_10"
+          "data_out_11"
         ]
       },
       "Convolution_14_CR_B": {
         "ports": [
           "Convolution_14/CR_B",
-          "CR_B_11"
+          "CR_B_12"
         ]
       },
       "Convolution_14_CW_A": {
         "ports": [
           "Convolution_14/CW_A",
-          "CW_A_11"
+          "CW_A_12"
         ]
       },
       "Convolution_14_data_out": {
         "ports": [
           "Convolution_14/data_out",
-          "data_out_11"
+          "data_out_12"
         ]
       },
       "Convolution_15_CR_B": {
         "ports": [
           "Convolution_15/CR_B",
-          "CR_B_14"
+          "CR_B_15"
         ]
       },
       "Convolution_15_CW_A": {
         "ports": [
           "Convolution_15/CW_A",
-          "CW_A_14"
+          "CW_A_15"
         ]
       },
       "Convolution_15_data_out": {
         "ports": [
           "Convolution_15/data_out",
-          "data_out_14"
+          "data_out_15"
         ]
       },
       "Convolution_1_CR_B": {
         "ports": [
           "Convolution_1/CR_B",
-          "CR_B_12"
+          "CR_B_13"
         ]
       },
       "Convolution_1_CW_A": {
         "ports": [
           "Convolution_1/CW_A",
-          "CW_A_12"
+          "CW_A_13"
         ]
       },
       "Convolution_1_data_out": {
         "ports": [
           "Convolution_1/data_out",
-          "data_out_12"
+          "data_out_13"
         ]
       },
       "Convolution_2_CR_B": {
         "ports": [
           "Convolution_2/CR_B",
-          "CR_B_13"
+          "CR_B_14"
         ]
       },
       "Convolution_2_CW_A": {
         "ports": [
           "Convolution_2/CW_A",
-          "CW_A_13"
+          "CW_A_14"
         ]
       },
       "Convolution_2_data_out": {
         "ports": [
           "Convolution_2/data_out",
-          "data_out_13"
+          "data_out_14"
         ]
       },
       "Convolution_3_CR_B": {
         "ports": [
           "Convolution_3/CR_B",
-          "CR_B_2"
+          "CR_B_1"
         ]
       },
       "Convolution_3_CW_A": {
         "ports": [
           "Convolution_3/CW_A",
-          "CW_A_2"
+          "CW_A_1"
         ]
       },
       "Convolution_3_data_out": {
         "ports": [
           "Convolution_3/data_out",
-          "data_out_2"
+          "data_out_1"
         ]
       },
       "Convolution_4_CR_B": {
         "ports": [
           "Convolution_4/CR_B",
-          "CR_B_3"
+          "CR_B_2"
         ]
       },
       "Convolution_4_CW_A": {
         "ports": [
           "Convolution_4/CW_A",
-          "CW_A_3"
+          "CW_A_2"
         ]
       },
       "Convolution_4_data_out": {
         "ports": [
           "Convolution_4/data_out",
-          "data_out_3"
+          "data_out_2"
         ]
       },
       "Convolution_5_CR_B": {
         "ports": [
           "Convolution_5/CR_B",
-          "CR_B_4"
+          "CR_B_3"
         ]
       },
       "Convolution_5_CW_A": {
         "ports": [
           "Convolution_5/CW_A",
-          "CW_A_4"
+          "CW_A_3"
         ]
       },
       "Convolution_5_data_out": {
         "ports": [
           "Convolution_5/data_out",
-          "data_out_4"
+          "data_out_3"
         ]
       },
       "Convolution_6_CR_B": {
         "ports": [
           "Convolution_6/CR_B",
-          "CR_B_5"
+          "CR_B_4"
         ]
       },
       "Convolution_6_CW_A": {
         "ports": [
           "Convolution_6/CW_A",
-          "CW_A_5"
+          "CW_A_4"
         ]
       },
       "Convolution_6_data_out": {
         "ports": [
           "Convolution_6/data_out",
-          "data_out_5"
+          "data_out_4"
         ]
       },
       "Convolution_7_CR_B": {
         "ports": [
           "Convolution_7/CR_B",
-          "CR_B_6"
+          "CR_B_5"
         ]
       },
       "Convolution_7_CW_A": {
         "ports": [
           "Convolution_7/CW_A",
-          "CW_A_6"
+          "CW_A_5"
         ]
       },
       "Convolution_7_data_out": {
         "ports": [
           "Convolution_7/data_out",
-          "data_out_6"
+          "data_out_5"
         ]
       },
       "Convolution_8_CR_B": {
         "ports": [
           "Convolution_8/CR_B",
-          "CR_B_7"
+          "CR_B_6"
         ]
       },
       "Convolution_8_CW_A": {
         "ports": [
           "Convolution_8/CW_A",
-          "CW_A_7"
+          "CW_A_6"
         ]
       },
       "Convolution_8_data_out": {
         "ports": [
           "Convolution_8/data_out",
-          "data_out_7"
+          "data_out_6"
         ]
       },
       "Convolution_9_CR_B": {
         "ports": [
           "Convolution_9/CR_B",
-          "CR_B_15"
+          "CR_B_7"
         ]
       },
       "Convolution_9_CW_A": {
         "ports": [
           "Convolution_9/CW_A",
-          "CW_A_15"
+          "CW_A_7"
         ]
       },
       "Convolution_9_data_out": {
         "ports": [
           "Convolution_9/data_out",
-          "data_out_15"
+          "data_out_7"
         ]
       },
       "Data_in_0_1": {
         "ports": [
           "Data_in_0",
-          "Convolution_12/Data_in",
           "Convolution_0/Data_in",
-          "Convolution_13/Data_in",
-          "Convolution_14/Data_in",
-          "Convolution_15/Data_in",
           "Convolution_1/Data_in",
           "Convolution_2/Data_in",
           "Convolution_3/Data_in",
-          "Convolution_10/Data_in",
-          "Convolution_11/Data_in",
-          "Convolution_4/Data_in",
           "Convolution_5/Data_in",
-          "Convolution_6/Data_in",
           "Convolution_7/Data_in",
+          "Convolution_9/Data_in",
+          "Convolution_11/Data_in",
+          "Convolution_13/Data_in",
+          "Convolution_4/Data_in",
+          "Convolution_6/Data_in",
           "Convolution_8/Data_in",
-          "Convolution_9/Data_in"
+          "Convolution_10/Data_in",
+          "Convolution_12/Data_in",
+          "Convolution_14/Data_in",
+          "Convolution_15/Data_in"
         ]
       },
-      "Padding_0_1": {
+      "Padding_dout": {
         "ports": [
-          "Padding_0",
-          "Convolution_12/Padding",
+          "Padding0/dout",
           "Convolution_0/Padding",
-          "Convolution_13/Padding",
-          "Convolution_14/Padding",
-          "Convolution_15/Padding",
           "Convolution_1/Padding",
           "Convolution_2/Padding",
           "Convolution_3/Padding",
-          "Convolution_10/Padding",
-          "Convolution_11/Padding",
-          "Convolution_4/Padding",
           "Convolution_5/Padding",
-          "Convolution_6/Padding",
           "Convolution_7/Padding",
+          "Convolution_9/Padding",
+          "Convolution_11/Padding",
+          "Convolution_13/Padding",
+          "Convolution_4/Padding",
+          "Convolution_6/Padding",
           "Convolution_8/Padding",
-          "Convolution_9/Padding"
+          "Convolution_10/Padding",
+          "Convolution_12/Padding",
+          "Convolution_14/Padding",
+          "Convolution_15/Padding"
         ]
       },
-      "Stride_0_1": {
+      "Stride1_dout": {
         "ports": [
-          "Stride_0",
-          "Convolution_12/Stride",
+          "Stride1/dout",
           "Convolution_0/Stride",
-          "Convolution_13/Stride",
-          "Convolution_14/Stride",
-          "Convolution_15/Stride",
           "Convolution_1/Stride",
           "Convolution_2/Stride",
           "Convolution_3/Stride",
-          "Convolution_10/Stride",
-          "Convolution_11/Stride",
-          "Convolution_4/Stride",
           "Convolution_5/Stride",
-          "Convolution_6/Stride",
           "Convolution_7/Stride",
+          "Convolution_9/Stride",
+          "Convolution_11/Stride",
+          "Convolution_13/Stride",
+          "Convolution_4/Stride",
+          "Convolution_6/Stride",
           "Convolution_8/Stride",
-          "Convolution_9/Stride"
+          "Convolution_10/Stride",
+          "Convolution_12/Stride",
+          "Convolution_14/Stride",
+          "Convolution_15/Stride"
+        ]
+      },
+      "bias_dout": {
+        "ports": [
+          "bias/dout",
+          "Convolution_0/Bias",
+          "Convolution_1/Bias",
+          "Convolution_2/Bias",
+          "Convolution_3/Bias",
+          "Convolution_5/Bias",
+          "Convolution_7/Bias",
+          "Convolution_9/Bias",
+          "Convolution_11/Bias",
+          "Convolution_13/Bias",
+          "Convolution_4/Bias",
+          "Convolution_6/Bias",
+          "Convolution_8/Bias",
+          "Convolution_10/Bias",
+          "Convolution_12/Bias",
+          "Convolution_14/Bias",
+          "Convolution_15/Bias"
         ]
       },
       "clk_0_1": {
         "ports": [
           "clk_0",
-          "Convolution_12/clk",
-          "Convolution_13/clk",
-          "Convolution_14/clk",
-          "Convolution_15/clk",
-          "Convolution_8/clk",
-          "Convolution_9/clk",
-          "Convolution_10/clk",
-          "Convolution_11/clk",
-          "Convolution_7/clk",
-          "Convolution_6/clk",
-          "Convolution_5/clk",
-          "Convolution_4/clk",
           "Convolution_0/clk",
           "Convolution_1/clk",
           "Convolution_2/clk",
-          "Convolution_3/clk"
+          "Convolution_3/clk",
+          "Convolution_5/clk",
+          "Convolution_7/clk",
+          "Convolution_9/clk",
+          "Convolution_11/clk",
+          "Convolution_13/clk",
+          "Convolution_4/clk",
+          "Convolution_10/clk",
+          "Convolution_4/AR_B",
+          "Convolution_12/clk",
+          "Convolution_14/clk",
+          "Convolution_15/clk",
+          "Convolution_6/clk",
+          "Convolution_8/clk",
+          "Convolution_6/AR_B",
+          "Convolution_8/AR_B",
+          "Convolution_10/AR_B",
+          "Convolution_12/AR_B",
+          "Convolution_14/AR_B",
+          "Convolution_15/AR_B"
         ]
       },
-      "kernel_0_1": {
+      "imagen_size_dout": {
         "ports": [
-          "kernel_0",
-          "Convolution_12/kernel",
+          "imagen_size/dout",
+          "Convolution_0/Bus_valid_Size",
+          "Convolution_1/Bus_valid_Size",
+          "Convolution_2/Bus_valid_Size",
+          "Convolution_3/Bus_valid_Size",
+          "Convolution_5/Bus_valid_Size",
+          "Convolution_7/Bus_valid_Size",
+          "Convolution_9/Bus_valid_Size",
+          "Convolution_11/Bus_valid_Size",
+          "Convolution_13/Bus_valid_Size",
+          "Convolution_4/Bus_valid_Size",
+          "Convolution_6/Bus_valid_Size",
+          "Convolution_8/Bus_valid_Size",
+          "Convolution_10/Bus_valid_Size",
+          "Convolution_12/Bus_valid_Size",
+          "Convolution_14/Bus_valid_Size",
+          "Convolution_15/Bus_valid_Size"
+        ]
+      },
+      "kernel3_dout": {
+        "ports": [
+          "kernel3/dout",
           "Convolution_0/kernel",
-          "Convolution_13/kernel",
-          "Convolution_14/kernel",
-          "Convolution_15/kernel",
           "Convolution_1/kernel",
           "Convolution_2/kernel",
           "Convolution_3/kernel",
-          "Convolution_10/kernel",
-          "Convolution_11/kernel",
-          "Convolution_4/kernel",
           "Convolution_5/kernel",
-          "Convolution_6/kernel",
           "Convolution_7/kernel",
+          "Convolution_9/kernel",
+          "Convolution_11/kernel",
+          "Convolution_13/kernel",
+          "Convolution_4/kernel",
+          "Convolution_6/kernel",
           "Convolution_8/kernel",
-          "Convolution_9/kernel"
+          "Convolution_10/kernel",
+          "Convolution_12/kernel",
+          "Convolution_14/kernel",
+          "Convolution_15/kernel"
         ]
       },
       "rst_0_1": {
         "ports": [
-          "rst_0",
-          "Convolution_12/rst",
-          "Convolution_13/rst",
-          "Convolution_14/rst",
-          "Convolution_15/rst",
-          "Convolution_8/rst",
-          "Convolution_9/rst",
-          "Convolution_10/rst",
-          "Convolution_11/rst",
-          "Convolution_4/rst",
-          "Convolution_5/rst",
-          "Convolution_6/rst",
-          "Convolution_7/rst",
+          "reset",
           "Convolution_0/rst",
           "Convolution_1/rst",
           "Convolution_2/rst",
-          "Convolution_3/rst"
+          "Convolution_3/rst",
+          "Convolution_5/rst",
+          "Convolution_7/rst",
+          "Convolution_9/rst",
+          "Convolution_11/rst",
+          "Convolution_13/rst",
+          "Convolution_4/rst",
+          "Convolution_6/rst",
+          "Convolution_8/rst",
+          "Convolution_10/rst",
+          "Convolution_12/rst",
+          "Convolution_14/rst",
+          "Convolution_15/rst"
         ]
       },
       "selector_0_1": {
         "ports": [
           "selector_0",
-          "Convolution_12/selector",
-          "Convolution_13/selector",
-          "Convolution_14/selector",
-          "Convolution_15/selector",
-          "Convolution_11/selector",
-          "Convolution_10/selector",
-          "Convolution_9/selector",
-          "Convolution_8/selector",
-          "Convolution_4/selector",
-          "Convolution_5/selector",
-          "Convolution_6/selector",
-          "Convolution_7/selector",
           "Convolution_0/selector",
           "Convolution_1/selector",
           "Convolution_2/selector",
-          "Convolution_3/selector"
+          "Convolution_3/selector",
+          "Convolution_5/selector",
+          "Convolution_7/selector",
+          "Convolution_9/selector",
+          "Convolution_11/selector",
+          "Convolution_13/selector",
+          "Convolution_4/selector",
+          "Convolution_6/selector",
+          "Convolution_8/selector",
+          "Convolution_10/selector",
+          "Convolution_12/selector",
+          "Convolution_14/selector",
+          "Convolution_15/selector"
         ]
       }
     }

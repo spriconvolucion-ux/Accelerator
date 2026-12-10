@@ -7,6 +7,10 @@
 --   "01"      data_out_1                relu_ready_0  data_valid_out_0
 --   "10"      data_out_2                row_ready_0   data_out_valid_0
 --   otros     ceros                     '0'           '0'
+--
+-- mux_sel (2 bits)   : MUX de este modulo.
+-- mux_sel_0, mux_sel_1, mux_sel_2 : entradas del block design,
+--                                   pasan directo al wrapper.
 ----------------------------------------------------------------------------------
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
@@ -14,21 +18,29 @@ use IEEE.STD_LOGIC_1164.ALL;
 entity MUX_Accelerator is
     port (
         -- Reloj y reset
-        clk_0_0     : in  std_logic;
-        rst_0_0     : in  std_logic;
+        clk_0_0         : in  std_logic;
+        reset_0         : in  std_logic;
 
         -- Entradas
-        AR_B_0_0    : in  std_logic;
-        AW_A_0_0    : in  std_logic;
-        Data_in_0_0 : in  std_logic_vector(1023 downto 0);
+        AR_B_0_0        : in  std_logic;
+        AW_A_0_0        : in  std_logic;
+        selector_0_0    : in  std_logic;
+        mux_sel_0       : in  std_logic_vector(3 downto 0);
+        mux_sel_1       : in  std_logic_vector(2 downto 0);
+        mux_sel_2       : in  std_logic_vector(3 downto 0);
+        config_in_0_0   : in  std_logic_vector(15 downto 0);
+        Data_in_0_0     : in  std_logic_vector(1023 downto 0);
 
         -- Seleccion de salida
-        mux_sel     : in  std_logic_vector(1 downto 0);
+        mux_sel         : in  std_logic_vector(1 downto 0);
 
         -- Salidas multiplexadas
-        data_out    : out std_logic_vector(1023 downto 0);
-        CW_A        : out std_logic;
-        CR_B        : out std_logic
+        data_out        : out std_logic_vector(1023 downto 0);
+        CW_A            : out std_logic;
+        CR_B            : out std_logic;
+
+        -- Salida directa
+        target_pixels_0 : out std_logic_vector(9 downto 0)
     );
 end entity MUX_Accelerator;
 
@@ -42,14 +54,20 @@ architecture Structural of MUX_Accelerator is
             CW_A_0           : out std_logic;
             Data_in_0_0      : in  std_logic_vector(1023 downto 0);
             clk_0_0          : in  std_logic;
+            config_in_0_0    : in  std_logic_vector(15 downto 0);
             data_out_0       : out std_logic_vector(4223 downto 0);
             data_out_1       : out std_logic_vector(1023 downto 0);
             data_out_2       : out std_logic_vector(1023 downto 0);
             data_out_valid_0 : out std_logic;
             data_valid_out_0 : out std_logic;
+            mux_sel_0        : in  std_logic_vector(3 downto 0);
+            mux_sel_1        : in  std_logic_vector(2 downto 0);
+            mux_sel_2        : in  std_logic_vector(3 downto 0);
             relu_ready_0     : out std_logic;
+            reset_0          : in  std_logic;
             row_ready_0      : out std_logic;
-            rst_0_0          : in  std_logic
+            selector_0_0     : in  std_logic;
+            target_pixels_0  : out std_logic_vector(9 downto 0)
         );
     end component;
 
@@ -69,15 +87,21 @@ begin
         port map (
             -- Entradas
             clk_0_0          => clk_0_0,
-            rst_0_0          => rst_0_0,
+            reset_0          => reset_0,
             AR_B_0_0         => AR_B_0_0,
             AW_A_0_0         => AW_A_0_0,
+            selector_0_0     => selector_0_0,
+            mux_sel_0        => mux_sel_0,
+            mux_sel_1        => mux_sel_1,
+            mux_sel_2        => mux_sel_2,
+            config_in_0_0    => config_in_0_0,
             Data_in_0_0      => Data_in_0_0,
 
             -- Datos de salida
             data_out_0       => data_out_0_i,
             data_out_1       => data_out_1_i,
             data_out_2       => data_out_2_i,
+            target_pixels_0  => target_pixels_0,
 
             -- Banderas de escritura/lectura
             CW_A_0           => CW_A_i,
