@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xDD32B687E0DD5089",
+      "boundary_crc": "0xE6CFFDFDDFD16B37",
       "device": "xc7z020clg400-1",
       "gen_directory": "../../../../Accelerator.gen/sources_1/bd/Accelerator",
       "name": "Accelerator",
@@ -13,10 +13,16 @@
     "design_tree": {
       "Convolution_0": "",
       "Convolution_1": "",
-      "Maxpool_top_0": "",
-      "Maxpool_top_1": "",
-      "ReLU_8B_0": "",
-      "ReLU_8B_1": ""
+      "Convolution_2": "",
+      "Convolution_3": "",
+      "Convolution_4": "",
+      "Convolution_5": "",
+      "Convolution_6": "",
+      "Convolution_7": "",
+      "Convolution_8": "",
+      "Convolution_9": "",
+      "Convolution_10": "",
+      "Convolution_11": ""
     },
     "ports": {
       "AR_B_0": {
@@ -61,7 +67,7 @@
         "direction": "I",
         "parameters": {
           "ASSOCIATED_RESET": {
-            "value": "rst_0",
+            "value": "reset",
             "value_src": "default"
           },
           "CLK_DOMAIN": {
@@ -96,7 +102,7 @@
         "left": "1",
         "right": "0"
       },
-      "rst_0": {
+      "reset": {
         "type": "rst",
         "direction": "I",
         "parameters": {
@@ -124,576 +130,201 @@
         "left": "4223",
         "right": "0"
       },
-      "clk_1": {
-        "type": "clk",
-        "direction": "I",
-        "parameters": {
-          "ASSOCIATED_RESET": {
-            "value": "reset_0",
-            "value_src": "default"
-          },
-          "CLK_DOMAIN": {
-            "value": "Accelerator_clk_1",
-            "value_src": "default"
-          },
-          "FREQ_HZ": {
-            "value": "100000000",
-            "value_src": "default"
-          },
-          "FREQ_TOLERANCE_HZ": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "PHASE": {
-            "value": "0.0",
-            "value_src": "default"
-          }
-        }
+      "CR_B_2": {
+        "direction": "O"
       },
-      "config_in_0": {
-        "direction": "I",
-        "left": "15",
-        "right": "0"
+      "CW_A_2": {
+        "direction": "O"
       },
       "data_out_2": {
         "direction": "O",
-        "left": "1023",
+        "left": "4223",
         "right": "0"
       },
-      "data_out_valid_0": {
+      "CR_B_3": {
         "direction": "O"
       },
-      "ready_transmit_0": {
-        "direction": "I"
-      },
-      "reset_0": {
-        "type": "rst",
-        "direction": "I",
-        "parameters": {
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "POLARITY": {
-            "value": "ACTIVE_LOW",
-            "value_src": "default"
-          }
-        }
-      },
-      "row_in_0": {
-        "direction": "I",
-        "left": "1023",
-        "right": "0"
-      },
-      "row_ready_0": {
+      "CW_A_3": {
         "direction": "O"
-      },
-      "row_valid_0": {
-        "direction": "I"
-      },
-      "target_pixels_0": {
-        "direction": "O",
-        "left": "9",
-        "right": "0"
       },
       "data_out_3": {
         "direction": "O",
-        "left": "1023",
+        "left": "4223",
         "right": "0"
       },
-      "data_out_valid_1": {
+      "CR_B_4": {
         "direction": "O"
       },
-      "row_ready_1": {
+      "CW_A_4": {
         "direction": "O"
-      },
-      "target_pixels_1": {
-        "direction": "O",
-        "left": "9",
-        "right": "0"
-      },
-      "M_ready_0": {
-        "direction": "I"
-      },
-      "clk_2": {
-        "type": "clk",
-        "direction": "I",
-        "parameters": {
-          "ASSOCIATED_RESET": {
-            "value": "reset_1",
-            "value_src": "default"
-          },
-          "CLK_DOMAIN": {
-            "value": "Accelerator_clk_2",
-            "value_src": "default"
-          },
-          "FREQ_HZ": {
-            "value": "100000000",
-            "value_src": "default"
-          },
-          "FREQ_TOLERANCE_HZ": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "PHASE": {
-            "value": "0.0",
-            "value_src": "default"
-          }
-        }
-      },
-      "data_in_1": {
-        "direction": "I",
-        "left": "1023",
-        "right": "0"
       },
       "data_out_4": {
         "direction": "O",
-        "left": "1023",
+        "left": "4223",
         "right": "0"
       },
-      "data_valid_0": {
-        "direction": "I"
-      },
-      "data_valid_out_0": {
+      "CR_B_5": {
         "direction": "O"
       },
-      "relu_ready_0": {
+      "CW_A_5": {
         "direction": "O"
-      },
-      "reset_1": {
-        "type": "rst",
-        "direction": "I",
-        "parameters": {
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "POLARITY": {
-            "value": "ACTIVE_LOW",
-            "value_src": "default"
-          }
-        }
       },
       "data_out_5": {
         "direction": "O",
-        "left": "1023",
+        "left": "4223",
         "right": "0"
       },
-      "data_valid_out_1": {
+      "CR_B_6": {
         "direction": "O"
       },
-      "relu_ready_1": {
+      "CW_A_6": {
         "direction": "O"
+      },
+      "data_out_6": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
+      },
+      "CR_B_7": {
+        "direction": "O"
+      },
+      "CW_A_7": {
+        "direction": "O"
+      },
+      "data_out_7": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
+      },
+      "CR_B_8": {
+        "direction": "O"
+      },
+      "CW_A_8": {
+        "direction": "O"
+      },
+      "data_out_8": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
+      },
+      "CR_B_9": {
+        "direction": "O"
+      },
+      "CW_A_9": {
+        "direction": "O"
+      },
+      "data_out_9": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
+      },
+      "CR_B_10": {
+        "direction": "O"
+      },
+      "CW_A_10": {
+        "direction": "O"
+      },
+      "data_out_10": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
+      },
+      "CR_B_11": {
+        "direction": "O"
+      },
+      "CW_A_11": {
+        "direction": "O"
+      },
+      "data_out_11": {
+        "direction": "O",
+        "left": "4223",
+        "right": "0"
       }
     },
     "components": {
       "Convolution_0": {
-        "vlnv": "xilinx.com:module_ref:Convolution:1.0",
-        "ip_revision": "1",
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Accelerator_Convolution_0_0",
         "xci_path": "ip\\Accelerator_Convolution_0_0\\Accelerator_Convolution_0_0.xci",
-        "inst_hier_path": "Convolution_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "Convolution",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "rst",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "Accelerator_clk_0",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "selector": {
-            "direction": "I"
-          },
-          "rst": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "AW_A": {
-            "direction": "I"
-          },
-          "AR_B": {
-            "direction": "I"
-          },
-          "Bus_valid_Size": {
-            "direction": "I",
-            "left": "2",
-            "right": "0"
-          },
-          "Padding": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "kernel": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "Stride": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "CW_A": {
-            "direction": "O"
-          },
-          "CR_B": {
-            "direction": "O"
-          },
-          "Data_in": {
-            "direction": "I",
-            "left": "1023",
-            "right": "0"
-          },
-          "Bias": {
-            "direction": "I",
-            "left": "7",
-            "right": "0"
-          },
-          "data_out": {
-            "direction": "O",
-            "left": "4223",
-            "right": "0"
-          }
-        }
+        "inst_hier_path": "Convolution_0"
       },
       "Convolution_1": {
-        "vlnv": "xilinx.com:module_ref:Convolution:1.0",
-        "ip_revision": "1",
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
         "xci_name": "Accelerator_Convolution_0_1",
         "xci_path": "ip\\Accelerator_Convolution_0_1\\Accelerator_Convolution_0_1.xci",
-        "inst_hier_path": "Convolution_1",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "Convolution",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "rst",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "Accelerator_clk_0",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "selector": {
-            "direction": "I"
-          },
-          "rst": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "AW_A": {
-            "direction": "I"
-          },
-          "AR_B": {
-            "direction": "I"
-          },
-          "Bus_valid_Size": {
-            "direction": "I",
-            "left": "2",
-            "right": "0"
-          },
-          "Padding": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "kernel": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "Stride": {
-            "direction": "I",
-            "left": "1",
-            "right": "0"
-          },
-          "CW_A": {
-            "direction": "O"
-          },
-          "CR_B": {
-            "direction": "O"
-          },
-          "Data_in": {
-            "direction": "I",
-            "left": "1023",
-            "right": "0"
-          },
-          "Bias": {
-            "direction": "I",
-            "left": "7",
-            "right": "0"
-          },
-          "data_out": {
-            "direction": "O",
-            "left": "4223",
-            "right": "0"
-          }
-        }
+        "inst_hier_path": "Convolution_1"
       },
-      "Maxpool_top_0": {
-        "vlnv": "xilinx.com:module_ref:Maxpool_top:1.0",
-        "ip_revision": "1",
-        "xci_name": "Accelerator_Maxpool_top_0_0",
-        "xci_path": "ip\\Accelerator_Maxpool_top_0_0\\Accelerator_Maxpool_top_0_0.xci",
-        "inst_hier_path": "Maxpool_top_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "Maxpool_top",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "reset",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "Accelerator_clk_1",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "config_in": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
-          },
-          "row_in": {
-            "direction": "I",
-            "left": "1023",
-            "right": "0"
-          },
-          "row_valid": {
-            "direction": "I"
-          },
-          "ready_transmit": {
-            "direction": "I"
-          },
-          "row_ready": {
-            "direction": "O"
-          },
-          "data_out": {
-            "direction": "O",
-            "left": "1023",
-            "right": "0"
-          },
-          "data_out_valid": {
-            "direction": "O"
-          },
-          "target_pixels": {
-            "direction": "O",
-            "left": "9",
-            "right": "0"
-          }
-        }
+      "Convolution_2": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_0_2",
+        "xci_path": "ip\\Accelerator_Convolution_0_2\\Accelerator_Convolution_0_2.xci",
+        "inst_hier_path": "Convolution_2"
       },
-      "Maxpool_top_1": {
-        "vlnv": "xilinx.com:module_ref:Maxpool_top:1.0",
-        "ip_revision": "1",
-        "xci_name": "Accelerator_Maxpool_top_0_1",
-        "xci_path": "ip\\Accelerator_Maxpool_top_0_1\\Accelerator_Maxpool_top_0_1.xci",
-        "inst_hier_path": "Maxpool_top_1",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "Maxpool_top",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "reset",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "Accelerator_clk_1",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "config_in": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
-          },
-          "row_in": {
-            "direction": "I",
-            "left": "1023",
-            "right": "0"
-          },
-          "row_valid": {
-            "direction": "I"
-          },
-          "ready_transmit": {
-            "direction": "I"
-          },
-          "row_ready": {
-            "direction": "O"
-          },
-          "data_out": {
-            "direction": "O",
-            "left": "1023",
-            "right": "0"
-          },
-          "data_out_valid": {
-            "direction": "O"
-          },
-          "target_pixels": {
-            "direction": "O",
-            "left": "9",
-            "right": "0"
-          }
-        }
+      "Convolution_3": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_1_0",
+        "xci_path": "ip\\Accelerator_Convolution_1_0\\Accelerator_Convolution_1_0.xci",
+        "inst_hier_path": "Convolution_3"
       },
-      "ReLU_8B_0": {
-        "vlnv": "xilinx.com:module_ref:ReLU_8B:1.0",
-        "ip_revision": "1",
-        "xci_name": "Accelerator_ReLU_8B_0_0",
-        "xci_path": "ip\\Accelerator_ReLU_8B_0_0\\Accelerator_ReLU_8B_0_0.xci",
-        "inst_hier_path": "ReLU_8B_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "ReLU_8B",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "reset",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "Accelerator_clk_2",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "data_in": {
-            "direction": "I",
-            "left": "1023",
-            "right": "0"
-          },
-          "data_valid": {
-            "direction": "I"
-          },
-          "relu_ready": {
-            "direction": "O"
-          },
-          "data_out": {
-            "direction": "O",
-            "left": "1023",
-            "right": "0"
-          },
-          "data_valid_out": {
-            "direction": "O"
-          },
-          "M_ready": {
-            "direction": "I"
-          }
-        }
+      "Convolution_4": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_0_3",
+        "xci_path": "ip\\Accelerator_Convolution_0_3\\Accelerator_Convolution_0_3.xci",
+        "inst_hier_path": "Convolution_4"
       },
-      "ReLU_8B_1": {
-        "vlnv": "xilinx.com:module_ref:ReLU_8B:1.0",
-        "ip_revision": "1",
-        "xci_name": "Accelerator_ReLU_8B_0_1",
-        "xci_path": "ip\\Accelerator_ReLU_8B_0_1\\Accelerator_ReLU_8B_0_1.xci",
-        "inst_hier_path": "ReLU_8B_1",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "ReLU_8B",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "reset",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "Accelerator_clk_2",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "data_in": {
-            "direction": "I",
-            "left": "1023",
-            "right": "0"
-          },
-          "data_valid": {
-            "direction": "I"
-          },
-          "relu_ready": {
-            "direction": "O"
-          },
-          "data_out": {
-            "direction": "O",
-            "left": "1023",
-            "right": "0"
-          },
-          "data_valid_out": {
-            "direction": "O"
-          },
-          "M_ready": {
-            "direction": "I"
-          }
-        }
+      "Convolution_5": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_1_1",
+        "xci_path": "ip\\Accelerator_Convolution_1_1\\Accelerator_Convolution_1_1.xci",
+        "inst_hier_path": "Convolution_5"
+      },
+      "Convolution_6": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_2_0",
+        "xci_path": "ip\\Accelerator_Convolution_2_0\\Accelerator_Convolution_2_0.xci",
+        "inst_hier_path": "Convolution_6"
+      },
+      "Convolution_7": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_3_0",
+        "xci_path": "ip\\Accelerator_Convolution_3_0\\Accelerator_Convolution_3_0.xci",
+        "inst_hier_path": "Convolution_7"
+      },
+      "Convolution_8": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_4_0",
+        "xci_path": "ip\\Accelerator_Convolution_4_0\\Accelerator_Convolution_4_0.xci",
+        "inst_hier_path": "Convolution_8"
+      },
+      "Convolution_9": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_5_0",
+        "xci_path": "ip\\Accelerator_Convolution_5_0\\Accelerator_Convolution_5_0.xci",
+        "inst_hier_path": "Convolution_9"
+      },
+      "Convolution_10": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_6_0",
+        "xci_path": "ip\\Accelerator_Convolution_6_0\\Accelerator_Convolution_6_0.xci",
+        "inst_hier_path": "Convolution_10"
+      },
+      "Convolution_11": {
+        "vlnv": "xilinx.com:user:Convolution:1.0",
+        "ip_revision": "5",
+        "xci_name": "Accelerator_Convolution_7_0",
+        "xci_path": "ip\\Accelerator_Convolution_7_0\\Accelerator_Convolution_7_0.xci",
+        "inst_hier_path": "Convolution_11"
       }
     },
     "nets": {
@@ -701,28 +332,68 @@
         "ports": [
           "AR_B_0",
           "Convolution_0/AR_B",
-          "Convolution_1/AR_B"
+          "Convolution_1/AR_B",
+          "Convolution_2/AR_B",
+          "Convolution_3/AR_B",
+          "Convolution_4/AR_B",
+          "Convolution_5/AR_B",
+          "Convolution_6/AR_B",
+          "Convolution_7/AR_B",
+          "Convolution_8/AR_B",
+          "Convolution_9/AR_B",
+          "Convolution_10/AR_B",
+          "Convolution_11/AR_B"
         ]
       },
       "AW_A_0_1": {
         "ports": [
           "AW_A_0",
           "Convolution_0/AW_A",
-          "Convolution_1/AW_A"
+          "Convolution_1/AW_A",
+          "Convolution_2/AW_A",
+          "Convolution_3/AW_A",
+          "Convolution_4/AW_A",
+          "Convolution_5/AW_A",
+          "Convolution_6/AW_A",
+          "Convolution_7/AW_A",
+          "Convolution_8/AW_A",
+          "Convolution_9/AW_A",
+          "Convolution_10/AW_A",
+          "Convolution_11/AW_A"
         ]
       },
       "Bias_0_1": {
         "ports": [
           "Bias_0",
           "Convolution_0/Bias",
-          "Convolution_1/Bias"
+          "Convolution_1/Bias",
+          "Convolution_2/Bias",
+          "Convolution_3/Bias",
+          "Convolution_4/Bias",
+          "Convolution_5/Bias",
+          "Convolution_6/Bias",
+          "Convolution_7/Bias",
+          "Convolution_8/Bias",
+          "Convolution_9/Bias",
+          "Convolution_10/Bias",
+          "Convolution_11/Bias"
         ]
       },
       "Bus_valid_Size_0_1": {
         "ports": [
           "Bus_valid_Size_0",
           "Convolution_0/Bus_valid_Size",
-          "Convolution_1/Bus_valid_Size"
+          "Convolution_1/Bus_valid_Size",
+          "Convolution_2/Bus_valid_Size",
+          "Convolution_3/Bus_valid_Size",
+          "Convolution_4/Bus_valid_Size",
+          "Convolution_5/Bus_valid_Size",
+          "Convolution_6/Bus_valid_Size",
+          "Convolution_7/Bus_valid_Size",
+          "Convolution_8/Bus_valid_Size",
+          "Convolution_9/Bus_valid_Size",
+          "Convolution_10/Bus_valid_Size",
+          "Convolution_11/Bus_valid_Size"
         ]
       },
       "Convolution_0_CR_B": {
@@ -743,232 +414,321 @@
           "data_out_0"
         ]
       },
+      "Convolution_10_CR_B": {
+        "ports": [
+          "Convolution_10/CR_B",
+          "CR_B_8"
+        ]
+      },
+      "Convolution_10_CW_A": {
+        "ports": [
+          "Convolution_10/CW_A",
+          "CW_A_8"
+        ]
+      },
+      "Convolution_10_data_out": {
+        "ports": [
+          "Convolution_10/data_out",
+          "data_out_8"
+        ]
+      },
+      "Convolution_11_CR_B": {
+        "ports": [
+          "Convolution_11/CR_B",
+          "CR_B_11"
+        ]
+      },
+      "Convolution_11_CW_A": {
+        "ports": [
+          "Convolution_11/CW_A",
+          "CW_A_11"
+        ]
+      },
+      "Convolution_11_data_out": {
+        "ports": [
+          "Convolution_11/data_out",
+          "data_out_11"
+        ]
+      },
       "Convolution_1_CR_B": {
         "ports": [
           "Convolution_1/CR_B",
-          "CR_B_1"
+          "CR_B_9"
         ]
       },
       "Convolution_1_CW_A": {
         "ports": [
           "Convolution_1/CW_A",
-          "CW_A_1"
+          "CW_A_9"
         ]
       },
       "Convolution_1_data_out": {
         "ports": [
           "Convolution_1/data_out",
+          "data_out_9"
+        ]
+      },
+      "Convolution_2_CR_B": {
+        "ports": [
+          "Convolution_2/CR_B",
+          "CR_B_10"
+        ]
+      },
+      "Convolution_2_CW_A": {
+        "ports": [
+          "Convolution_2/CW_A",
+          "CW_A_10"
+        ]
+      },
+      "Convolution_2_data_out": {
+        "ports": [
+          "Convolution_2/data_out",
+          "data_out_10"
+        ]
+      },
+      "Convolution_3_CR_B": {
+        "ports": [
+          "Convolution_3/CR_B",
+          "CR_B_1"
+        ]
+      },
+      "Convolution_3_CW_A": {
+        "ports": [
+          "Convolution_3/CW_A",
+          "CW_A_1"
+        ]
+      },
+      "Convolution_3_data_out": {
+        "ports": [
+          "Convolution_3/data_out",
           "data_out_1"
+        ]
+      },
+      "Convolution_4_CR_B": {
+        "ports": [
+          "Convolution_4/CR_B",
+          "CR_B_2"
+        ]
+      },
+      "Convolution_4_CW_A": {
+        "ports": [
+          "Convolution_4/CW_A",
+          "CW_A_2"
+        ]
+      },
+      "Convolution_4_data_out": {
+        "ports": [
+          "Convolution_4/data_out",
+          "data_out_2"
+        ]
+      },
+      "Convolution_5_CR_B": {
+        "ports": [
+          "Convolution_5/CR_B",
+          "CR_B_3"
+        ]
+      },
+      "Convolution_5_CW_A": {
+        "ports": [
+          "Convolution_5/CW_A",
+          "CW_A_3"
+        ]
+      },
+      "Convolution_5_data_out": {
+        "ports": [
+          "Convolution_5/data_out",
+          "data_out_3"
+        ]
+      },
+      "Convolution_6_CR_B": {
+        "ports": [
+          "Convolution_6/CR_B",
+          "CR_B_4"
+        ]
+      },
+      "Convolution_6_CW_A": {
+        "ports": [
+          "Convolution_6/CW_A",
+          "CW_A_4"
+        ]
+      },
+      "Convolution_6_data_out": {
+        "ports": [
+          "Convolution_6/data_out",
+          "data_out_4"
+        ]
+      },
+      "Convolution_7_CR_B": {
+        "ports": [
+          "Convolution_7/CR_B",
+          "CR_B_5"
+        ]
+      },
+      "Convolution_7_CW_A": {
+        "ports": [
+          "Convolution_7/CW_A",
+          "CW_A_5"
+        ]
+      },
+      "Convolution_7_data_out": {
+        "ports": [
+          "Convolution_7/data_out",
+          "data_out_5"
+        ]
+      },
+      "Convolution_8_CR_B": {
+        "ports": [
+          "Convolution_8/CR_B",
+          "CR_B_6"
+        ]
+      },
+      "Convolution_8_CW_A": {
+        "ports": [
+          "Convolution_8/CW_A",
+          "CW_A_6"
+        ]
+      },
+      "Convolution_8_data_out": {
+        "ports": [
+          "Convolution_8/data_out",
+          "data_out_6"
+        ]
+      },
+      "Convolution_9_CR_B": {
+        "ports": [
+          "Convolution_9/CR_B",
+          "CR_B_7"
+        ]
+      },
+      "Convolution_9_CW_A": {
+        "ports": [
+          "Convolution_9/CW_A",
+          "CW_A_7"
+        ]
+      },
+      "Convolution_9_data_out": {
+        "ports": [
+          "Convolution_9/data_out",
+          "data_out_7"
         ]
       },
       "Data_in_0_1": {
         "ports": [
           "Data_in_0",
           "Convolution_0/Data_in",
-          "Convolution_1/Data_in"
-        ]
-      },
-      "M_ready_0_1": {
-        "ports": [
-          "M_ready_0",
-          "ReLU_8B_0/M_ready",
-          "ReLU_8B_1/M_ready"
-        ]
-      },
-      "Maxpool_top_0_data_out": {
-        "ports": [
-          "Maxpool_top_0/data_out",
-          "data_out_2"
-        ]
-      },
-      "Maxpool_top_0_data_out_valid": {
-        "ports": [
-          "Maxpool_top_0/data_out_valid",
-          "data_out_valid_0"
-        ]
-      },
-      "Maxpool_top_0_row_ready": {
-        "ports": [
-          "Maxpool_top_0/row_ready",
-          "row_ready_0"
-        ]
-      },
-      "Maxpool_top_0_target_pixels": {
-        "ports": [
-          "Maxpool_top_0/target_pixels",
-          "target_pixels_0"
-        ]
-      },
-      "Maxpool_top_1_data_out": {
-        "ports": [
-          "Maxpool_top_1/data_out",
-          "data_out_3"
-        ]
-      },
-      "Maxpool_top_1_data_out_valid": {
-        "ports": [
-          "Maxpool_top_1/data_out_valid",
-          "data_out_valid_1"
-        ]
-      },
-      "Maxpool_top_1_row_ready": {
-        "ports": [
-          "Maxpool_top_1/row_ready",
-          "row_ready_1"
-        ]
-      },
-      "Maxpool_top_1_target_pixels": {
-        "ports": [
-          "Maxpool_top_1/target_pixels",
-          "target_pixels_1"
+          "Convolution_1/Data_in",
+          "Convolution_2/Data_in",
+          "Convolution_3/Data_in",
+          "Convolution_4/Data_in",
+          "Convolution_5/Data_in",
+          "Convolution_6/Data_in",
+          "Convolution_7/Data_in",
+          "Convolution_8/Data_in",
+          "Convolution_9/Data_in",
+          "Convolution_10/Data_in",
+          "Convolution_11/Data_in"
         ]
       },
       "Padding_0_1": {
         "ports": [
           "Padding_0",
           "Convolution_0/Padding",
-          "Convolution_1/Padding"
-        ]
-      },
-      "ReLU_8B_0_data_out": {
-        "ports": [
-          "ReLU_8B_0/data_out",
-          "data_out_4"
-        ]
-      },
-      "ReLU_8B_0_data_valid_out": {
-        "ports": [
-          "ReLU_8B_0/data_valid_out",
-          "data_valid_out_0"
-        ]
-      },
-      "ReLU_8B_0_relu_ready": {
-        "ports": [
-          "ReLU_8B_0/relu_ready",
-          "relu_ready_0"
-        ]
-      },
-      "ReLU_8B_1_data_out": {
-        "ports": [
-          "ReLU_8B_1/data_out",
-          "data_out_5"
-        ]
-      },
-      "ReLU_8B_1_data_valid_out": {
-        "ports": [
-          "ReLU_8B_1/data_valid_out",
-          "data_valid_out_1"
-        ]
-      },
-      "ReLU_8B_1_relu_ready": {
-        "ports": [
-          "ReLU_8B_1/relu_ready",
-          "relu_ready_1"
+          "Convolution_1/Padding",
+          "Convolution_2/Padding",
+          "Convolution_3/Padding",
+          "Convolution_4/Padding",
+          "Convolution_5/Padding",
+          "Convolution_6/Padding",
+          "Convolution_7/Padding",
+          "Convolution_8/Padding",
+          "Convolution_9/Padding",
+          "Convolution_10/Padding",
+          "Convolution_11/Padding"
         ]
       },
       "Stride_0_1": {
         "ports": [
           "Stride_0",
           "Convolution_0/Stride",
-          "Convolution_1/Stride"
+          "Convolution_1/Stride",
+          "Convolution_2/Stride",
+          "Convolution_3/Stride",
+          "Convolution_4/Stride",
+          "Convolution_5/Stride",
+          "Convolution_6/Stride",
+          "Convolution_7/Stride",
+          "Convolution_8/Stride",
+          "Convolution_9/Stride",
+          "Convolution_10/Stride",
+          "Convolution_11/Stride"
         ]
       },
       "clk_0_1": {
         "ports": [
           "clk_0",
           "Convolution_0/clk",
-          "Convolution_1/clk"
-        ]
-      },
-      "clk_1_1": {
-        "ports": [
-          "clk_1",
-          "Maxpool_top_0/clk",
-          "Maxpool_top_1/clk"
-        ]
-      },
-      "clk_2_1": {
-        "ports": [
-          "clk_2",
-          "ReLU_8B_0/clk",
-          "ReLU_8B_1/clk"
-        ]
-      },
-      "config_in_0_1": {
-        "ports": [
-          "config_in_0",
-          "Maxpool_top_0/config_in",
-          "Maxpool_top_1/config_in"
-        ]
-      },
-      "data_in_1_1": {
-        "ports": [
-          "data_in_1",
-          "ReLU_8B_0/data_in",
-          "ReLU_8B_1/data_in"
-        ]
-      },
-      "data_valid_0_1": {
-        "ports": [
-          "data_valid_0",
-          "ReLU_8B_0/data_valid",
-          "ReLU_8B_1/data_valid"
+          "Convolution_1/clk",
+          "Convolution_2/clk",
+          "Convolution_3/clk",
+          "Convolution_4/clk",
+          "Convolution_5/clk",
+          "Convolution_6/clk",
+          "Convolution_7/clk",
+          "Convolution_8/clk",
+          "Convolution_9/clk",
+          "Convolution_10/clk",
+          "Convolution_11/clk"
         ]
       },
       "kernel_0_1": {
         "ports": [
           "kernel_0",
           "Convolution_0/kernel",
-          "Convolution_1/kernel"
-        ]
-      },
-      "ready_transmit_0_1": {
-        "ports": [
-          "ready_transmit_0",
-          "Maxpool_top_0/ready_transmit",
-          "Maxpool_top_1/ready_transmit"
-        ]
-      },
-      "reset_0_1": {
-        "ports": [
-          "reset_0",
-          "Maxpool_top_0/reset",
-          "Maxpool_top_1/reset"
-        ]
-      },
-      "reset_1_1": {
-        "ports": [
-          "reset_1",
-          "ReLU_8B_0/reset",
-          "ReLU_8B_1/reset"
-        ]
-      },
-      "row_in_0_1": {
-        "ports": [
-          "row_in_0",
-          "Maxpool_top_0/row_in",
-          "Maxpool_top_1/row_in"
-        ]
-      },
-      "row_valid_0_1": {
-        "ports": [
-          "row_valid_0",
-          "Maxpool_top_0/row_valid",
-          "Maxpool_top_1/row_valid"
+          "Convolution_1/kernel",
+          "Convolution_2/kernel",
+          "Convolution_3/kernel",
+          "Convolution_4/kernel",
+          "Convolution_5/kernel",
+          "Convolution_6/kernel",
+          "Convolution_7/kernel",
+          "Convolution_8/kernel",
+          "Convolution_9/kernel",
+          "Convolution_10/kernel",
+          "Convolution_11/kernel"
         ]
       },
       "rst_0_1": {
         "ports": [
-          "rst_0",
+          "reset",
           "Convolution_0/rst",
-          "Convolution_1/rst"
+          "Convolution_1/rst",
+          "Convolution_2/rst",
+          "Convolution_3/rst",
+          "Convolution_4/rst",
+          "Convolution_5/rst",
+          "Convolution_6/rst",
+          "Convolution_7/rst",
+          "Convolution_8/rst",
+          "Convolution_9/rst",
+          "Convolution_10/rst",
+          "Convolution_11/rst"
         ]
       },
       "selector_0_1": {
         "ports": [
           "selector_0",
+          "Convolution_0/selector",
           "Convolution_1/selector",
-          "Convolution_0/selector"
+          "Convolution_2/selector",
+          "Convolution_3/selector",
+          "Convolution_4/selector",
+          "Convolution_5/selector",
+          "Convolution_6/selector",
+          "Convolution_7/selector",
+          "Convolution_8/selector",
+          "Convolution_9/selector",
+          "Convolution_10/selector",
+          "Convolution_11/selector"
         ]
       }
     }

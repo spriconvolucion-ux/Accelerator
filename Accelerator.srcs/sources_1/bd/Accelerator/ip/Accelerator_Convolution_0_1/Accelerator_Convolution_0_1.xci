@@ -3,8 +3,8 @@
   "ip_inst": {
     "xci_name": "Accelerator_Convolution_0_1",
     "cell_name": "Convolution_1",
-    "component_reference": "xilinx.com:module_ref:Convolution:1.0",
-    "ip_revision": "1",
+    "component_reference": "xilinx.com:user:Convolution:1.0",
+    "ip_revision": "5",
     "gen_directory": "../../../../../../Accelerator.gen/sources_1/bd/Accelerator/ip/Accelerator_Convolution_0_1",
     "parameters": {
       "component_parameters": {
@@ -33,13 +33,13 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
-        "IPREVISION": [ { "value": "1" } ],
+        "IPREVISION": [ { "value": "5" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "../../../../../../Accelerator.gen/sources_1/bd/Accelerator/ip/Accelerator_Convolution_0_1" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "../../ipshared" } ],
         "SWVERSION": [ { "value": "2024.2" } ],
-        "SYNTHESISFLOW": [ { "value": "OOC_HIERARCHICAL" } ]
+        "SYNTHESISFLOW": [ { "value": "OUT_OF_CONTEXT" } ]
       }
     },
     "boundary": {
